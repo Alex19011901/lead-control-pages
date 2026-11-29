@@ -39380,20 +39380,39 @@
       "category": "САЙТ ТИЛЬДА",
       "channel": "TELEGRAM",
       "crm": {
-        "ambiguity_count": 0,
-        "created_at": null,
-        "entity_id": null,
-        "entity_type": null,
+        "ambiguity_count": 1,
+        "created_at": 1795940659,
+        "entity_id": 50724557,
+        "entity_type": "lead",
         "event_type": null,
-        "found": false,
-        "responsible_user_id": null,
-        "responsible_user_name": null,
-        "updated_at": null
+        "found": true,
+        "guests": "5",
+        "guests_source": "CRM",
+        "responsible_user_id": 13009530,
+        "responsible_user_name": "Олеся",
+        "updated_at": 1795941636
       },
-      "crm_created_at": null,
-      "crm_found": false,
+      "crm_created_at": 1795940659,
+      "crm_feedback": {
+        "closed_at": null,
+        "crm_lead_id": 50724557,
+        "deadline_at": 1796245200,
+        "excluded": false,
+        "first_activity_at": null,
+        "lead_created_at": 1795940659,
+        "loss_reason_checked": true,
+        "loss_reason_id": null,
+        "loss_reason_name": "",
+        "pipeline_id": 10081590,
+        "responsible_user_id": 13009530,
+        "rule_version": 6,
+        "state": "WAITING",
+        "status_id": 79927034,
+        "status_name": "Первичный контакт"
+      },
+      "crm_found": true,
       "crm_required": true,
-      "crm_responsible": null,
+      "crm_responsible": 13009530,
       "daily_repeat_phone": true,
       "deadline_msk_ts": 1795899599,
       "fields": {
@@ -39440,7 +39459,7 @@
       "sender_user_id": 265299531,
       "sender_username": "TildaFormsBot",
       "source": "САЙТ ТИЛЬДА",
-      "status": "ALARM_NO_CRM",
+      "status": "LATE_CRM",
       "telegram": {
         "chat_id": -1001645768111,
         "message_ids": [
@@ -39451,7 +39470,7 @@
         ]
       },
       "violations": [
-        "ALARM_NO_CRM"
+        "LATE_CRM"
       ]
     },
     {

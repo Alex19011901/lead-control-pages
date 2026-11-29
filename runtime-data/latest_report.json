@@ -1,5 +1,5 @@
 {
-  "alarm_no_crm": 3,
+  "alarm_no_crm": 2,
   "by_manager": {
     "no_manager_reaction": 962,
     "Максим": 131,
@@ -41,7 +41,7 @@
     "51-100": 205,
     "unknown": 217
   },
-  "late_crm": 202,
+  "late_crm": 203,
   "latest_leads": [
     {
       "created_at": "2026-11-28T20:47:45+03:00",
@@ -117,9 +117,9 @@
     },
     {
       "created_at": "2026-11-28T11:17:11+03:00",
-      "crm_entity_id": null,
-      "crm_entity_type": null,
-      "crm_found": false,
+      "crm_entity_id": 50724557,
+      "crm_entity_type": "lead",
+      "crm_found": true,
       "event_date": "",
       "event_type": "Корпоратив",
       "guests_count": 5,
@@ -130,9 +130,9 @@
       "manager_username": "Olesyagozhina",
       "name": "Миделашвили Отари Малхазович",
       "source": "САЙТ ТИЛЬДА",
-      "status": "ALARM_NO_CRM",
+      "status": "LATE_CRM",
       "violations": [
-        "ALARM_NO_CRM"
+        "LATE_CRM"
       ]
     },
     {
@@ -410,5 +410,5 @@
   "no_reaction": 0,
   "ok": 935,
   "total_leads": 1202,
-  "updated_at": "2026-11-29T08:31:06+03:00"
+  "updated_at": "2026-11-29T12:25:03+03:00"
 }

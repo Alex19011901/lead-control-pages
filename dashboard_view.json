@@ -16,7 +16,7 @@
       "end": "2026-11-28",
       "total": 5,
       "status": {
-        "ALARM_NO_CRM": 1,
+        "LATE_CRM": 1,
         "OK": 4
       },
       "source": {
@@ -50,9 +50,8 @@
       "total": 46,
       "status": {
         "OK": 38,
-        "LATE_CRM": 5,
-        "-": 2,
-        "ALARM_NO_CRM": 1
+        "LATE_CRM": 6,
+        "-": 2
       },
       "source": {
         "САЙТ ТИЛЬДА": 18,
@@ -113,9 +112,8 @@
       "total": 199,
       "status": {
         "OK": 166,
-        "LATE_CRM": 27,
-        "-": 5,
-        "ALARM_NO_CRM": 1
+        "LATE_CRM": 28,
+        "-": 5
       },
       "source": {
         "MARQUIZ": 5,
@@ -271,8 +269,8 @@
       "end": "2026-11-28",
       "total": 1202,
       "status": {
-        "LATE_CRM": 202,
-        "ALARM_NO_CRM": 3,
+        "LATE_CRM": 203,
+        "ALARM_NO_CRM": 2,
         "-": 62,
         "OK": 935
       },
@@ -1105,15 +1103,15 @@
       "date": "2026-11-28",
       "ts": "2026-11-28T11:17:11+03:00",
       "source": "САЙТ ТИЛЬДА",
-      "status": "ALARM_NO_CRM",
+      "status": "LATE_CRM",
       "channel": "TELEGRAM",
       "guest_range": "5",
       "guests": "5",
       "event_type": "Корпоратив",
       "name": "Миделашвили Отари Малхазович",
       "identifier": "79226181181",
-      "manager": "",
-      "crm_status": "",
+      "manager": "Олеся",
+      "crm_status": "Первичный контакт",
       "crm_loss_reason": ""
     },
     {
@@ -1942,24 +1940,8 @@
       "crm_loss_reason": ""
     }
   ],
-  "not_entered": [
-    {
-      "date": "2026-11-28",
-      "ts": "2026-11-28T11:17:11+03:00",
-      "source": "САЙТ ТИЛЬДА",
-      "status": "ALARM_NO_CRM",
-      "channel": "TELEGRAM",
-      "guest_range": "5",
-      "guests": "5",
-      "event_type": "Корпоратив",
-      "name": "Миделашвили Отари Малхазович",
-      "identifier": "79226181181",
-      "manager": "",
-      "crm_status": "",
-      "crm_loss_reason": ""
-    }
-  ],
-  "snapshot_generated_at": "2026-11-29T05:31:07Z",
+  "not_entered": [],
+  "snapshot_generated_at": "2026-11-29T09:25:03Z",
   "snapshot_at": "2026-11-28T20:47:45+03:00",
   "min_date": "2026-07-01",
   "max_date": "2026-11-28",
@@ -2273,7 +2255,7 @@
   "feedback_summary": {
     "total": 24,
     "no_feedback": 10,
-    "waiting": 17,
+    "waiting": 18,
     "waiting_blue": 8,
     "waiting_yellow": 6,
     "clear": 146
@@ -2292,7 +2274,7 @@
       "crm_status": "Выслано предложение",
       "first_activity_at": "",
       "first_activity_ts": null,
-      "age_seconds": 289899,
+      "age_seconds": 303936,
       "feedback_state": "NO_FEEDBACK"
     },
     {
@@ -2308,7 +2290,7 @@
       "crm_status": "Выслано предложение",
       "first_activity_at": "",
       "first_activity_ts": null,
-      "age_seconds": 384453,
+      "age_seconds": 398490,
       "feedback_state": "NO_FEEDBACK"
     },
     {
@@ -2324,7 +2306,7 @@
       "crm_status": "Первичный контакт",
       "first_activity_at": "",
       "first_activity_ts": null,
-      "age_seconds": 385309,
+      "age_seconds": 399346,
       "feedback_state": "NO_FEEDBACK"
     },
     {
@@ -2340,7 +2322,7 @@
       "crm_status": "Выслано предложение",
       "first_activity_at": "",
       "first_activity_ts": null,
-      "age_seconds": 386034,
+      "age_seconds": 400071,
       "feedback_state": "NO_FEEDBACK"
     },
     {
@@ -2356,7 +2338,7 @@
       "crm_status": "Первичный контакт",
       "first_activity_at": "",
       "first_activity_ts": null,
-      "age_seconds": 397658,
+      "age_seconds": 411695,
       "feedback_state": "NO_FEEDBACK"
     },
     {
@@ -2372,7 +2354,7 @@
       "crm_status": "Выслано предложение",
       "first_activity_at": "",
       "first_activity_ts": null,
-      "age_seconds": 499538,
+      "age_seconds": 513575,
       "feedback_state": "NO_FEEDBACK"
     },
     {
@@ -2388,7 +2370,7 @@
       "crm_status": "Выслано предложение",
       "first_activity_at": "",
       "first_activity_ts": null,
-      "age_seconds": 501305,
+      "age_seconds": 515342,
       "feedback_state": "NO_FEEDBACK"
     },
     {
@@ -2404,7 +2386,7 @@
       "crm_status": "Выслано предложение",
       "first_activity_at": "",
       "first_activity_ts": null,
-      "age_seconds": 504832,
+      "age_seconds": 518869,
       "feedback_state": "NO_FEEDBACK"
     },
     {
@@ -2420,7 +2402,7 @@
       "crm_status": "Первичный контакт",
       "first_activity_at": "",
       "first_activity_ts": null,
-      "age_seconds": 721470,
+      "age_seconds": 735507,
       "feedback_state": "NO_FEEDBACK"
     },
     {
@@ -2436,7 +2418,7 @@
       "crm_status": "Выслано предложение",
       "first_activity_at": "",
       "first_activity_ts": null,
-      "age_seconds": 721511,
+      "age_seconds": 735548,
       "feedback_state": "NO_FEEDBACK"
     },
     {
@@ -2452,7 +2434,7 @@
       "crm_status": "Выслано предложение",
       "first_activity_at": "",
       "first_activity_ts": null,
-      "age_seconds": 223440,
+      "age_seconds": 237477,
       "feedback_state": "WAITING_BLUE"
     },
     {
@@ -2468,7 +2450,7 @@
       "crm_status": "Выслано предложение",
       "first_activity_at": "",
       "first_activity_ts": null,
-      "age_seconds": 224837,
+      "age_seconds": 238874,
       "feedback_state": "WAITING_BLUE"
     },
     {
@@ -2484,7 +2466,7 @@
       "crm_status": "Выслано предложение",
       "first_activity_at": "",
       "first_activity_ts": null,
-      "age_seconds": 236550,
+      "age_seconds": 250587,
       "feedback_state": "WAITING_BLUE"
     },
     {
@@ -2500,7 +2482,7 @@
       "crm_status": "Выслано предложение",
       "first_activity_at": "",
       "first_activity_ts": null,
-      "age_seconds": 238137,
+      "age_seconds": 252174,
       "feedback_state": "WAITING_BLUE"
     },
     {
@@ -2516,7 +2498,7 @@
       "crm_status": "Выслано предложение",
       "first_activity_at": "",
       "first_activity_ts": null,
-      "age_seconds": 256123,
+      "age_seconds": 270160,
       "feedback_state": "WAITING_BLUE"
     },
     {
@@ -2532,7 +2514,7 @@
       "crm_status": "Выслано предложение",
       "first_activity_at": "",
       "first_activity_ts": null,
-      "age_seconds": 289535,
+      "age_seconds": 303572,
       "feedback_state": "WAITING_BLUE"
     },
     {
@@ -2548,7 +2530,7 @@
       "crm_status": "Выслано предложение",
       "first_activity_at": "",
       "first_activity_ts": null,
-      "age_seconds": 289749,
+      "age_seconds": 303786,
       "feedback_state": "WAITING_BLUE"
     },
     {
@@ -2564,7 +2546,7 @@
       "crm_status": "Выслано предложение",
       "first_activity_at": "",
       "first_activity_ts": null,
-      "age_seconds": 289810,
+      "age_seconds": 303847,
       "feedback_state": "WAITING_BLUE"
     },
     {
@@ -2580,7 +2562,7 @@
       "crm_status": "Первичный контакт",
       "first_activity_at": "",
       "first_activity_ts": null,
-      "age_seconds": 130217,
+      "age_seconds": 144254,
       "feedback_state": "WAITING_YELLOW"
     },
     {
@@ -2596,7 +2578,7 @@
       "crm_status": "Выслано предложение",
       "first_activity_at": "",
       "first_activity_ts": null,
-      "age_seconds": 149537,
+      "age_seconds": 163574,
       "feedback_state": "WAITING_YELLOW"
     },
     {
@@ -2612,7 +2594,7 @@
       "crm_status": "Первичный контакт",
       "first_activity_at": "",
       "first_activity_ts": null,
-      "age_seconds": 154870,
+      "age_seconds": 168907,
       "feedback_state": "WAITING_YELLOW"
     },
     {
@@ -2628,7 +2610,7 @@
       "crm_status": "Выслано предложение",
       "first_activity_at": "",
       "first_activity_ts": null,
-      "age_seconds": 155170,
+      "age_seconds": 169207,
       "feedback_state": "WAITING_YELLOW"
     },
     {
@@ -2644,7 +2626,7 @@
       "crm_status": "Выслано предложение",
       "first_activity_at": "",
       "first_activity_ts": null,
-      "age_seconds": 155843,
+      "age_seconds": 169880,
       "feedback_state": "WAITING_YELLOW"
     },
     {
@@ -2660,7 +2642,7 @@
       "crm_status": "Выслано предложение",
       "first_activity_at": "",
       "first_activity_ts": null,
-      "age_seconds": 156137,
+      "age_seconds": 170174,
       "feedback_state": "WAITING_YELLOW"
     }
   ],
