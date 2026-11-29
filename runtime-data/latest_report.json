@@ -1,9 +1,9 @@
 {
-  "alarm_no_crm": 2,
+  "alarm_no_crm": 3,
   "by_manager": {
     "no_manager_reaction": 962,
     "Максим": 131,
-    "Олеся": 108
+    "Олеся": 109
   },
   "by_source": {
     "MARQUIZ": 52,
@@ -15,27 +15,27 @@
     "Заявки хост": 694,
     "Ресторанный рейтинг": 1,
     "С улицы": 3,
-    "САЙТ ТИЛЬДА": 305,
+    "САЙТ ТИЛЬДА": 306,
     "Тильда Веранда": 56,
     "ТоМесто": 2
   },
   "event_types": {
-    "unknown": 140,
-    "Бизнес мероприятие": 63,
+    "unknown": 138,
+    "Бизнес мероприятие": 64,
     "Выпускной": 18,
     "ДР": 2,
     "Деловое мероприятие": 1,
     "Детский праздник": 8,
     "Конференция": 1,
-    "Корпоратив": 442,
+    "Корпоратив": 443,
     "Поминки": 2,
-    "Свадьба": 320,
+    "Свадьба": 321,
     "Съёмки": 3,
     "Юбилей": 201
   },
   "guest_ranges": {
     "1-20": 315,
-    "101-150": 80,
+    "101-150": 81,
     "151+": 44,
     "21-50": 340,
     "51-100": 205,
@@ -44,12 +44,30 @@
   "late_crm": 202,
   "latest_leads": [
     {
+      "created_at": "2026-11-28T20:47:45+03:00",
+      "crm_entity_id": 50719089,
+      "crm_entity_type": "lead",
+      "crm_found": true,
+      "event_date": "2027-08-14",
+      "event_type": "Свадьба",
+      "guests_count": 140,
+      "identifier": "7********33",
+      "identifier_type": "phone",
+      "lead_id": "ca621fcdaa8df758",
+      "manager": "Олеся",
+      "manager_username": "Olesyagozhina",
+      "name": "Михаил",
+      "source": "САЙТ ТИЛЬДА",
+      "status": "OK",
+      "violations": []
+    },
+    {
       "created_at": "2026-11-28T13:40:47+03:00",
-      "crm_entity_id": null,
-      "crm_entity_type": null,
-      "crm_found": false,
+      "crm_entity_id": 50719031,
+      "crm_entity_type": "lead",
+      "crm_found": true,
       "event_date": "2026-12-13",
-      "event_type": "",
+      "event_type": "Корпоратив",
       "guests_count": 60,
       "identifier": "7********66",
       "identifier_type": "phone",
@@ -58,16 +76,16 @@
       "manager_username": "",
       "name": "Банкет. Олеся",
       "source": "Заявки хост",
-      "status": "PENDING",
+      "status": "OK",
       "violations": []
     },
     {
       "created_at": "2026-11-28T12:52:50+03:00",
-      "crm_entity_id": null,
-      "crm_entity_type": null,
-      "crm_found": false,
+      "crm_entity_id": 50719055,
+      "crm_entity_type": "lead",
+      "crm_found": true,
       "event_date": "2026-11-29",
-      "event_type": "",
+      "event_type": "Бизнес мероприятие",
       "guests_count": 12,
       "identifier": "7********93",
       "identifier_type": "phone",
@@ -76,14 +94,14 @@
       "manager_username": "",
       "name": "Ирина",
       "source": "Заявки хост",
-      "status": "PENDING",
+      "status": "OK",
       "violations": []
     },
     {
       "created_at": "2026-11-28T11:54:44+03:00",
-      "crm_entity_id": null,
-      "crm_entity_type": null,
-      "crm_found": false,
+      "crm_entity_id": 50719065,
+      "crm_entity_type": "lead",
+      "crm_found": true,
       "event_date": "2026-12-01",
       "event_type": "Свадьба",
       "guests_count": 7,
@@ -94,7 +112,7 @@
       "manager_username": "",
       "name": "Свадьба. Альфира",
       "source": "Заявки хост",
-      "status": "PENDING",
+      "status": "OK",
       "violations": []
     },
     {
@@ -112,8 +130,10 @@
       "manager_username": "Olesyagozhina",
       "name": "Миделашвили Отари Малхазович",
       "source": "САЙТ ТИЛЬДА",
-      "status": "PENDING",
-      "violations": []
+      "status": "ALARM_NO_CRM",
+      "violations": [
+        "ALARM_NO_CRM"
+      ]
     },
     {
       "created_at": "2026-11-27T16:49:16+03:00",
@@ -384,29 +404,11 @@
       "source": "Заявки хост",
       "status": "OK",
       "violations": []
-    },
-    {
-      "created_at": "2026-11-26T14:37:14+03:00",
-      "crm_entity_id": 50665953,
-      "crm_entity_type": "lead",
-      "crm_found": true,
-      "event_date": "2026-12-18",
-      "event_type": "Корпоратив",
-      "guests_count": null,
-      "identifier": "@ashelginskaya",
-      "identifier_type": "telegram_username",
-      "lead_id": "be91f55021ddb150",
-      "manager": "",
-      "manager_username": "",
-      "name": "",
-      "source": "Заявка с ТГ",
-      "status": "OK",
-      "violations": []
     }
   ],
   "needs_review": 136,
   "no_reaction": 0,
-  "ok": 931,
-  "total_leads": 1201,
-  "updated_at": "2026-11-28T17:01:52+03:00"
+  "ok": 935,
+  "total_leads": 1202,
+  "updated_at": "2026-11-29T08:31:06+03:00"
 }
