@@ -1,7 +1,7 @@
 {
   "alarm_no_crm": 2,
   "by_manager": {
-    "no_manager_reaction": 965,
+    "no_manager_reaction": 967,
     "Максим": 131,
     "Олеся": 109
   },
@@ -12,15 +12,15 @@
     "ЗАЯВКА ПОЧТА": 22,
     "Заявка с ТГ": 43,
     "Заявка сайт": 3,
-    "Заявки хост": 696,
+    "Заявки хост": 697,
     "Ресторанный рейтинг": 1,
     "С улицы": 3,
-    "САЙТ ТИЛЬДА": 306,
+    "САЙТ ТИЛЬДА": 307,
     "Тильда Веранда": 57,
     "ТоМесто": 2
   },
   "event_types": {
-    "unknown": 139,
+    "unknown": 141,
     "Бизнес мероприятие": 64,
     "Выпускной": 18,
     "ДР": 2,
@@ -37,12 +37,48 @@
     "1-20": 317,
     "101-150": 81,
     "151+": 44,
-    "21-50": 340,
+    "21-50": 341,
     "51-100": 206,
-    "unknown": 217
+    "unknown": 218
   },
   "late_crm": 203,
   "latest_leads": [
+    {
+      "created_at": "2026-11-30T13:20:04+03:00",
+      "crm_entity_id": null,
+      "crm_entity_type": null,
+      "crm_found": false,
+      "event_date": "2026-12-23",
+      "event_type": "",
+      "guests_count": null,
+      "identifier": "7********37",
+      "identifier_type": "phone",
+      "lead_id": "174f4556c97219ae",
+      "manager": "",
+      "manager_username": "",
+      "name": "Марина",
+      "source": "САЙТ ТИЛЬДА",
+      "status": "PENDING",
+      "violations": []
+    },
+    {
+      "created_at": "2026-11-30T11:34:55+03:00",
+      "crm_entity_id": null,
+      "crm_entity_type": null,
+      "crm_found": false,
+      "event_date": "2026-12-25",
+      "event_type": "",
+      "guests_count": 25,
+      "identifier": "7********17",
+      "identifier_type": "phone",
+      "lead_id": "6be5fcd28200adb1",
+      "manager": "",
+      "manager_username": "",
+      "name": "Виталий",
+      "source": "Заявки хост",
+      "status": "PENDING",
+      "violations": []
+    },
     {
       "created_at": "2026-11-29T22:34:44+03:00",
       "crm_entity_id": null,
@@ -368,47 +404,11 @@
       "source": "Ресторанный рейтинг",
       "status": "OK",
       "violations": []
-    },
-    {
-      "created_at": "2026-11-26T17:02:19+03:00",
-      "crm_entity_id": 50670825,
-      "crm_entity_type": "lead",
-      "crm_found": true,
-      "event_date": "2026-11-30",
-      "event_type": "Бизнес мероприятие",
-      "guests_count": 30,
-      "identifier": "7********70",
-      "identifier_type": "phone",
-      "lead_id": "4241a0578bdfe1b8",
-      "manager": "",
-      "manager_username": "",
-      "name": "Карина",
-      "source": "Заявки хост",
-      "status": "OK",
-      "violations": []
-    },
-    {
-      "created_at": "2026-11-26T16:59:19+03:00",
-      "crm_entity_id": 50670585,
-      "crm_entity_type": "lead",
-      "crm_found": true,
-      "event_date": "2026-12-23",
-      "event_type": "Корпоратив",
-      "guests_count": 370,
-      "identifier": "7********57",
-      "identifier_type": "phone",
-      "lead_id": "5ad4908ea4dc2f2d",
-      "manager": "",
-      "manager_username": "",
-      "name": "Сергей",
-      "source": "Заявки хост",
-      "status": "OK",
-      "violations": []
     }
   ],
-  "needs_review": 136,
+  "needs_review": 138,
   "no_reaction": 0,
   "ok": 937,
-  "total_leads": 1205,
-  "updated_at": "2026-11-30T10:17:54+03:00"
+  "total_leads": 1207,
+  "updated_at": "2026-11-30T13:35:06+03:00"
 }
