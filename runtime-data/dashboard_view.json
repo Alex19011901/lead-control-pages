@@ -5,8 +5,7 @@
       "end": "2026-11-30",
       "total": 7,
       "status": {
-        "OK": 6,
-        "PENDING": 1
+        "OK": 7
       },
       "source": {
         "САЙТ ТИЛЬДА": 1,
@@ -19,8 +18,8 @@
         "MAX": 6
       },
       "guest": {
-        "1-20": 2,
-        "21-50": 4,
+        "1-20": 1,
+        "21-50": 5,
         "51-100": 1
       },
       "event": {
@@ -68,10 +67,9 @@
       "end": "2026-11-30",
       "total": 49,
       "status": {
-        "OK": 39,
+        "OK": 40,
         "LATE_CRM": 6,
-        "-": 3,
-        "PENDING": 1
+        "-": 3
       },
       "source": {
         "САЙТ ТИЛЬДА": 16,
@@ -86,8 +84,8 @@
         "MAX": 32
       },
       "guest": {
-        "21-50": 17,
-        "1-20": 20,
+        "21-50": 18,
+        "1-20": 19,
         "51-100": 11,
         "101-150": 1,
         "151+": 1
@@ -136,9 +134,8 @@
       "total": 207,
       "status": {
         "LATE_CRM": 28,
-        "OK": 172,
-        "-": 6,
-        "PENDING": 1
+        "OK": 173,
+        "-": 6
       },
       "source": {
         "Заявки хост": 134,
@@ -154,10 +151,10 @@
         "TELEGRAM": 58
       },
       "guest": {
-        "1-20": 75,
+        "1-20": 74,
         "101-150": 12,
         "51-100": 38,
-        "21-50": 89,
+        "21-50": 90,
         "151+": 5
       },
       "event": {
@@ -301,8 +298,7 @@
         "LATE_CRM": 203,
         "ALARM_NO_CRM": 2,
         "-": 63,
-        "OK": 943,
-        "PENDING": 1
+        "OK": 944
       },
       "source": {
         "САЙТ ТИЛЬДА": 307,
@@ -324,8 +320,8 @@
       },
       "guest": {
         "51-100": 266,
-        "21-50": 437,
-        "1-20": 398,
+        "21-50": 438,
+        "1-20": 397,
         "101-150": 105,
         "151+": 56,
         "Не указано": 14
@@ -1101,15 +1097,15 @@
       "date": "2026-11-30",
       "ts": "2026-11-30T18:23:25+03:00",
       "source": "Заявка с ТГ",
-      "status": "PENDING",
+      "status": "OK",
       "channel": "MAX",
-      "guest_range": "20-30",
-      "guests": "20-30",
+      "guest_range": "30",
+      "guests": "30",
       "event_type": "Свадьба",
       "name": "",
       "identifier": "ganzhinatanya",
-      "manager": "",
-      "crm_status": "",
+      "manager": "Максим",
+      "crm_status": "Выслано предложение",
       "crm_loss_reason": ""
     },
     {
@@ -1984,7 +1980,7 @@
     }
   ],
   "not_entered": [],
-  "snapshot_generated_at": "2026-11-30T16:46:08Z",
+  "snapshot_generated_at": "2026-11-30T18:01:36Z",
   "snapshot_at": "2026-11-30T18:52:22+03:00",
   "min_date": "2026-07-01",
   "max_date": "2026-11-30",
@@ -2299,7 +2295,7 @@
   "feedback_summary": {
     "total": 10,
     "no_feedback": 2,
-    "waiting": 12,
+    "waiting": 13,
     "waiting_blue": 5,
     "waiting_yellow": 3,
     "clear": 159
@@ -2318,7 +2314,7 @@
       "crm_status": "Запрошена ос",
       "first_activity_at": "",
       "first_activity_ts": null,
-      "age_seconds": 511355,
+      "age_seconds": 515883,
       "feedback_state": "NO_FEEDBACK"
     },
     {
@@ -2334,7 +2330,7 @@
       "crm_status": "Запрошена ос",
       "first_activity_at": "",
       "first_activity_ts": null,
-      "age_seconds": 512211,
+      "age_seconds": 516739,
       "feedback_state": "NO_FEEDBACK"
     },
     {
@@ -2350,7 +2346,7 @@
       "crm_status": "Выслано предложение",
       "first_activity_at": "",
       "first_activity_ts": null,
-      "age_seconds": 276439,
+      "age_seconds": 280967,
       "feedback_state": "WAITING_BLUE"
     },
     {
@@ -2366,7 +2362,7 @@
       "crm_status": "Первичный контакт",
       "first_activity_at": "",
       "first_activity_ts": null,
-      "age_seconds": 281772,
+      "age_seconds": 286300,
       "feedback_state": "WAITING_BLUE"
     },
     {
@@ -2382,7 +2378,7 @@
       "crm_status": "Выслано предложение",
       "first_activity_at": "",
       "first_activity_ts": null,
-      "age_seconds": 282072,
+      "age_seconds": 286600,
       "feedback_state": "WAITING_BLUE"
     },
     {
@@ -2398,7 +2394,7 @@
       "crm_status": "Выслано предложение",
       "first_activity_at": "",
       "first_activity_ts": null,
-      "age_seconds": 282745,
+      "age_seconds": 287273,
       "feedback_state": "WAITING_BLUE"
     },
     {
@@ -2414,7 +2410,7 @@
       "crm_status": "Выслано предложение",
       "first_activity_at": "",
       "first_activity_ts": null,
-      "age_seconds": 283039,
+      "age_seconds": 287567,
       "feedback_state": "WAITING_BLUE"
     },
     {
@@ -2430,7 +2426,7 @@
       "crm_status": "Выслано предложение",
       "first_activity_at": "",
       "first_activity_ts": null,
-      "age_seconds": 161397,
+      "age_seconds": 165925,
       "feedback_state": "WAITING_YELLOW"
     },
     {
@@ -2446,7 +2442,7 @@
       "crm_status": "Предбронь",
       "first_activity_at": "",
       "first_activity_ts": null,
-      "age_seconds": 161521,
+      "age_seconds": 166049,
       "feedback_state": "WAITING_YELLOW"
     },
     {
@@ -2462,7 +2458,7 @@
       "crm_status": "Выслано предложение",
       "first_activity_at": "",
       "first_activity_ts": null,
-      "age_seconds": 161777,
+      "age_seconds": 166305,
       "feedback_state": "WAITING_YELLOW"
     }
   ],
