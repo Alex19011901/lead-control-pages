@@ -1,7 +1,7 @@
 {
   "alarm_no_crm": 2,
   "by_manager": {
-    "no_manager_reaction": 964,
+    "no_manager_reaction": 965,
     "Максим": 131,
     "Олеся": 109
   },
@@ -16,7 +16,7 @@
     "Ресторанный рейтинг": 1,
     "С улицы": 3,
     "САЙТ ТИЛЬДА": 306,
-    "Тильда Веранда": 56,
+    "Тильда Веранда": 57,
     "ТоМесто": 2
   },
   "event_types": {
@@ -29,12 +29,12 @@
     "Конференция": 1,
     "Корпоратив": 443,
     "Поминки": 2,
-    "Свадьба": 322,
+    "Свадьба": 323,
     "Съёмки": 3,
     "Юбилей": 201
   },
   "guest_ranges": {
-    "1-20": 316,
+    "1-20": 317,
     "101-150": 81,
     "151+": 44,
     "21-50": 340,
@@ -44,12 +44,30 @@
   "late_crm": 203,
   "latest_leads": [
     {
-      "created_at": "2026-11-29T14:34:40+03:00",
+      "created_at": "2026-11-29T22:34:44+03:00",
       "crm_entity_id": null,
       "crm_entity_type": null,
       "crm_found": false,
-      "event_date": "2026-12-16",
+      "event_date": "2026-12-23",
       "event_type": "",
+      "guests_count": 15,
+      "identifier": "7********37",
+      "identifier_type": "phone",
+      "lead_id": "b7fb27d8c232c62a",
+      "manager": "",
+      "manager_username": "",
+      "name": "Марина",
+      "source": "Тильда Веранда",
+      "status": "-",
+      "violations": []
+    },
+    {
+      "created_at": "2026-11-29T14:34:40+03:00",
+      "crm_entity_id": 50734725,
+      "crm_entity_type": "lead",
+      "crm_found": true,
+      "event_date": "2026-12-16",
+      "event_type": "Свадьба",
       "guests_count": 7,
       "identifier": "7********85",
       "identifier_type": "phone",
@@ -58,14 +76,14 @@
       "manager_username": "",
       "name": "Елена",
       "source": "Заявки хост",
-      "status": "PENDING",
+      "status": "OK",
       "violations": []
     },
     {
       "created_at": "2026-11-29T14:18:04+03:00",
-      "crm_entity_id": null,
-      "crm_entity_type": null,
-      "crm_found": false,
+      "crm_entity_id": 50734703,
+      "crm_entity_type": "lead",
+      "crm_found": true,
       "event_date": "",
       "event_type": "Свадьба",
       "guests_count": 75,
@@ -76,7 +94,7 @@
       "manager_username": "",
       "name": "Свадьба. Макар",
       "source": "Заявки хост",
-      "status": "PENDING",
+      "status": "OK",
       "violations": []
     },
     {
@@ -386,29 +404,11 @@
       "source": "Заявки хост",
       "status": "OK",
       "violations": []
-    },
-    {
-      "created_at": "2026-11-26T16:07:17+03:00",
-      "crm_entity_id": 50670563,
-      "crm_entity_type": "lead",
-      "crm_found": true,
-      "event_date": "2026-12-28",
-      "event_type": "Корпоратив",
-      "guests_count": 80,
-      "identifier": "7********16",
-      "identifier_type": "phone",
-      "lead_id": "595264130b8c6eeb",
-      "manager": "",
-      "manager_username": "",
-      "name": "Анна",
-      "source": "Заявки хост",
-      "status": "OK",
-      "violations": []
     }
   ],
   "needs_review": 136,
   "no_reaction": 0,
-  "ok": 935,
-  "total_leads": 1204,
-  "updated_at": "2026-11-29T17:04:27+03:00"
+  "ok": 937,
+  "total_leads": 1205,
+  "updated_at": "2026-11-30T08:35:52+03:00"
 }
