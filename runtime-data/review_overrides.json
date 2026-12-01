@@ -1277,6 +1277,62 @@
       "decision": "IGNORE",
       "decided_at": "2026-11-30T17:35:00Z",
       "original_text": "👍🏻"
+    },
+    {
+      "channel": "MAX",
+      "chat_id": -71704692523093,
+      "message_id": "mid.ffffbec8f345ffab01a230fb3be010e0",
+      "decision": "IGNORE",
+      "decided_at": "2026-12-01T15:45:00Z",
+      "original_text": "89035259710.  Эльвира\nhttps://i.oneme.ru/i?r=B0xHQN0Qr3SEKX3_pN0Br_a4Lch-HEIpBj_oT6KIU4ONlHgVU28NSDxcQZdEcIRsrTUSAfj2wz7ZyAj9IDaUOsZl1OpYcJ0dir3GFEA"
+    },
+    {
+      "channel": "MAX",
+      "chat_id": -71704692523093,
+      "message_id": "mid.ffffbec8f345ffab01a231461231612c",
+      "decision": "IGNORE",
+      "decided_at": "2026-12-01T15:45:00Z",
+      "original_text": "Меню им скинул"
+    },
+    {
+      "channel": "MAX",
+      "chat_id": -71704692523093,
+      "message_id": "mid.ffffbec8f345ffab01a2315479925091",
+      "decision": "HOST",
+      "decided_at": "2026-12-01T15:45:00Z",
+      "original_text": "89672098004\nЛюдмила КП в ватсап. Не может сегодня говорить по телефону",
+      "lead_fields": {
+        "name": "Людмила",
+        "phone_raw": "89672098004",
+        "description": "89672098004\nЛюдмила КП в ватсап. Не может сегодня говорить по телефону"
+      }
+    },
+    {
+      "channel": "MAX",
+      "chat_id": -71704692523093,
+      "message_id": "mid.ffffbec8f345ffab01a231978b254a3d",
+      "decision": "TG_LEAD",
+      "decided_at": "2026-12-01T15:45:00Z",
+      "original_text": "Здравствуйте! Меня зовут Диля, менеджер агентства Mimi party.\nУ наших клиентов планируется торжество 21 августа (суббота). На 40-45 человек, сориентируйте, пожалуйста, по условиям)",
+      "lead_fields": {
+        "name": "Диля",
+        "telegram_username": "@dilishik",
+        "event_date_raw": "21 августа (суббота)",
+        "event_date": "2027-08-21",
+        "guests_raw": "40-45",
+        "description": "Здравствуйте! Меня зовут Диля, менеджер агентства Mimi party.\nУ наших клиентов планируется торжество 21 августа (суббота). На 40-45 человек, сориентируйте, пожалуйста, по условиям)\n@dilishik"
+      },
+      "linked_contact_message_id": "mid.ffffbec8f345ffab01a23197add77727",
+      "decision_note": "Пользователь подтвердил, что сообщения с текстом и Telegram-контактом — одна заявка. Год мероприятия определён по дате сообщения и указанному дню недели; диапазон гостей сохранён без округления."
+    },
+    {
+      "channel": "MAX",
+      "chat_id": -71704692523093,
+      "message_id": "mid.ffffbec8f345ffab01a23197add77727",
+      "decision": "IGNORE",
+      "decided_at": "2026-12-01T15:45:00Z",
+      "original_text": "@dilishik",
+      "linked_to_message_id": "mid.ffffbec8f345ffab01a231978b254a3d"
     }
   ],
   "schema_version": 1
