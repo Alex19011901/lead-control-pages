@@ -39781,26 +39781,47 @@
       "channel": "TELEGRAM",
       "crm": {
         "ambiguity_count": 0,
-        "created_at": null,
-        "entity_id": null,
-        "entity_type": null,
-        "event_type": null,
-        "found": false,
-        "responsible_user_id": null,
-        "responsible_user_name": null,
-        "updated_at": null
+        "created_at": 1796106391,
+        "entity_id": 50762349,
+        "entity_type": "lead",
+        "event_type": "Свадьба",
+        "found": true,
+        "guests": "20",
+        "guests_source": "CRM",
+        "responsible_user_id": 12982830,
+        "responsible_user_name": "Максим",
+        "updated_at": 1796110006
       },
-      "crm_created_at": null,
-      "crm_found": false,
+      "crm_created_at": 1796106391,
+      "crm_feedback": {
+        "closed_at": null,
+        "crm_lead_id": 50762349,
+        "deadline_at": 1796418000,
+        "excluded": false,
+        "first_activity_at": null,
+        "lead_created_at": 1796106391,
+        "loss_reason_checked": true,
+        "loss_reason_id": null,
+        "loss_reason_name": "",
+        "pipeline_id": 10081590,
+        "responsible_user_id": 12982830,
+        "rule_version": 6,
+        "state": "WAITING",
+        "status_id": 79927038,
+        "status_name": "Выслано предложение"
+      },
+      "crm_found": true,
       "crm_required": true,
-      "crm_responsible": null,
+      "crm_responsible": 12982830,
       "deadline_msk_ts": 1796158799,
+      "event_type": "Свадьба",
+      "event_type_source": "CRM",
       "fields": {
         "category": "САЙТ ТИЛЬДА",
         "description": "Содержание заявки:\nName: Софико\nPhone: +79034440062\nДата: 07-02-2027\nКол-во_гостей: 20\nCheckbox: yes\npage_url: https://moscowbanket.ru/aboutus#dati\npage_referrer: https://moscowbanket.ru/page66576519.html\nform_submit_timestamp: 1796077265\nmetrika_client_id: 179607673989705177\nym_client_id: 179607673989705177\nym_clientid: 179607673989705177\nym_uid: 179607673989705177\n_ym_uid: 179607673989705177\nclient_id: 179607673989705177\nclientid: 179607673989705177\nyandex_client_id: 179607673989705177\nya_client_id: 179607673989705177\n\nДополнительная информация:\nКод заявки: 2925975:8852664702\nКод блока: rec1193957381\nhttps://moscowbanket.ru/aboutus#dati\n-----",
         "event_date": "2027-02-07",
         "event_date_raw": "07-02-2027",
-        "event_type": "",
+        "event_type": "Свадьба",
         "form_submit_timestamp": 1796077265,
         "guests_count": 20,
         "metrika_client_id": "179607673989705177",
@@ -39820,13 +39841,26 @@
       },
       "last_seen_at": "2026-12-01T01:21:06+03:00",
       "last_seen_ts": 1796077266,
-      "manager_reaction": null,
+      "manager_reaction": {
+        "name": "Максим",
+        "reacted_at": "2026-12-01T08:47:31+03:00",
+        "reacted_ts": 1796104051,
+        "reaction": [
+          {
+            "emoji": "👍",
+            "type": "emoji"
+          }
+        ],
+        "update_id": 185609387,
+        "user_id": 392177002,
+        "username": "empairbey"
+      },
       "received_at": "2026-12-01T01:21:06+03:00",
       "sender_name": "TildaForms",
       "sender_user_id": 265299531,
       "sender_username": "TildaFormsBot",
       "source": "САЙТ ТИЛЬДА",
-      "status": "PENDING",
+      "status": "OK",
       "telegram": {
         "chat_id": -1001645768111,
         "message_ids": [
@@ -39834,6 +39868,198 @@
         ],
         "update_ids": [
           185609386
+        ]
+      },
+      "violations": []
+    },
+    {
+      "category": "САЙТ ТИЛЬДА",
+      "channel": "TELEGRAM",
+      "crm": {
+        "ambiguity_count": 0,
+        "created_at": 1796108663,
+        "entity_id": 50763175,
+        "entity_type": "lead",
+        "event_type": "Свадьба",
+        "found": true,
+        "guests": "60",
+        "guests_source": "CRM",
+        "responsible_user_id": 12982830,
+        "responsible_user_name": "Максим",
+        "updated_at": 1796116739
+      },
+      "crm_created_at": 1796108663,
+      "crm_feedback": {
+        "closed_at": null,
+        "crm_lead_id": 50763175,
+        "deadline_at": 1796418000,
+        "excluded": false,
+        "first_activity_at": null,
+        "lead_created_at": 1796108663,
+        "loss_reason_checked": true,
+        "loss_reason_id": null,
+        "loss_reason_name": "",
+        "pipeline_id": 10081590,
+        "responsible_user_id": 12982830,
+        "rule_version": 6,
+        "state": "WAITING",
+        "status_id": 79927034,
+        "status_name": "Первичный контакт"
+      },
+      "crm_found": true,
+      "crm_required": true,
+      "crm_responsible": 12982830,
+      "deadline_msk_ts": 1796158799,
+      "event_type": "Свадьба",
+      "event_type_source": "CRM",
+      "fields": {
+        "category": "САЙТ ТИЛЬДА",
+        "description": "Содержание заявки:\nName: Алина Сергеева\nPhone: +79525379181\nДата: 10-08-2027\nКол-во_гостей: 60\nCheckbox: yes\npage_url: https://moscowbanket.ru/#dati\npage_referrer: https://svetliy-moscow.ru/\nform_submit_timestamp: 1796107721\nmetrika_client_id: 1796107588237009288\nym_client_id: 1796107588237009288\nym_clientid: 1796107588237009288\nym_uid: 1796107588237009288\n_ym_uid: 1796107588237009288\nclient_id: 1796107588237009288\nclientid: 1796107588237009288\nyandex_client_id: 1796107588237009288\nya_client_id: 1796107588237009288\n\nДополнительная информация:\nКод заявки: 2925975:8853123492\nКод блока: rec1193957381\nhttps://moscowbanket.ru/#dati\n-----",
+        "event_date": "2027-08-10",
+        "event_date_raw": "10-08-2027",
+        "event_type": "Свадьба",
+        "form_submit_timestamp": 1796107721,
+        "guests_count": 60,
+        "metrika_client_id": "1796107588237009288",
+        "name": "Алина Сергеева",
+        "phone_digits": "79525379181",
+        "phone_raw": "+79525379181",
+        "source": "САЙТ ТИЛЬДА",
+        "telegram_username": "",
+        "yclid": ""
+      },
+      "first_seen_at": "2026-12-01T09:48:43+03:00",
+      "first_seen_ts": 1796107723,
+      "id": "53067ba6eac8a8a0",
+      "identifier": {
+        "type": "phone",
+        "value": "79525379181"
+      },
+      "last_seen_at": "2026-12-01T09:48:43+03:00",
+      "last_seen_ts": 1796107723,
+      "manager_reaction": {
+        "name": "Максим",
+        "reacted_at": "2026-12-01T09:53:28+03:00",
+        "reacted_ts": 1796108008,
+        "reaction": [
+          {
+            "emoji": "👍",
+            "type": "emoji"
+          }
+        ],
+        "update_id": 185609389,
+        "user_id": 392177002,
+        "username": "empairbey"
+      },
+      "received_at": "2026-12-01T09:48:43+03:00",
+      "sender_name": "TildaForms",
+      "sender_user_id": 265299531,
+      "sender_username": "TildaFormsBot",
+      "source": "САЙТ ТИЛЬДА",
+      "status": "OK",
+      "telegram": {
+        "chat_id": -1001645768111,
+        "message_ids": [
+          6508
+        ],
+        "update_ids": [
+          185609388
+        ]
+      },
+      "violations": []
+    },
+    {
+      "category": "САЙТ ТИЛЬДА",
+      "channel": "TELEGRAM",
+      "crm": {
+        "ambiguity_count": 0,
+        "created_at": 1796117605,
+        "entity_id": 50766725,
+        "entity_type": "lead",
+        "event_type": "Свадьба",
+        "found": true,
+        "guests": "30",
+        "guests_source": "CRM",
+        "responsible_user_id": 12982830,
+        "responsible_user_name": "Максим",
+        "updated_at": 1796121226
+      },
+      "crm_created_at": 1796117605,
+      "crm_feedback": {
+        "closed_at": null,
+        "crm_lead_id": 50766725,
+        "deadline_at": 1796418000,
+        "excluded": false,
+        "first_activity_at": null,
+        "lead_created_at": 1796117605,
+        "loss_reason_checked": true,
+        "loss_reason_id": null,
+        "loss_reason_name": "",
+        "pipeline_id": 10081590,
+        "responsible_user_id": 12982830,
+        "rule_version": 6,
+        "state": "WAITING",
+        "status_id": 79927038,
+        "status_name": "Выслано предложение"
+      },
+      "crm_found": true,
+      "crm_required": true,
+      "crm_responsible": 12982830,
+      "deadline_msk_ts": 1796158799,
+      "event_type": "Свадьба",
+      "event_type_source": "CRM",
+      "fields": {
+        "category": "САЙТ ТИЛЬДА",
+        "description": "Содержание заявки:\nName: Анастасия\nPhone: +79856845020\nколичество_гостей: 30\nDate: 22/04/2027\nCheckbox: yes\npage_url: https://moscowbanket.ru/#rec917519779\npage_referrer: https://svetliy-moscow.ru/\nform_submit_timestamp: 1796114374\nmetrika_client_id: 1786636696681229770\nym_client_id: 1786636696681229770\nym_clientid: 1786636696681229770\nym_uid: 1786636696681229770\n_ym_uid: 1786636696681229770\nclient_id: 1786636696681229770\nclientid: 1786636696681229770\nyandex_client_id: 1786636696681229770\nya_client_id: 1786636696681229770\n\nДополнительная информация:\nКод заявки: 2925975:8853410933\nКод блока: rec1191803796\nhttps://moscowbanket.ru/#rec917519779\nUTM source: yandex_direct\nUTM medium: cpc\nUTM campaign: bankety_konverii_rsya\nUTM term: банкет цао\n-----",
+        "event_date": "2027-04-22",
+        "event_date_raw": "22/04/2027",
+        "event_type": "Свадьба",
+        "form_submit_timestamp": 1796114374,
+        "guests_count": 30,
+        "metrika_client_id": "1786636696681229770",
+        "name": "Анастасия",
+        "phone_digits": "79856845020",
+        "phone_raw": "+79856845020",
+        "source": "САЙТ ТИЛЬДА",
+        "telegram_username": "",
+        "yclid": ""
+      },
+      "first_seen_at": "2026-12-01T11:39:16+03:00",
+      "first_seen_ts": 1796114356,
+      "id": "89b4ce2b1bb41f63",
+      "identifier": {
+        "type": "phone",
+        "value": "79856845020"
+      },
+      "last_seen_at": "2026-12-01T11:39:16+03:00",
+      "last_seen_ts": 1796114356,
+      "manager_reaction": {
+        "name": "Максим",
+        "reacted_at": "2026-12-01T12:22:31+03:00",
+        "reacted_ts": 1796116951,
+        "reaction": [
+          {
+            "emoji": "👍",
+            "type": "emoji"
+          }
+        ],
+        "update_id": 185609391,
+        "user_id": 392177002,
+        "username": "empairbey"
+      },
+      "received_at": "2026-12-01T11:39:16+03:00",
+      "sender_name": "TildaForms",
+      "sender_user_id": 265299531,
+      "sender_username": "TildaFormsBot",
+      "source": "САЙТ ТИЛЬДА",
+      "status": "OK",
+      "telegram": {
+        "chat_id": -1001645768111,
+        "message_ids": [
+          6509
+        ],
+        "update_ids": [
+          185609390
         ]
       },
       "violations": []
@@ -125745,6 +125971,97 @@
       "sender_user_id": 162410798,
       "source": "Тильда Веранда",
       "status": "-",
+      "username": "",
+      "violations": []
+    },
+    {
+      "category": "HOST",
+      "channel": "MAX",
+      "crm": {
+        "ambiguity_count": 0,
+        "created_at": 1796124552,
+        "entity_id": 50769693,
+        "entity_type": "lead",
+        "event_type": "Свадьба",
+        "found": true,
+        "guests": "20",
+        "guests_source": "CRM",
+        "responsible_user_id": 12982830,
+        "responsible_user_name": "Максим",
+        "updated_at": 1796132466
+      },
+      "crm_created_at": 1796124552,
+      "crm_feedback": {
+        "closed_at": null,
+        "crm_lead_id": 50769693,
+        "deadline_at": 1796418000,
+        "excluded": false,
+        "first_activity_at": null,
+        "lead_created_at": 1796124552,
+        "loss_reason_checked": true,
+        "loss_reason_id": null,
+        "loss_reason_name": "",
+        "pipeline_id": 10081590,
+        "responsible_user_id": 12982830,
+        "rule_version": 6,
+        "state": "WAITING",
+        "status_id": 79927034,
+        "status_name": "Первичный контакт"
+      },
+      "crm_found": true,
+      "crm_required": true,
+      "crm_responsible": 12982830,
+      "deadline_msk_ts": 1796158799,
+      "event_date": "2026-01-30",
+      "event_type": "Свадьба",
+      "event_type_source": "CRM",
+      "fields": {
+        "category": "HOST",
+        "email": "",
+        "event_date": "2026-01-30",
+        "event_date_raw": "30 января",
+        "event_type": "Свадьба",
+        "guests_count": 20,
+        "guests_max": null,
+        "guests_min": null,
+        "guests_raw": "20 перс",
+        "name": "Людмила",
+        "phone_digits": "79261280527",
+        "phone_raw": "+79261280527",
+        "source": "Заявки хост",
+        "telegram_username": ""
+      },
+      "first_seen_at": "2026-12-01T13:33:41+03:00",
+      "first_seen_ts": 1796121221,
+      "guests": 20,
+      "guests_max": null,
+      "guests_min": null,
+      "guests_raw": "20 перс",
+      "id": "8355888a0383e58f",
+      "identifier": {
+        "type": "phone",
+        "value": "79261280527"
+      },
+      "last_seen_at": "2026-12-01T13:33:41+03:00",
+      "last_seen_ts": 1796121221,
+      "manager_reaction": null,
+      "max": {
+        "chat_id": -71704692523093,
+        "message_ids": [
+          "mid.ffffbec8f345ffab01a2312ad7a92b1f"
+        ],
+        "sender_name": "Дмитрий Жуков",
+        "sender_user_id": 201560258,
+        "sender_username": null
+      },
+      "message_id": "mid.ffffbec8f345ffab01a2312ad7a92b1f",
+      "name": "Людмила",
+      "phone": "+79261280527",
+      "received_at": "2026-12-01T13:33:41+03:00",
+      "sender_name": "Дмитрий Жуков",
+      "sender_user_id": 201560258,
+      "source": "Заявки хост",
+      "status": "OK",
       "username": "",
       "violations": []
     }
