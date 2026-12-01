@@ -39096,7 +39096,7 @@
         "pipeline_id": 10081590,
         "responsible_user_id": 12982830,
         "rule_version": 6,
-        "state": "WAITING",
+        "state": "NO_FEEDBACK",
         "status_id": 79927038,
         "status_name": "Выслано предложение"
       },
@@ -39251,7 +39251,7 @@
         "pipeline_id": 10081590,
         "responsible_user_id": 12982830,
         "rule_version": 6,
-        "state": "WAITING",
+        "state": "NO_FEEDBACK",
         "status_id": 79927038,
         "status_name": "Выслано предложение"
       },
@@ -39772,6 +39772,68 @@
         ],
         "update_ids": [
           185609375
+        ]
+      },
+      "violations": []
+    },
+    {
+      "category": "САЙТ ТИЛЬДА",
+      "channel": "TELEGRAM",
+      "crm": {
+        "ambiguity_count": 0,
+        "created_at": null,
+        "entity_id": null,
+        "entity_type": null,
+        "event_type": null,
+        "found": false,
+        "responsible_user_id": null,
+        "responsible_user_name": null,
+        "updated_at": null
+      },
+      "crm_created_at": null,
+      "crm_found": false,
+      "crm_required": true,
+      "crm_responsible": null,
+      "deadline_msk_ts": 1796158799,
+      "fields": {
+        "category": "САЙТ ТИЛЬДА",
+        "description": "Содержание заявки:\nName: Софико\nPhone: +79034440062\nДата: 07-02-2027\nКол-во_гостей: 20\nCheckbox: yes\npage_url: https://moscowbanket.ru/aboutus#dati\npage_referrer: https://moscowbanket.ru/page66576519.html\nform_submit_timestamp: 1796077265\nmetrika_client_id: 179607673989705177\nym_client_id: 179607673989705177\nym_clientid: 179607673989705177\nym_uid: 179607673989705177\n_ym_uid: 179607673989705177\nclient_id: 179607673989705177\nclientid: 179607673989705177\nyandex_client_id: 179607673989705177\nya_client_id: 179607673989705177\n\nДополнительная информация:\nКод заявки: 2925975:8852664702\nКод блока: rec1193957381\nhttps://moscowbanket.ru/aboutus#dati\n-----",
+        "event_date": "2027-02-07",
+        "event_date_raw": "07-02-2027",
+        "event_type": "",
+        "form_submit_timestamp": 1796077265,
+        "guests_count": 20,
+        "metrika_client_id": "179607673989705177",
+        "name": "Софико",
+        "phone_digits": "79034440062",
+        "phone_raw": "+79034440062",
+        "source": "САЙТ ТИЛЬДА",
+        "telegram_username": "",
+        "yclid": ""
+      },
+      "first_seen_at": "2026-12-01T01:21:06+03:00",
+      "first_seen_ts": 1796077266,
+      "id": "3523706029e592d0",
+      "identifier": {
+        "type": "phone",
+        "value": "79034440062"
+      },
+      "last_seen_at": "2026-12-01T01:21:06+03:00",
+      "last_seen_ts": 1796077266,
+      "manager_reaction": null,
+      "received_at": "2026-12-01T01:21:06+03:00",
+      "sender_name": "TildaForms",
+      "sender_user_id": 265299531,
+      "sender_username": "TildaFormsBot",
+      "source": "САЙТ ТИЛЬДА",
+      "status": "PENDING",
+      "telegram": {
+        "chat_id": -1001645768111,
+        "message_ids": [
+          6507
+        ],
+        "update_ids": [
+          185609386
         ]
       },
       "violations": []
@@ -116240,22 +116302,6 @@
     {
       "category": "HOST",
       "channel": "MAX",
-      "closed_not_realized": {
-        "closed_at": 1795679165,
-        "crm_lead_id": 50294907,
-        "last_comment": "Максим, доброго утра!\nСпасибо, откажусь в этот раз. Решили всё же найти зал поближе к работе. Но мне очень понравился ваш ресторан, так что следующие мероприятия будем планировать у вас)",
-        "last_comment_at": 1795679161,
-        "last_record_at": 1795679161,
-        "last_record_author": "Лаура",
-        "last_record_display": "Максим, доброго утра!\nСпасибо, откажусь в этот раз. Решили всё же найти зал поближе к работе. Но мне очень понравился ваш ресторан, так что следующие мероприятия будем планировать у вас)",
-        "last_record_errors": [],
-        "last_record_id": "b0e1f963-d4c6-4490-8836-49cf0b98818d",
-        "last_record_rule_version": 5,
-        "last_record_status": "VERIFIED",
-        "last_record_type": "entity_direct_message",
-        "loss_reason_id": 21779746,
-        "loss_reason_name": "Выбрали других"
-      },
       "crm": {
         "ambiguity_count": 0,
         "created_at": 1794400299,
@@ -121627,22 +121673,6 @@
     {
       "category": "HOST",
       "channel": "MAX",
-      "closed_not_realized": {
-        "closed_at": 1795679405,
-        "crm_lead_id": 50559263,
-        "last_comment": "не акт",
-        "last_comment_at": 1795679398,
-        "last_record_at": 1795679398,
-        "last_record_author": "Лаура",
-        "last_record_display": "не акт",
-        "last_record_errors": [],
-        "last_record_id": "c436c36b-ecc3-4001-82b9-0cc436fd9637",
-        "last_record_rule_version": 5,
-        "last_record_status": "VERIFIED",
-        "last_record_type": "entity_direct_message",
-        "loss_reason_id": 21779738,
-        "loss_reason_name": "Пропала потребность"
-      },
       "crm": {
         "ambiguity_count": 0,
         "created_at": 1795336734,
@@ -123439,22 +123469,6 @@
     {
       "category": "HOST",
       "channel": "MAX",
-      "closed_not_realized": {
-        "closed_at": 1795696077,
-        "crm_lead_id": 50666887,
-        "last_comment": "др не рассм",
-        "last_comment_at": 1795696079,
-        "last_record_at": 1795696079,
-        "last_record_author": "",
-        "last_record_display": "др не рассм",
-        "last_record_errors": [],
-        "last_record_id": "326650327",
-        "last_record_rule_version": 5,
-        "last_record_status": "VERIFIED",
-        "last_record_type": "common",
-        "loss_reason_id": 21780202,
-        "loss_reason_name": "Дата занята"
-      },
       "crm": {
         "ambiguity_count": 0,
         "created_at": 1795696077,
@@ -123658,22 +123672,6 @@
     {
       "category": "HOST",
       "channel": "MAX",
-      "closed_not_realized": {
-        "closed_at": 1795705519,
-        "crm_lead_id": 50670585,
-        "last_comment": "др не рассм",
-        "last_comment_at": 1795705520,
-        "last_record_at": 1795705520,
-        "last_record_author": "",
-        "last_record_display": "др не рассм",
-        "last_record_errors": [],
-        "last_record_id": "326673339",
-        "last_record_rule_version": 5,
-        "last_record_status": "VERIFIED",
-        "last_record_type": "common",
-        "loss_reason_id": 21780202,
-        "loss_reason_name": "Дата занята"
-      },
       "crm": {
         "ambiguity_count": 0,
         "created_at": 1795705519,
@@ -124046,7 +124044,7 @@
         "pipeline_id": 10081590,
         "responsible_user_id": 12982830,
         "rule_version": 6,
-        "state": "WAITING",
+        "state": "NO_FEEDBACK",
         "status_id": 79927038,
         "status_name": "Выслано предложение"
       },
@@ -124265,7 +124263,7 @@
         "pipeline_id": 10081590,
         "responsible_user_id": 12982830,
         "rule_version": 6,
-        "state": "WAITING",
+        "state": "NO_FEEDBACK",
         "status_id": 79927034,
         "status_name": "Первичный контакт"
       },
@@ -124354,7 +124352,7 @@
         "pipeline_id": 10081590,
         "responsible_user_id": 12982830,
         "rule_version": 6,
-        "state": "WAITING",
+        "state": "NO_FEEDBACK",
         "status_id": 79927038,
         "status_name": "Выслано предложение"
       },
@@ -125685,6 +125683,70 @@
       "status": "OK",
       "username": "",
       "violations": []
+    },
+    {
+      "category": "TILDA_VERANDA",
+      "channel": "MAX",
+      "crm": {
+        "found": false,
+        "required": false
+      },
+      "crm_check_status": "NOT_REQUIRED",
+      "crm_created_at": null,
+      "crm_found": false,
+      "crm_required": false,
+      "crm_responsible": null,
+      "deadline_msk_ts": 1796158799,
+      "event_date": "2026-12-21",
+      "fields": {
+        "category": "TILDA_VERANDA",
+        "email": "",
+        "event_date": "2026-12-21",
+        "event_date_raw": "21-12-2026",
+        "event_type": "",
+        "guests_count": 12,
+        "guests_max": null,
+        "guests_min": null,
+        "guests_raw": "",
+        "name": "Анна",
+        "phone_digits": "79031126783",
+        "phone_raw": "+79031126783",
+        "source": "Тильда Веранда",
+        "telegram_username": ""
+      },
+      "first_seen_at": "2026-12-01T08:18:39+03:00",
+      "first_seen_ts": 1796102319,
+      "guests": 12,
+      "guests_max": null,
+      "guests_min": null,
+      "guests_raw": "",
+      "id": "042d209a897d7db1",
+      "identifier": {
+        "type": "phone",
+        "value": "79031126783"
+      },
+      "last_seen_at": "2026-12-01T08:18:39+03:00",
+      "last_seen_ts": 1796102319,
+      "manager_reaction": null,
+      "max": {
+        "chat_id": -71704692523093,
+        "message_ids": [
+          "mid.ffffbec8f345ffab01a2300a6e4a0824"
+        ],
+        "sender_name": "TildaForms",
+        "sender_user_id": 162410798,
+        "sender_username": "tildaforms_bot"
+      },
+      "message_id": "mid.ffffbec8f345ffab01a2300a6e4a0824",
+      "name": "Анна",
+      "phone": "+79031126783",
+      "received_at": "2026-12-01T08:18:39+03:00",
+      "sender_name": "TildaForms",
+      "sender_user_id": 162410798,
+      "source": "Тильда Веранда",
+      "status": "-",
+      "username": "",
+      "violations": []
     }
   ],
   "pipeline_activity": {
@@ -125891,7 +125953,7 @@
         "sort": 11000
       }
     ],
-    "today": "2026-11-30",
+    "today": "2026-12-01",
     "total_movements": 212,
     "weeks": [
       {
