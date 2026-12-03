@@ -8,6 +8,20 @@ from ..normalize import normalize_phone, parse_event_date
 
 SOURCE = "MARQUIZ"
 
+# Exact, confirmed test markers. Do not exclude arbitrary similar names or numbers.
+TEST_NAMES = {"test", "тест", "test@marquiz.ru", "test lead", "тестовая заявка"}
+TEST_PHONES = {"79111111111", "9111111111"}
+
+
+def marquiz_test_reason(lead: dict[str, Any]) -> str:
+    if str(lead.get("source") or "").strip().casefold() != SOURCE.casefold():
+        return ""
+    if str(lead.get("name") or "").strip().casefold() in TEST_NAMES:
+        return "test_name"
+    if normalize_phone(str(lead.get("phone_digits") or lead.get("phone_raw") or "")) in TEST_PHONES:
+        return "test_phone"
+    return ""
+
 
 def parse_marquiz_message(message: dict[str, Any]) -> dict[str, Any] | None:
     if not _is_marquiz_sender(message):
@@ -25,7 +39,7 @@ def parse_marquiz_message(message: dict[str, Any]) -> dict[str, Any] | None:
     event_date_raw = _answer_after_question(text, "Уточните дату Вашего мероприятия?")
     event_format = _answer_after_question(text, "Какой формат мероприятия интересует?")
 
-    return {
+    lead = {
         "source": SOURCE,
         "name": name,
         "phone_raw": phone_raw,
@@ -39,6 +53,10 @@ def parse_marquiz_message(message: dict[str, Any]) -> dict[str, Any] | None:
         "event_format": event_format,
         "description": text.strip(),
     }
+    reason = marquiz_test_reason(lead)
+    if reason:
+        lead["ignored_reason"] = reason
+    return lead
 
 
 def _is_marquiz_sender(message: dict[str, Any]) -> bool:

@@ -15,6 +15,7 @@ from .normalize import (
     unix_to_moscow_iso,
 )
 from .parsers import parse_message
+from .parsers.marquiz import marquiz_test_reason
 from .parsers.max_leads import (
     BUSINESS_SOURCES,
     IGNORE,
@@ -121,6 +122,10 @@ def rebuild_leads_and_needs_review(
             continue
 
         lead_data = event["lead"]
+        # Recheck historical Marquiz messages saved before the test filter existed.
+        # Keep the original raw event; never construct a CRM/dashboard lead from it.
+        if marquiz_test_reason(lead_data):
+            continue
         created_at = int(event["telegram_date"])
         message_id = int(event["message_id"])
         identifier_type, identifier_value = _lead_identifier(lead_data, message_id)
