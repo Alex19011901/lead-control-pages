@@ -1,7 +1,7 @@
 {
   "alarm_no_crm": 2,
   "by_manager": {
-    "no_manager_reaction": 994,
+    "no_manager_reaction": 995,
     "Максим": 136,
     "Олеся": 112
   },
@@ -10,7 +10,7 @@
     "Restoran.Cafe": 3,
     "WedWed": 17,
     "ЗАЯВКА ПОЧТА": 22,
-    "Заявка с ТГ": 46,
+    "Заявка с ТГ": 47,
     "Заявка сайт": 3,
     "Заявки хост": 717,
     "Ресторанный рейтинг": 1,
@@ -29,7 +29,7 @@
     "Конференция": 1,
     "Корпоратив": 459,
     "Поминки": 2,
-    "Свадьба": 334,
+    "Свадьба": 335,
     "Съёмки": 3,
     "Юбилей": 204
   },
@@ -39,7 +39,7 @@
     "151+": 44,
     "21-50": 351,
     "51-100": 209,
-    "unknown": 232
+    "unknown": 233
   },
   "late_crm": 203,
   "latest_leads": [
@@ -58,6 +58,24 @@
       "manager_username": "",
       "name": "Мария",
       "source": "Заявки хост",
+      "status": "OK",
+      "violations": []
+    },
+    {
+      "created_at": "2026-12-04T16:15:38+03:00",
+      "crm_entity_id": 50853519,
+      "crm_entity_type": "lead",
+      "crm_found": true,
+      "event_date": "2027-03-20",
+      "event_type": "Свадьба",
+      "guests_count": null,
+      "identifier": "@zinaida_zagulina",
+      "identifier_type": "telegram_username",
+      "lead_id": "272ff048a0b557c3",
+      "manager": "",
+      "manager_username": "",
+      "name": "",
+      "source": "Заявка с ТГ",
       "status": "OK",
       "violations": []
     },
@@ -384,29 +402,11 @@
       "source": "Заявки хост",
       "status": "OK",
       "violations": []
-    },
-    {
-      "created_at": "2026-12-02T12:05:32+03:00",
-      "crm_entity_id": 50805526,
-      "crm_entity_type": "lead",
-      "crm_found": true,
-      "event_date": "2026-12-25",
-      "event_type": "Корпоратив",
-      "guests_count": null,
-      "identifier": "7********40",
-      "identifier_type": "phone",
-      "lead_id": "3a6bccb34dafa96d",
-      "manager": "",
-      "manager_username": "",
-      "name": "Ирина",
-      "source": "Заявки хост",
-      "status": "OK",
-      "violations": []
     }
   ],
-  "needs_review": 144,
+  "needs_review": 142,
   "no_reaction": 0,
-  "ok": 972,
-  "total_leads": 1242,
-  "updated_at": "2026-12-04T21:10:30+03:00"
+  "ok": 973,
+  "total_leads": 1243,
+  "updated_at": "2026-12-04T22:23:58+03:00"
 }
