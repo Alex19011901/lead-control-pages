@@ -183,6 +183,9 @@ def normalize_max_update(update: dict[str, Any], chat_id: int = MAX_CHAT_ID) -> 
     linked_text = _linked_text(linked)
     if linked_text:
         event["linked_or_forwarded_text"] = linked_text
+    reply_mid = reply_target_id(linked)
+    if reply_mid:
+        event["reply_to_message_id"] = reply_mid
     return event
 
 
@@ -274,6 +277,16 @@ def _linked_or_forwarded(message: dict[str, Any], body: dict[str, Any]) -> dict[
         or body.get("linked_message")
         or body.get("forwarded_message")
     )
+
+
+def reply_target_id(linked: dict[str, Any]) -> str:
+    """Preserve the exact reply target, never treat a forward as a reply."""
+    if str(linked.get("type") or "").casefold() != "reply":
+        return ""
+    message = _dict(linked.get("message"))
+    body = _dict(message.get("body"))
+    mid = message.get("mid") or body.get("mid") or linked.get("mid")
+    return mid.strip() if isinstance(mid, str) else ""
 
 
 def _linked_text(value: dict[str, Any]) -> str:

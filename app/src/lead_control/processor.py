@@ -5,6 +5,7 @@ import re
 from typing import Any
 
 from .amocrm_client import AmoCRMClient
+from .max_linked_requests import pair_linked_tg_requests
 from .normalize import (
     THREE_DAYS_SECONDS,
     make_lead_id,
@@ -116,6 +117,9 @@ def rebuild_leads_and_needs_review(
     review_overrides_by_key = overrides_by_key(review_overrides)
     applied_override_keys: set[str] = set()
     seen_max_message_ids: set[str] = set()
+    linked_requests, linked_replies = pair_linked_tg_requests(
+        events, set(review_overrides_by_key)
+    )
 
     for event in sorted(events, key=_event_sort_key):
         if event.get("type") != "telegram_lead" or event.get("ignored"):
@@ -203,7 +207,12 @@ def rebuild_leads_and_needs_review(
             applied_override_keys.add(key)
             continue
 
-        classification = classify_max_event(event)
+        if key in linked_replies:
+            _remove_needs_review(needs_review_by_key, event)
+            continue
+
+        linked_request = linked_requests.get(key)
+        classification = linked_request[0] if linked_request else classify_max_event(event)
         category = classification["classification"]
         if category == IGNORE:
             continue
@@ -290,6 +299,12 @@ def rebuild_leads_and_needs_review(
         max_payload.setdefault("message_ids", [])
         if message_id and message_id not in max_payload["message_ids"]:
             max_payload["message_ids"].append(message_id)
+        if linked_request:
+            reply = linked_request[1]
+            reply_id = str(reply["message_id"])
+            if reply_id not in max_payload["message_ids"]:
+                max_payload["message_ids"].append(reply_id)
+            _remove_needs_review(needs_review_by_key, reply)
 
     for key, override in review_overrides_by_key.items():
         if key in applied_override_keys:

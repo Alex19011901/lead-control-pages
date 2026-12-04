@@ -2,7 +2,7 @@ from __future__ import annotations
 
 from typing import Any
 
-from .max_client import message_attachments
+from .max_client import message_attachments, reply_target_id
 
 
 def apply_max_message_edits(
@@ -65,9 +65,13 @@ def apply_max_message_edits(
             }
             if attachments:
                 target["attachments"] = attachments
-            linked_text = _linked_text(_linked_message(message, body))
+            linked = _linked_message(message, body)
+            linked_text = _linked_text(linked)
             if linked_text:
                 target["linked_or_forwarded_text"] = linked_text
+            reply_mid = reply_target_id(linked)
+            if reply_mid:
+                target["reply_to_message_id"] = reply_mid
             events.append(target)
             by_message_id[message_id] = target
             changed = True
@@ -100,6 +104,17 @@ def apply_max_message_edits(
         elif "linked_or_forwarded_text" in target:
             target.pop("linked_or_forwarded_text", None)
             changed = True
+
+        # Edits may omit the linked message entirely. Only update a reply
+        # target when the payload actually supplies link metadata.
+        if linked:
+            reply_mid = reply_target_id(linked)
+            if reply_mid and target.get("reply_to_message_id") != reply_mid:
+                target["reply_to_message_id"] = reply_mid
+                changed = True
+            elif not reply_mid and str(linked.get("type") or "").casefold() == "forward" and "reply_to_message_id" in target:
+                target.pop("reply_to_message_id")
+                changed = True
 
         edited_at = update.get("timestamp")
         if edited_at is not None and target.get("edited_at") != edited_at:
