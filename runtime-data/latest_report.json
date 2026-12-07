@@ -1,7 +1,7 @@
 {
   "alarm_no_crm": 2,
   "by_manager": {
-    "no_manager_reaction": 1001,
+    "no_manager_reaction": 1002,
     "Максим": 137,
     "Олеся": 112
   },
@@ -12,7 +12,7 @@
     "ЗАЯВКА ПОЧТА": 22,
     "Заявка с ТГ": 47,
     "Заявка сайт": 3,
-    "Заявки хост": 721,
+    "Заявки хост": 722,
     "Ресторанный рейтинг": 1,
     "С улицы": 4,
     "САЙТ ТИЛЬДА": 319,
@@ -20,7 +20,7 @@
     "ТоМесто": 2
   },
   "event_types": {
-    "unknown": 145,
+    "unknown": 144,
     "Бизнес мероприятие": 67,
     "Выпускной": 20,
     "ДР": 2,
@@ -29,27 +29,45 @@
     "Конференция": 1,
     "Корпоратив": 459,
     "Поминки": 2,
-    "Свадьба": 336,
+    "Свадьба": 337,
     "Съёмки": 3,
-    "Юбилей": 206
+    "Юбилей": 207
   },
   "guest_ranges": {
     "1-20": 328,
     "101-150": 82,
     "151+": 44,
-    "21-50": 353,
+    "21-50": 354,
     "51-100": 209,
     "unknown": 234
   },
   "late_crm": 203,
   "latest_leads": [
     {
-      "created_at": "2026-12-06T15:44:06+03:00",
-      "crm_entity_id": null,
-      "crm_entity_type": null,
-      "crm_found": false,
+      "created_at": "2026-12-06T20:52:29+03:00",
+      "crm_entity_id": 50894537,
+      "crm_entity_type": "lead",
+      "crm_found": true,
       "event_date": "",
-      "event_type": "",
+      "event_type": "Свадьба",
+      "guests_count": 25,
+      "identifier": "7********49",
+      "identifier_type": "phone",
+      "lead_id": "5631740656b4349b",
+      "manager": "",
+      "manager_username": "",
+      "name": "Свадьба. Степан",
+      "source": "Заявки хост",
+      "status": "OK",
+      "violations": []
+    },
+    {
+      "created_at": "2026-12-06T15:44:06+03:00",
+      "crm_entity_id": 50894551,
+      "crm_entity_type": "lead",
+      "crm_found": true,
+      "event_date": "",
+      "event_type": "Юбилей",
       "guests_count": 50,
       "identifier": "7********98",
       "identifier_type": "phone",
@@ -58,14 +76,14 @@
       "manager_username": "",
       "name": "Олег",
       "source": "С улицы",
-      "status": "PENDING",
+      "status": "OK",
       "violations": []
     },
     {
       "created_at": "2026-12-06T12:44:09+03:00",
-      "crm_entity_id": null,
-      "crm_entity_type": null,
-      "crm_found": false,
+      "crm_entity_id": 50894597,
+      "crm_entity_type": "lead",
+      "crm_found": true,
       "event_date": "2026-12-26",
       "event_type": "",
       "guests_count": 5,
@@ -76,7 +94,7 @@
       "manager_username": "",
       "name": "17:00. Ресторан.кафе. Юлия",
       "source": "Заявки хост",
-      "status": "PENDING",
+      "status": "OK",
       "violations": []
     },
     {
@@ -384,29 +402,11 @@
       "source": "Тильда Веранда",
       "status": "-",
       "violations": []
-    },
-    {
-      "created_at": "2026-12-03T10:06:46+03:00",
-      "crm_entity_id": 50837439,
-      "crm_entity_type": "lead",
-      "crm_found": true,
-      "event_date": "",
-      "event_type": "Юбилей",
-      "guests_count": 35,
-      "identifier": "7********76",
-      "identifier_type": "phone",
-      "lead_id": "03d83b1960526411",
-      "manager": "",
-      "manager_username": "",
-      "name": "Виктория",
-      "source": "САЙТ ТИЛЬДА",
-      "status": "OK",
-      "violations": []
     }
   ],
   "needs_review": 140,
   "no_reaction": 0,
-  "ok": 978,
-  "total_leads": 1250,
-  "updated_at": "2026-12-06T17:19:11+03:00"
+  "ok": 981,
+  "total_leads": 1251,
+  "updated_at": "2026-12-07T08:33:56+03:00"
 }

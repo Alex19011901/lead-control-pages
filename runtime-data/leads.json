@@ -40256,6 +40256,22 @@
     {
       "category": "САЙТ ТИЛЬДА",
       "channel": "TELEGRAM",
+      "closed_not_realized": {
+        "closed_at": 1796567057,
+        "crm_lead_id": 50806150,
+        "last_comment": "телефон недоступен, ответа нет",
+        "last_comment_at": 1796567038,
+        "last_record_at": 1796567038,
+        "last_record_author": "Олеся",
+        "last_record_display": "телефон недоступен, ответа нет",
+        "last_record_errors": [],
+        "last_record_id": "8435cd6c-61af-4e6c-914c-f66febbb7af8",
+        "last_record_rule_version": 5,
+        "last_record_status": "VERIFIED",
+        "last_record_type": "entity_direct_message",
+        "loss_reason_id": 24466294,
+        "loss_reason_name": "Нет обратной связи"
+      },
       "crm": {
         "ambiguity_count": 0,
         "created_at": 1796236658,
@@ -40271,23 +40287,30 @@
       },
       "crm_created_at": 1796236658,
       "crm_feedback": {
-        "closed_at": null,
+        "closed_at": 1796567057,
         "crm_lead_id": 50806150,
-        "deadline_at": 1796504400,
-        "excluded": false,
+        "excluded": true,
         "first_activity_at": null,
         "lead_created_at": 1796236658,
         "loss_reason_checked": true,
-        "loss_reason_id": null,
-        "loss_reason_name": "",
+        "loss_reason_id": 24466294,
+        "loss_reason_name": "Нет обратной связи",
         "pipeline_id": 10081590,
         "responsible_user_id": 13009530,
         "rule_version": 6,
-        "state": "NO_FEEDBACK",
-        "status_id": 79927038,
-        "status_name": "Выслано предложение"
+        "state": "EXCLUDED",
+        "status_id": 143,
+        "status_name": "Закрыто и не реализовано"
       },
       "crm_found": true,
+      "crm_outcome": {
+        "closed_at": 1796567057,
+        "loss_reason_id": 24466294,
+        "loss_reason_name": "Нет обратной связи",
+        "result": "LOST",
+        "status_id": 143,
+        "status_name": "Закрыто и не реализовано"
+      },
       "crm_required": true,
       "crm_responsible": 13009530,
       "deadline_msk_ts": 1796245199,
@@ -40331,6 +40354,20 @@
         "update_id": 185609397,
         "user_id": 328611361,
         "username": "Olesyagozhina"
+      },
+      "preclose_record_cache": {
+        "closed_at": 1796567057,
+        "crm_lead_id": 50806150,
+        "last_comment": "телефон недоступен, ответа нет",
+        "last_comment_at": 1796567038,
+        "last_record_at": 1796567038,
+        "last_record_author": "Олеся",
+        "last_record_display": "телефон недоступен, ответа нет",
+        "last_record_errors": [],
+        "last_record_id": "8435cd6c-61af-4e6c-914c-f66febbb7af8",
+        "last_record_rule_version": 5,
+        "last_record_status": "VERIFIED",
+        "last_record_type": "entity_direct_message"
       },
       "received_at": "2026-12-02T15:36:09+03:00",
       "sender_name": "TildaForms",
@@ -40379,7 +40416,7 @@
         "pipeline_id": 10081590,
         "responsible_user_id": 13009530,
         "rule_version": 6,
-        "state": "WAITING",
+        "state": "NO_FEEDBACK",
         "status_id": 79927038,
         "status_name": "Выслано предложение"
       },
@@ -126706,22 +126743,6 @@
     {
       "category": "HOST",
       "channel": "MAX",
-      "closed_not_realized": {
-        "closed_at": 1796194234,
-        "crm_lead_id": 50753689,
-        "last_comment": "уже выбрали",
-        "last_comment_at": 1796194226,
-        "last_record_at": 1796194226,
-        "last_record_author": "",
-        "last_record_display": "уже выбрали",
-        "last_record_errors": [],
-        "last_record_id": "53367505",
-        "last_record_rule_version": 5,
-        "last_record_status": "VERIFIED",
-        "last_record_type": "task_result",
-        "loss_reason_id": 21779746,
-        "loss_reason_name": "Выбрали других"
-      },
       "crm": {
         "ambiguity_count": 0,
         "created_at": 1796050286,
@@ -127479,22 +127500,6 @@
     {
       "category": "HOST",
       "channel": "MAX",
-      "closed_not_realized": {
-        "closed_at": 1796234628,
-        "crm_lead_id": 50805496,
-        "last_comment": "Не хотят платить застройку зала",
-        "last_comment_at": 1796234640,
-        "last_record_at": 1796234640,
-        "last_record_author": "Олеся",
-        "last_record_display": "Не хотят платить застройку зала",
-        "last_record_errors": [],
-        "last_record_id": "d42035fc-6025-448c-9013-606a986347ec",
-        "last_record_rule_version": 5,
-        "last_record_status": "VERIFIED",
-        "last_record_type": "entity_direct_message",
-        "loss_reason_id": 21779742,
-        "loss_reason_name": "Не устроили условия"
-      },
       "crm": {
         "ambiguity_count": 0,
         "created_at": 1796234611,
@@ -127876,22 +127881,6 @@
     {
       "category": "HOST",
       "channel": "MAX",
-      "closed_not_realized": {
-        "closed_at": 1796235155,
-        "crm_lead_id": 50805676,
-        "last_comment": "То же самое, что у Анны",
-        "last_comment_at": 1796235163,
-        "last_record_at": 1796235163,
-        "last_record_author": "Олеся",
-        "last_record_display": "То же самое, что у Анны",
-        "last_record_errors": [],
-        "last_record_id": "2d60c12a-9c72-4109-80f7-7285ad20090b",
-        "last_record_rule_version": 5,
-        "last_record_status": "VERIFIED",
-        "last_record_type": "entity_direct_message",
-        "loss_reason_id": 21779742,
-        "loss_reason_name": "Не устроили условия"
-      },
       "crm": {
         "ambiguity_count": 0,
         "created_at": 1796235145,
@@ -128205,7 +128194,7 @@
         "crm_lead_id": 50805960,
         "deadline_at": 1796504400,
         "excluded": false,
-        "first_activity_at": null,
+        "first_activity_at": 1796566712,
         "lead_created_at": 1796235986,
         "loss_reason_checked": true,
         "loss_reason_id": null,
@@ -128213,9 +128202,9 @@
         "pipeline_id": 10081590,
         "responsible_user_id": 13009530,
         "rule_version": 6,
-        "state": "NO_FEEDBACK",
-        "status_id": 79927038,
-        "status_name": "Выслано предложение"
+        "state": "CLEAR",
+        "status_id": 88382034,
+        "status_name": "Запрошена ос"
       },
       "crm_found": true,
       "crm_required": true,
@@ -128368,7 +128357,7 @@
         "pipeline_id": 10081590,
         "responsible_user_id": 13009530,
         "rule_version": 6,
-        "state": "WAITING",
+        "state": "NO_FEEDBACK",
         "status_id": 79927038,
         "status_name": "Выслано предложение"
       },
@@ -128459,7 +128448,7 @@
         "pipeline_id": 10081590,
         "responsible_user_id": 13009530,
         "rule_version": 6,
-        "state": "WAITING",
+        "state": "NO_FEEDBACK",
         "status_id": 79927038,
         "status_name": "Выслано предложение"
       },
@@ -128678,7 +128667,7 @@
         "pipeline_id": 10081590,
         "responsible_user_id": 13009530,
         "rule_version": 6,
-        "state": "WAITING",
+        "state": "NO_FEEDBACK",
         "status_id": 79927038,
         "status_name": "Выслано предложение"
       },
@@ -129382,19 +129371,37 @@
       "channel": "MAX",
       "crm": {
         "ambiguity_count": 0,
-        "created_at": null,
-        "entity_id": null,
-        "entity_type": null,
+        "created_at": 1796587650,
+        "entity_id": 50894597,
+        "entity_type": "lead",
         "event_type": null,
-        "found": false,
-        "responsible_user_id": null,
-        "responsible_user_name": null,
-        "updated_at": null
+        "found": true,
+        "guests": "5",
+        "guests_source": "CRM",
+        "responsible_user_id": 13009530,
+        "responsible_user_name": "Олеся",
+        "updated_at": 1796587726
       },
-      "crm_created_at": null,
-      "crm_found": false,
+      "crm_created_at": 1796587650,
+      "crm_feedback": {
+        "closed_at": null,
+        "crm_lead_id": 50894597,
+        "excluded": true,
+        "first_activity_at": null,
+        "lead_created_at": 1796587650,
+        "loss_reason_checked": true,
+        "loss_reason_id": null,
+        "loss_reason_name": "",
+        "pipeline_id": 10081590,
+        "responsible_user_id": 13009530,
+        "rule_version": 6,
+        "state": "EXCLUDED",
+        "status_id": 86372998,
+        "status_name": "ЖДУНЫ"
+      },
+      "crm_found": true,
       "crm_required": true,
-      "crm_responsible": null,
+      "crm_responsible": 13009530,
       "deadline_msk_ts": 1796590799,
       "event_date": "2026-12-26",
       "fields": {
@@ -129443,36 +129450,80 @@
       "sender_name": "Алёна",
       "sender_user_id": 432412696,
       "source": "Заявки хост",
-      "status": "PENDING",
+      "status": "OK",
       "username": "",
       "violations": []
     },
     {
       "category": "STREET",
       "channel": "MAX",
+      "closed_not_realized": {
+        "closed_at": 1796587510,
+        "crm_lead_id": 50894551,
+        "last_comment": "",
+        "last_comment_at": null,
+        "last_record_at": null,
+        "last_record_author": "",
+        "last_record_display": "",
+        "last_record_errors": [],
+        "last_record_id": "",
+        "last_record_rule_version": 5,
+        "last_record_status": "EMPTY",
+        "last_record_type": "",
+        "loss_reason_id": 21780202,
+        "loss_reason_name": "Дата занята"
+      },
       "crm": {
         "ambiguity_count": 0,
-        "created_at": null,
-        "entity_id": null,
-        "entity_type": null,
-        "event_type": null,
-        "found": false,
-        "responsible_user_id": null,
-        "responsible_user_name": null,
-        "updated_at": null
+        "created_at": 1796587500,
+        "entity_id": 50894551,
+        "entity_type": "lead",
+        "event_type": "Юбилей",
+        "found": true,
+        "guests": "70",
+        "guests_source": "CRM",
+        "responsible_user_id": 13009530,
+        "responsible_user_name": "Олеся",
+        "updated_at": 1796587510
       },
-      "crm_created_at": null,
-      "crm_found": false,
+      "crm_created_at": 1796587500,
+      "crm_feedback": {
+        "closed_at": 1796587510,
+        "crm_lead_id": 50894551,
+        "excluded": true,
+        "first_activity_at": null,
+        "lead_created_at": 1796587500,
+        "loss_reason_checked": true,
+        "loss_reason_id": 21780202,
+        "loss_reason_name": "Дата занята",
+        "pipeline_id": 10081590,
+        "responsible_user_id": 13009530,
+        "rule_version": 6,
+        "state": "EXCLUDED",
+        "status_id": 143,
+        "status_name": "Закрыто и не реализовано"
+      },
+      "crm_found": true,
+      "crm_outcome": {
+        "closed_at": 1796587510,
+        "loss_reason_id": 21780202,
+        "loss_reason_name": "Дата занята",
+        "result": "LOST",
+        "status_id": 143,
+        "status_name": "Закрыто и не реализовано"
+      },
       "crm_required": true,
-      "crm_responsible": null,
+      "crm_responsible": 13009530,
       "deadline_msk_ts": 1796590799,
       "event_date": "",
+      "event_type": "Юбилей",
+      "event_type_source": "CRM",
       "fields": {
         "category": "STREET",
         "email": "",
         "event_date": "",
         "event_date_raw": "3.04.27",
-        "event_type": "",
+        "event_type": "Юбилей",
         "guests_count": 50,
         "guests_max": null,
         "guests_min": null,
@@ -129510,57 +129561,122 @@
       "name": "Олег",
       "name_source": "MESSAGE",
       "phone": "89039696298",
+      "preclose_record_cache": {
+        "closed_at": 1796587510,
+        "crm_lead_id": 50894551,
+        "last_comment": "",
+        "last_comment_at": null,
+        "last_record_at": null,
+        "last_record_author": "",
+        "last_record_display": "",
+        "last_record_errors": [],
+        "last_record_id": "",
+        "last_record_rule_version": 5,
+        "last_record_status": "EMPTY",
+        "last_record_type": ""
+      },
       "received_at": "2026-12-06T15:44:06+03:00",
       "sender_name": "SV",
       "sender_user_id": 205529129,
       "source": "С улицы",
-      "status": "PENDING",
+      "status": "OK",
+      "username": "",
+      "violations": []
+    },
+    {
+      "category": "HOST",
+      "channel": "MAX",
+      "crm": {
+        "ambiguity_count": 0,
+        "created_at": 1796587441,
+        "entity_id": 50894537,
+        "entity_type": "lead",
+        "event_type": "Свадьба",
+        "found": true,
+        "guests": "25",
+        "guests_source": "CRM",
+        "responsible_user_id": 13009530,
+        "responsible_user_name": "Олеся",
+        "updated_at": 1796590945
+      },
+      "crm_created_at": 1796587441,
+      "crm_feedback": {
+        "closed_at": null,
+        "crm_lead_id": 50894537,
+        "deadline_at": 1796850000,
+        "excluded": false,
+        "first_activity_at": null,
+        "lead_created_at": 1796587441,
+        "loss_reason_checked": true,
+        "loss_reason_id": null,
+        "loss_reason_name": "",
+        "pipeline_id": 10081590,
+        "responsible_user_id": 13009530,
+        "rule_version": 6,
+        "state": "WAITING",
+        "status_id": 79927038,
+        "status_name": "Выслано предложение"
+      },
+      "crm_found": true,
+      "crm_required": true,
+      "crm_responsible": 13009530,
+      "deadline_msk_ts": 1796648400,
+      "event_date": "",
+      "event_type": "Свадьба",
+      "event_type_source": "CRM",
+      "fields": {
+        "category": "HOST",
+        "email": "",
+        "event_date": "",
+        "event_date_raw": "08.08.27",
+        "event_type": "Свадьба",
+        "guests_count": 25,
+        "guests_max": null,
+        "guests_min": null,
+        "guests_raw": "25п.",
+        "name": "Свадьба. Степан",
+        "phone_digits": "79655552649",
+        "phone_raw": "89655552649",
+        "source": "Заявки хост",
+        "telegram_username": ""
+      },
+      "first_seen_at": "2026-12-06T20:52:29+03:00",
+      "first_seen_ts": 1796579549,
+      "guests": 25,
+      "guests_max": null,
+      "guests_min": null,
+      "guests_raw": "25п.",
+      "id": "5631740656b4349b",
+      "identifier": {
+        "type": "phone",
+        "value": "79655552649"
+      },
+      "last_seen_at": "2026-12-06T20:52:29+03:00",
+      "last_seen_ts": 1796579549,
+      "manager_reaction": null,
+      "max": {
+        "chat_id": -71704692523093,
+        "message_ids": [
+          "mid.ffffbec8f345ffab01a24c7c618e0175"
+        ],
+        "sender_name": "Алёна",
+        "sender_user_id": 432412696,
+        "sender_username": null
+      },
+      "message_id": "mid.ffffbec8f345ffab01a24c7c618e0175",
+      "name": "Свадьба. Степан",
+      "phone": "89655552649",
+      "received_at": "2026-12-06T20:52:29+03:00",
+      "sender_name": "Алёна",
+      "sender_user_id": 432412696,
+      "source": "Заявки хост",
+      "status": "OK",
       "username": "",
       "violations": []
     }
   ],
   "pipeline_activity": {
     "days": {
-      "2026-11-09": {
-        "142": 1,
-        "143": 8,
-        "79927038": 6,
-        "79927042": 1,
-        "79927046": 1,
-        "79927914": 1,
-        "80331318": 1,
-        "84995274": 1,
-        "88382034": 8
-      },
-      "2026-11-10": {
-        "143": 4
-      },
-      "2026-11-11": {
-        "143": 3,
-        "79927038": 2,
-        "88382034": 2
-      },
-      "2026-11-12": {
-        "143": 4,
-        "79927038": 6,
-        "80182874": 1,
-        "80331318": 6,
-        "84995274": 2
-      },
-      "2026-11-13": {
-        "143": 1,
-        "79927042": 3,
-        "80331318": 1,
-        "88382034": 1
-      },
-      "2026-11-14": {
-        "143": 2,
-        "79927038": 3,
-        "88382034": 4
-      },
-      "2026-11-15": {
-        "79927038": 1
-      },
       "2026-11-16": {
         "143": 5,
         "79927038": 3,
@@ -129667,7 +129783,9 @@
         "143": 1
       },
       "2026-12-06": {
-        "143": 2,
+        "143": 4,
+        "79927038": 1,
+        "86372998": 1,
         "88382034": 7
       }
     },
@@ -129750,9 +129868,24 @@
         "sort": 11000
       }
     ],
-    "today": "2026-12-06",
-    "total_movements": 253,
+    "today": "2026-12-07",
+    "total_movements": 183,
     "weeks": [
+      {
+        "dates": [
+          "2026-12-07",
+          "2026-12-08",
+          "2026-12-09",
+          "2026-12-10",
+          "2026-12-11",
+          "2026-12-12",
+          "2026-12-13"
+        ],
+        "end": "2026-12-13",
+        "index": 0,
+        "label": "07.12–13.12 · Текущая",
+        "start": "2026-12-07"
+      },
       {
         "dates": [
           "2026-11-30",
@@ -129764,8 +129897,8 @@
           "2026-12-06"
         ],
         "end": "2026-12-06",
-        "index": 0,
-        "label": "30.11–06.12 · Текущая",
+        "index": 1,
+        "label": "30.11–06.12",
         "start": "2026-11-30"
       },
       {
@@ -129779,7 +129912,7 @@
           "2026-11-29"
         ],
         "end": "2026-11-29",
-        "index": 1,
+        "index": 2,
         "label": "23.11–29.11",
         "start": "2026-11-23"
       },
@@ -129794,24 +129927,9 @@
           "2026-11-22"
         ],
         "end": "2026-11-22",
-        "index": 2,
+        "index": 3,
         "label": "16.11–22.11",
         "start": "2026-11-16"
-      },
-      {
-        "dates": [
-          "2026-11-09",
-          "2026-11-10",
-          "2026-11-11",
-          "2026-11-12",
-          "2026-11-13",
-          "2026-11-14",
-          "2026-11-15"
-        ],
-        "end": "2026-11-15",
-        "index": 3,
-        "label": "09.11–15.11",
-        "start": "2026-11-09"
       }
     ]
   },
