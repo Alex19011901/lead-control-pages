@@ -1,7 +1,7 @@
 {
   "alarm_no_crm": 2,
   "by_manager": {
-    "no_manager_reaction": 1004,
+    "no_manager_reaction": 1006,
     "Максим": 137,
     "Олеся": 112
   },
@@ -12,15 +12,15 @@
     "ЗАЯВКА ПОЧТА": 22,
     "Заявка с ТГ": 47,
     "Заявка сайт": 3,
-    "Заявки хост": 724,
+    "Заявки хост": 725,
     "Ресторанный рейтинг": 1,
     "С улицы": 4,
-    "САЙТ ТИЛЬДА": 319,
+    "САЙТ ТИЛЬДА": 320,
     "Тильда Веранда": 59,
     "ТоМесто": 2
   },
   "event_types": {
-    "unknown": 146,
+    "unknown": 148,
     "Бизнес мероприятие": 67,
     "Выпускной": 20,
     "ДР": 2,
@@ -37,12 +37,48 @@
     "1-20": 328,
     "101-150": 82,
     "151+": 44,
-    "21-50": 355,
+    "21-50": 356,
     "51-100": 210,
-    "unknown": 234
+    "unknown": 235
   },
   "late_crm": 203,
   "latest_leads": [
+    {
+      "created_at": "2026-12-07T17:13:55+03:00",
+      "crm_entity_id": null,
+      "crm_entity_type": null,
+      "crm_found": false,
+      "event_date": "2027-06-19",
+      "event_type": "",
+      "guests_count": null,
+      "identifier": "7********40",
+      "identifier_type": "phone",
+      "lead_id": "d9379ffe253267a6",
+      "manager": "",
+      "manager_username": "",
+      "name": "Ксения",
+      "source": "САЙТ ТИЛЬДА",
+      "status": "PENDING",
+      "violations": []
+    },
+    {
+      "created_at": "2026-12-07T17:03:12+03:00",
+      "crm_entity_id": null,
+      "crm_entity_type": null,
+      "crm_found": false,
+      "event_date": "",
+      "event_type": "",
+      "guests_count": 25,
+      "identifier": "7********95",
+      "identifier_type": "phone",
+      "lead_id": "373a6adb16475db5",
+      "manager": "",
+      "manager_username": "",
+      "name": "Карен",
+      "source": "Заявки хост",
+      "status": "PENDING",
+      "violations": []
+    },
     {
       "created_at": "2026-12-07T13:24:27+03:00",
       "crm_entity_id": null,
@@ -366,47 +402,11 @@
       "source": "Заявки хост",
       "status": "OK",
       "violations": []
-    },
-    {
-      "created_at": "2026-12-03T14:02:07+03:00",
-      "crm_entity_id": 50837585,
-      "crm_entity_type": "lead",
-      "crm_found": true,
-      "event_date": "2027-01-14",
-      "event_type": "Свадьба",
-      "guests_count": 32,
-      "identifier": "7********26",
-      "identifier_type": "phone",
-      "lead_id": "f857a71b7f9c9577",
-      "manager": "Олеся",
-      "manager_username": "Olesyagozhina",
-      "name": "Ольга",
-      "source": "САЙТ ТИЛЬДА",
-      "status": "OK",
-      "violations": []
-    },
-    {
-      "created_at": "2026-12-03T13:13:54+03:00",
-      "crm_entity_id": 50837419,
-      "crm_entity_type": "lead",
-      "crm_found": true,
-      "event_date": "",
-      "event_type": "Свадьба",
-      "guests_count": null,
-      "identifier": "7********60",
-      "identifier_type": "phone",
-      "lead_id": "5dcd89302458d5d0",
-      "manager": "",
-      "manager_username": "",
-      "name": "Наталья",
-      "source": "Заявки хост",
-      "status": "OK",
-      "violations": []
     }
   ],
   "needs_review": 140,
   "no_reaction": 0,
   "ok": 981,
-  "total_leads": 1253,
-  "updated_at": "2026-12-07T16:04:10+03:00"
+  "total_leads": 1255,
+  "updated_at": "2026-12-07T19:49:14+03:00"
 }
