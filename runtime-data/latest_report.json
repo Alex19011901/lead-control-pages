@@ -1,7 +1,7 @@
 {
   "alarm_no_crm": 2,
   "by_manager": {
-    "no_manager_reaction": 1011,
+    "no_manager_reaction": 1012,
     "Максим": 137,
     "Олеся": 114
   },
@@ -10,7 +10,7 @@
     "Restoran.Cafe": 3,
     "WedWed": 17,
     "ЗАЯВКА ПОЧТА": 22,
-    "Заявка с ТГ": 48,
+    "Заявка с ТГ": 49,
     "Заявка сайт": 3,
     "Заявки хост": 729,
     "Ресторанный рейтинг": 1,
@@ -31,7 +31,8 @@
     "Поминки": 2,
     "Свадьба": 339,
     "Съёмки": 3,
-    "Юбилей": 209
+    "Юбилей": 209,
+    "свадьба": 1
   },
   "guest_ranges": {
     "1-20": 330,
@@ -39,10 +40,28 @@
     "151+": 44,
     "21-50": 359,
     "51-100": 210,
-    "unknown": 237
+    "unknown": 238
   },
   "late_crm": 203,
   "latest_leads": [
+    {
+      "created_at": "2026-12-08T18:18:41+03:00",
+      "crm_entity_id": null,
+      "crm_entity_type": null,
+      "crm_found": false,
+      "event_date": "",
+      "event_type": "свадьба",
+      "guests_count": null,
+      "identifier": "@lanadoronina22",
+      "identifier_type": "telegram_username",
+      "lead_id": "10d32aea8c46b0da",
+      "manager": "",
+      "manager_username": "",
+      "name": "Какие",
+      "source": "Заявка с ТГ",
+      "status": "PENDING",
+      "violations": []
+    },
     {
       "created_at": "2026-12-08T15:22:16+03:00",
       "crm_entity_id": 50936727,
@@ -384,29 +403,11 @@
       "source": "САЙТ ТИЛЬДА",
       "status": "OK",
       "violations": []
-    },
-    {
-      "created_at": "2026-12-04T16:29:03+03:00",
-      "crm_entity_id": 50853839,
-      "crm_entity_type": "lead",
-      "crm_found": true,
-      "event_date": "2026-12-26",
-      "event_type": "Корпоратив",
-      "guests_count": 25,
-      "identifier": "7********14",
-      "identifier_type": "phone",
-      "lead_id": "aff6dcd386364077",
-      "manager": "",
-      "manager_username": "",
-      "name": "Мария",
-      "source": "Заявки хост",
-      "status": "OK",
-      "violations": []
     }
   ],
-  "needs_review": 148,
+  "needs_review": 144,
   "no_reaction": 0,
   "ok": 992,
-  "total_leads": 1262,
-  "updated_at": "2026-12-08T19:30:27+03:00"
+  "total_leads": 1263,
+  "updated_at": "2026-12-08T21:19:13+03:00"
 }

@@ -130892,6 +130892,85 @@
       "status": "OK",
       "username": "anstnnk",
       "violations": []
+    },
+    {
+      "category": "TG_LEAD",
+      "channel": "MAX",
+      "crm": {
+        "ambiguity_count": 0,
+        "created_at": null,
+        "entity_id": null,
+        "entity_type": null,
+        "event_type": null,
+        "found": false,
+        "responsible_user_id": null,
+        "responsible_user_name": null,
+        "updated_at": null
+      },
+      "crm_check_status": "PENDING",
+      "crm_created_at": null,
+      "crm_found": false,
+      "crm_required": true,
+      "crm_responsible": null,
+      "deadline_msk_ts": 1796763599,
+      "event_date": "",
+      "event_type": "Свадьба",
+      "event_type_source": "MESSAGE",
+      "fields": {
+        "category": "TG_LEAD",
+        "description": "Здравствуйте \nХотели уточнить по организации банкета для свадебного мероприятия \nКакие условия?\n\n@lanadoronina22",
+        "event_date": "",
+        "event_date_raw": "",
+        "event_type": "свадьба",
+        "guests_count": null,
+        "guests_max": null,
+        "guests_min": null,
+        "guests_raw": "",
+        "name": "Какие",
+        "phone_digits": "",
+        "phone_raw": "",
+        "source": "Заявка с ТГ",
+        "telegram_username": "lanadoronina22"
+      },
+      "first_seen_at": "2026-12-08T18:18:41+03:00",
+      "first_seen_ts": 1796743121,
+      "guests": null,
+      "guests_max": null,
+      "guests_min": null,
+      "guests_raw": "",
+      "id": "10d32aea8c46b0da",
+      "identifier": {
+        "type": "telegram_username",
+        "value": "lanadoronina22"
+      },
+      "last_seen_at": "2026-12-08T18:18:41+03:00",
+      "last_seen_ts": 1796743121,
+      "manager_reaction": null,
+      "manual_review": {
+        "decided_at": "2026-12-08T17:35:06.496Z",
+        "decision": "TG_LEAD",
+        "key": "MAX:-71704692523093:mid.ffffbec8f345ffab01a2563c49d25c30"
+      },
+      "max": {
+        "chat_id": -71704692523093,
+        "message_ids": [
+          "mid.ffffbec8f345ffab01a2563c49d25c30"
+        ],
+        "sender_name": "Олеся",
+        "sender_user_id": 48906491,
+        "sender_username": null
+      },
+      "message_id": "mid.ffffbec8f345ffab01a2563c49d25c30",
+      "name": "Какие",
+      "phone": "",
+      "received_at": "2026-12-08T18:18:41+03:00",
+      "sender_name": "Олеся",
+      "sender_user_id": 48906491,
+      "sender_username": null,
+      "source": "Заявка с ТГ",
+      "status": "PENDING",
+      "username": "lanadoronina22",
+      "violations": []
     }
   ],
   "pipeline_activity": {
