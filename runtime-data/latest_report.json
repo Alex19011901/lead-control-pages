@@ -1,7 +1,7 @@
 {
   "alarm_no_crm": 2,
   "by_manager": {
-    "no_manager_reaction": 1017,
+    "no_manager_reaction": 1019,
     "Максим": 138,
     "Олеся": 116
   },
@@ -12,7 +12,7 @@
     "ЗАЯВКА ПОЧТА": 22,
     "Заявка с ТГ": 49,
     "Заявка сайт": 3,
-    "Заявки хост": 732,
+    "Заявки хост": 734,
     "Ресторанный рейтинг": 1,
     "С улицы": 4,
     "САЙТ ТИЛЬДА": 327,
@@ -20,7 +20,7 @@
     "ТоМесто": 2
   },
   "event_types": {
-    "unknown": 146,
+    "unknown": 148,
     "Бизнес мероприятие": 68,
     "Выпускной": 20,
     "ДР": 2,
@@ -38,11 +38,47 @@
     "101-150": 82,
     "151+": 44,
     "21-50": 362,
-    "51-100": 211,
+    "51-100": 213,
     "unknown": 240
   },
   "late_crm": 203,
   "latest_leads": [
+    {
+      "created_at": "2026-12-11T13:52:07+03:00",
+      "crm_entity_id": null,
+      "crm_entity_type": null,
+      "crm_found": false,
+      "event_date": "2026-01-22",
+      "event_type": "",
+      "guests_count": 60,
+      "identifier": "7********82",
+      "identifier_type": "phone",
+      "lead_id": "ed4198f64bd6de67",
+      "manager": "",
+      "manager_username": "",
+      "name": "Татьяна",
+      "source": "Заявки хост",
+      "status": "PENDING",
+      "violations": []
+    },
+    {
+      "created_at": "2026-12-11T11:54:18+03:00",
+      "crm_entity_id": null,
+      "crm_entity_type": null,
+      "crm_found": false,
+      "event_date": "2026-12-28",
+      "event_type": "",
+      "guests_count": 60,
+      "identifier": "7********29",
+      "identifier_type": "phone",
+      "lead_id": "d7cd2895a13da90c",
+      "manager": "",
+      "manager_username": "",
+      "name": "Екатерина",
+      "source": "Заявки хост",
+      "status": "PENDING",
+      "violations": []
+    },
     {
       "created_at": "2026-12-10T15:23:35+03:00",
       "crm_entity_id": 50995727,
@@ -366,47 +402,11 @@
       "source": "Заявки хост",
       "status": "OK",
       "violations": []
-    },
-    {
-      "created_at": "2026-12-07T13:24:27+03:00",
-      "crm_entity_id": 50918525,
-      "crm_entity_type": "lead",
-      "crm_found": true,
-      "event_date": "",
-      "event_type": "Корпоратив",
-      "guests_count": 55,
-      "identifier": "7********43",
-      "identifier_type": "phone",
-      "lead_id": "0313789832010bc0",
-      "manager": "",
-      "manager_username": "",
-      "name": "Алена",
-      "source": "Заявки хост",
-      "status": "OK",
-      "violations": []
-    },
-    {
-      "created_at": "2026-12-07T11:46:32+03:00",
-      "crm_entity_id": 50918499,
-      "crm_entity_type": "lead",
-      "crm_found": true,
-      "event_date": "2026-12-22",
-      "event_type": "Корпоратив",
-      "guests_count": 25,
-      "identifier": "7********99",
-      "identifier_type": "phone",
-      "lead_id": "29eae0556ec99b35",
-      "manager": "",
-      "manager_username": "",
-      "name": "Лиана",
-      "source": "Заявки хост",
-      "status": "OK",
-      "violations": []
     }
   ],
   "needs_review": 147,
   "no_reaction": 0,
   "ok": 1001,
-  "total_leads": 1271,
-  "updated_at": "2026-12-11T08:29:32+03:00"
+  "total_leads": 1273,
+  "updated_at": "2026-12-11T14:40:10+03:00"
 }
