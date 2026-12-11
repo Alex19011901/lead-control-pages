@@ -1,6 +1,17 @@
 {
   "ranges": {
     "today": {
+      "start": "2026-12-11",
+      "end": "2026-12-11",
+      "total": 0,
+      "status": {},
+      "source": {},
+      "channel": {},
+      "guest": {},
+      "event": {},
+      "days": []
+    },
+    "yesterday": {
       "start": "2026-12-10",
       "end": "2026-12-10",
       "total": 4,
@@ -30,74 +41,39 @@
         ]
       ]
     },
-    "yesterday": {
-      "start": "2026-12-09",
-      "end": "2026-12-09",
-      "total": 4,
-      "status": {
-        "OK": 4
-      },
-      "source": {
-        "САЙТ ТИЛЬДА": 2,
-        "Заявки хост": 2
-      },
-      "channel": {
-        "TELEGRAM": 2,
-        "MAX": 2
-      },
-      "guest": {
-        "21-50": 2,
-        "51-100": 1,
-        "101-150": 1
-      },
-      "event": {
-        "Корпоратив": 3,
-        "Бизнес мероприятие": 1
-      },
-      "days": [
-        [
-          "2026-12-09",
-          4
-        ]
-      ]
-    },
     "7": {
-      "start": "2026-12-04",
-      "end": "2026-12-10",
-      "total": 33,
+      "start": "2026-12-05",
+      "end": "2026-12-11",
+      "total": 28,
       "status": {
-        "OK": 33
+        "OK": 28
       },
       "source": {
-        "САЙТ ТИЛЬДА": 11,
-        "Заявки хост": 18,
-        "Заявка с ТГ": 3,
-        "С улицы": 1
+        "САЙТ ТИЛЬДА": 10,
+        "Заявки хост": 15,
+        "С улицы": 1,
+        "Заявка с ТГ": 2
       },
       "channel": {
-        "TELEGRAM": 11,
-        "MAX": 22
+        "TELEGRAM": 10,
+        "MAX": 18
       },
       "guest": {
-        "1-20": 13,
-        "21-50": 18,
+        "1-20": 11,
+        "21-50": 15,
         "51-100": 6,
         "101-150": 1
       },
       "event": {
-        "Корпоратив": 11,
-        "Свадьба": 9,
-        "Бизнес мероприятие": 2,
         "Юбилей": 5,
+        "Свадьба": 7,
         "Выпускной": 1,
         "Не определено": 4,
-        "Детский праздник": 1
+        "Корпоратив": 9,
+        "Детский праздник": 1,
+        "Бизнес мероприятие": 1
       },
       "days": [
-        [
-          "2026-12-04",
-          5
-        ],
         [
           "2026-12-05",
           5
@@ -125,49 +101,45 @@
       ]
     },
     "30": {
-      "start": "2026-11-11",
-      "end": "2026-12-10",
-      "total": 197,
+      "start": "2026-11-12",
+      "end": "2026-12-11",
+      "total": 181,
       "status": {
-        "OK": 169,
+        "OK": 153,
         "LATE_CRM": 21,
         "-": 7
       },
       "source": {
-        "MARQUIZ": 2,
-        "САЙТ ТИЛЬДА": 54,
-        "Заявки хост": 122,
+        "САЙТ ТИЛЬДА": 53,
+        "Заявки хост": 108,
         "Тильда Веранда": 8,
         "Заявка с ТГ": 9,
+        "MARQUIZ": 1,
         "Ресторанный рейтинг": 1,
         "С улицы": 1
       },
       "channel": {
-        "TELEGRAM": 56,
-        "MAX": 141
+        "TELEGRAM": 54,
+        "MAX": 127
       },
       "guest": {
-        "21-50": 91,
-        "1-20": 70,
-        "51-100": 36,
+        "1-20": 68,
+        "21-50": 82,
+        "51-100": 34,
         "151+": 3,
-        "101-150": 10
+        "101-150": 6
       },
       "event": {
-        "Юбилей": 27,
-        "Корпоратив": 87,
-        "Свадьба": 47,
-        "Выпускной": 5,
-        "Не определено": 9,
+        "Свадьба": 45,
+        "Корпоратив": 80,
+        "Юбилей": 23,
         "Детский праздник": 3,
         "Бизнес мероприятие": 11,
+        "Выпускной": 3,
+        "Не определено": 8,
         "Съёмки": 1
       },
       "days": [
-        [
-          "2026-11-11",
-          16
-        ],
         [
           "2026-11-12",
           9
@@ -980,11 +952,6 @@
     }
   },
   "source_days": {
-    "2026-11-11": {
-      "MARQUIZ": 1,
-      "САЙТ ТИЛЬДА": 1,
-      "Заявки хост": 14
-    },
     "2026-11-12": {
       "САЙТ ТИЛЬДА": 3,
       "Заявки хост": 6
@@ -1113,10 +1080,11 @@
     "2026-12-10": {
       "САЙТ ТИЛЬДА": 3,
       "Заявки хост": 1
-    }
+    },
+    "2026-12-11": {}
   },
-  "source_date_start": "2026-11-11",
-  "source_date_end": "2026-12-10",
+  "source_date_start": "2026-11-12",
+  "source_date_end": "2026-12-11",
   "latest": [
     {
       "date": "2026-12-10",
@@ -2020,7 +1988,7 @@
     }
   ],
   "not_entered": [],
-  "snapshot_generated_at": "2026-12-10T20:46:40Z",
+  "snapshot_generated_at": "2026-12-11T05:29:32Z",
   "snapshot_at": "2026-12-10T16:02:40+03:00",
   "min_date": "2026-07-01",
   "max_date": "2026-12-10",
@@ -2341,14 +2309,62 @@
     "total_date_requests": 1334
   },
   "feedback_summary": {
-    "total": 14,
-    "no_feedback": 8,
-    "waiting": 8,
+    "total": 15,
+    "no_feedback": 11,
+    "waiting": 5,
     "waiting_blue": 3,
-    "waiting_yellow": 3,
+    "waiting_yellow": 1,
     "clear": 182
   },
   "feedback": [
+    {
+      "crm_lead_id": 50918619,
+      "created_at": "2026-12-07T23:16:26+03:00",
+      "created_ts": 1796674586,
+      "source": "САЙТ ТИЛЬДА",
+      "name": "Ксения",
+      "identifier": "79057125440",
+      "guests": "50",
+      "event_type": "Свадьба",
+      "manager": "Олеся",
+      "crm_status": "Выслано предложение",
+      "first_activity_at": "",
+      "first_activity_ts": null,
+      "age_seconds": 292387,
+      "feedback_state": "NO_FEEDBACK"
+    },
+    {
+      "crm_lead_id": 50918537,
+      "created_at": "2026-12-07T23:08:17+03:00",
+      "created_ts": 1796674097,
+      "source": "Заявки хост",
+      "name": "Карен",
+      "identifier": "79251056795",
+      "guests": "25",
+      "event_type": "Свадьба",
+      "manager": "Олеся",
+      "crm_status": "Выслано предложение",
+      "first_activity_at": "",
+      "first_activity_ts": null,
+      "age_seconds": 292876,
+      "feedback_state": "NO_FEEDBACK"
+    },
+    {
+      "crm_lead_id": 50918525,
+      "created_at": "2026-12-07T23:07:27+03:00",
+      "created_ts": 1796674047,
+      "source": "Заявки хост",
+      "name": "Алена",
+      "identifier": "79037887243",
+      "guests": "55",
+      "event_type": "Корпоратив",
+      "manager": "Олеся",
+      "crm_status": "Выслано предложение",
+      "first_activity_at": "",
+      "first_activity_ts": null,
+      "age_seconds": 292926,
+      "feedback_state": "NO_FEEDBACK"
+    },
     {
       "crm_lead_id": 50894537,
       "created_at": "2026-12-06T23:04:01+03:00",
@@ -2362,7 +2378,7 @@
       "crm_status": "Выслано предложение",
       "first_activity_at": "",
       "first_activity_ts": null,
-      "age_seconds": 348160,
+      "age_seconds": 379532,
       "feedback_state": "NO_FEEDBACK"
     },
     {
@@ -2378,7 +2394,7 @@
       "crm_status": "Выслано предложение",
       "first_activity_at": "",
       "first_activity_ts": null,
-      "age_seconds": 415477,
+      "age_seconds": 446849,
       "feedback_state": "NO_FEEDBACK"
     },
     {
@@ -2394,7 +2410,7 @@
       "crm_status": "Выслано предложение",
       "first_activity_at": "",
       "first_activity_ts": null,
-      "age_seconds": 450271,
+      "age_seconds": 481643,
       "feedback_state": "NO_FEEDBACK"
     },
     {
@@ -2410,7 +2426,7 @@
       "crm_status": "Выслано предложение",
       "first_activity_at": "",
       "first_activity_ts": null,
-      "age_seconds": 609148,
+      "age_seconds": 640520,
       "feedback_state": "NO_FEEDBACK"
     },
     {
@@ -2426,7 +2442,7 @@
       "crm_status": "Выслано предложение",
       "first_activity_at": "",
       "first_activity_ts": null,
-      "age_seconds": 609203,
+      "age_seconds": 640575,
       "feedback_state": "NO_FEEDBACK"
     },
     {
@@ -2442,7 +2458,7 @@
       "crm_status": "Выслано предложение",
       "first_activity_at": "",
       "first_activity_ts": null,
-      "age_seconds": 609277,
+      "age_seconds": 640649,
       "feedback_state": "NO_FEEDBACK"
     },
     {
@@ -2458,7 +2474,7 @@
       "crm_status": "Выслано предложение",
       "first_activity_at": "",
       "first_activity_ts": null,
-      "age_seconds": 609380,
+      "age_seconds": 640752,
       "feedback_state": "NO_FEEDBACK"
     },
     {
@@ -2474,56 +2490,8 @@
       "crm_status": "Выслано предложение",
       "first_activity_at": "",
       "first_activity_ts": null,
-      "age_seconds": 829210,
+      "age_seconds": 860582,
       "feedback_state": "NO_FEEDBACK"
-    },
-    {
-      "crm_lead_id": 50918619,
-      "created_at": "2026-12-07T23:16:26+03:00",
-      "created_ts": 1796674586,
-      "source": "САЙТ ТИЛЬДА",
-      "name": "Ксения",
-      "identifier": "79057125440",
-      "guests": "50",
-      "event_type": "Свадьба",
-      "manager": "Олеся",
-      "crm_status": "Выслано предложение",
-      "first_activity_at": "",
-      "first_activity_ts": null,
-      "age_seconds": 261015,
-      "feedback_state": "WAITING_BLUE"
-    },
-    {
-      "crm_lead_id": 50918537,
-      "created_at": "2026-12-07T23:08:17+03:00",
-      "created_ts": 1796674097,
-      "source": "Заявки хост",
-      "name": "Карен",
-      "identifier": "79251056795",
-      "guests": "25",
-      "event_type": "Свадьба",
-      "manager": "Олеся",
-      "crm_status": "Выслано предложение",
-      "first_activity_at": "",
-      "first_activity_ts": null,
-      "age_seconds": 261504,
-      "feedback_state": "WAITING_BLUE"
-    },
-    {
-      "crm_lead_id": 50918525,
-      "created_at": "2026-12-07T23:07:27+03:00",
-      "created_ts": 1796674047,
-      "source": "Заявки хост",
-      "name": "Алена",
-      "identifier": "79037887243",
-      "guests": "55",
-      "event_type": "Корпоратив",
-      "manager": "Олеся",
-      "crm_status": "Выслано предложение",
-      "first_activity_at": "",
-      "first_activity_ts": null,
-      "age_seconds": 261554,
-      "feedback_state": "WAITING_BLUE"
     },
     {
       "crm_lead_id": 50944629,
@@ -2538,8 +2506,8 @@
       "crm_status": "Выслано предложение",
       "first_activity_at": "",
       "first_activity_ts": null,
-      "age_seconds": 181207,
-      "feedback_state": "WAITING_YELLOW"
+      "age_seconds": 212579,
+      "feedback_state": "WAITING_BLUE"
     },
     {
       "crm_lead_id": 50936727,
@@ -2554,8 +2522,8 @@
       "crm_status": "Выслано предложение",
       "first_activity_at": "",
       "first_activity_ts": null,
-      "age_seconds": 202668,
-      "feedback_state": "WAITING_YELLOW"
+      "age_seconds": 234040,
+      "feedback_state": "WAITING_BLUE"
     },
     {
       "crm_lead_id": 50933673,
@@ -2570,7 +2538,23 @@
       "crm_status": "Выслано предложение",
       "first_activity_at": "",
       "first_activity_ts": null,
-      "age_seconds": 209174,
+      "age_seconds": 240546,
+      "feedback_state": "WAITING_BLUE"
+    },
+    {
+      "crm_lead_id": 50968557,
+      "created_at": "2026-12-09T19:55:39+03:00",
+      "created_ts": 1796835339,
+      "source": "Заявки хост",
+      "name": "Татьяна",
+      "identifier": "79966290560",
+      "guests": "50",
+      "event_type": "Корпоратив",
+      "manager": "Максим",
+      "crm_status": "Выслано предложение",
+      "first_activity_at": "",
+      "first_activity_ts": null,
+      "age_seconds": 131634,
       "feedback_state": "WAITING_YELLOW"
     }
   ],
@@ -3020,78 +3004,10 @@
       "last_record_at": "",
       "last_record_type": "",
       "last_record_status": "EMPTY"
-    },
-    {
-      "crm_lead_id": 50894551,
-      "closed_at": "2026-12-06T23:05:10+03:00",
-      "closed_ts": 1796587510,
-      "source": "С улицы",
-      "name": "Олег",
-      "identifier": "79039696298",
-      "guests": "70",
-      "event_type": "Юбилей",
-      "manager": "Олеся",
-      "reason": "Дата занята",
-      "last_comment": "",
-      "last_record": "",
-      "last_record_at": "",
-      "last_record_type": "",
-      "last_record_status": "EMPTY"
-    },
-    {
-      "crm_lead_id": 50806150,
-      "closed_at": "2026-12-06T17:24:17+03:00",
-      "closed_ts": 1796567057,
-      "source": "САЙТ ТИЛЬДА",
-      "name": "дарья",
-      "identifier": "79223889039",
-      "guests": "18",
-      "event_type": "Свадьба",
-      "manager": "Олеся",
-      "reason": "Нет обратной связи",
-      "last_comment": "телефон недоступен, ответа нет",
-      "last_record": "телефон недоступен, ответа нет",
-      "last_record_at": "2026-12-06T17:23:58+03:00",
-      "last_record_type": "entity_direct_message",
-      "last_record_status": "VERIFIED"
-    },
-    {
-      "crm_lead_id": 50626609,
-      "closed_at": "2026-12-06T15:58:18+03:00",
-      "closed_ts": 1796561898,
-      "source": "САЙТ ТИЛЬДА",
-      "name": "ирина",
-      "identifier": "79162838241",
-      "guests": "20",
-      "event_type": "Свадьба",
-      "manager": "Олеся",
-      "reason": "Нет обратной связи",
-      "last_comment": "бросила трубку, в мессенджере нет ответа",
-      "last_record": "бросила трубку, в мессенджере нет ответа",
-      "last_record_at": "2026-12-06T15:58:09+03:00",
-      "last_record_type": "entity_direct_message",
-      "last_record_status": "VERIFIED"
-    },
-    {
-      "crm_lead_id": 50626427,
-      "closed_at": "2026-12-06T15:56:18+03:00",
-      "closed_ts": 1796561778,
-      "source": "САЙТ ТИЛЬДА",
-      "name": "Юрий",
-      "identifier": "79032590181",
-      "guests": "25",
-      "event_type": "Корпоратив",
-      "manager": "Олеся",
-      "reason": "Не указана",
-      "last_comment": "нет ответа",
-      "last_record": "нет ответа",
-      "last_record_at": "2026-12-06T15:56:12+03:00",
-      "last_record_type": "entity_direct_message",
-      "last_record_status": "VERIFIED"
     }
   ],
   "closed_not_realized_summary": {
-    "total": 16,
+    "total": 12,
     "days": 5
   },
   "outcomes": [
@@ -9984,7 +9900,7 @@
         "sort": 11000
       }
     ],
-    "today": "2026-12-10",
+    "today": "2026-12-11",
     "total_movements": 208,
     "weeks": [
       {
