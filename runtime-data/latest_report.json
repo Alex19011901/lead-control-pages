@@ -20,18 +20,18 @@
     "ТоМесто": 2
   },
   "event_types": {
-    "unknown": 151,
+    "unknown": 147,
     "Бизнес мероприятие": 68,
     "Выпускной": 20,
     "ДР": 2,
     "Деловое мероприятие": 1,
     "Детский праздник": 9,
     "Конференция": 1,
-    "Корпоратив": 472,
+    "Корпоратив": 473,
     "Поминки": 2,
     "Свадьба": 346,
     "Съёмки": 3,
-    "Юбилей": 209
+    "Юбилей": 212
   },
   "guest_ranges": {
     "1-20": 336,
@@ -41,15 +41,15 @@
     "51-100": 214,
     "unknown": 241
   },
-  "late_crm": 203,
+  "late_crm": 208,
   "latest_leads": [
     {
       "created_at": "2026-12-14T20:34:31+03:00",
-      "crm_entity_id": null,
-      "crm_entity_type": null,
-      "crm_found": false,
+      "crm_entity_id": 51080527,
+      "crm_entity_type": "lead",
+      "crm_found": true,
       "event_date": "",
-      "event_type": "",
+      "event_type": "Юбилей",
       "guests_count": 25,
       "identifier": "7********77",
       "identifier_type": "phone",
@@ -58,14 +58,14 @@
       "manager_username": "",
       "name": "Регина",
       "source": "Заявки хост",
-      "status": "PENDING",
+      "status": "OK",
       "violations": []
     },
     {
       "created_at": "2026-12-14T17:24:47+03:00",
-      "crm_entity_id": null,
-      "crm_entity_type": null,
-      "crm_found": false,
+      "crm_entity_id": 51080535,
+      "crm_entity_type": "lead",
+      "crm_found": true,
       "event_date": "",
       "event_type": "Свадьба",
       "guests_count": null,
@@ -76,16 +76,18 @@
       "manager_username": "",
       "name": "Вадим",
       "source": "Заявки хост",
-      "status": "PENDING",
-      "violations": []
+      "status": "LATE_CRM",
+      "violations": [
+        "LATE_CRM"
+      ]
     },
     {
       "created_at": "2026-12-14T16:18:39+03:00",
-      "crm_entity_id": null,
-      "crm_entity_type": null,
-      "crm_found": false,
+      "crm_entity_id": 51080543,
+      "crm_entity_type": "lead",
+      "crm_found": true,
       "event_date": "2026-12-20",
-      "event_type": "",
+      "event_type": "Юбилей",
       "guests_count": 25,
       "identifier": "7********64",
       "identifier_type": "phone",
@@ -94,16 +96,18 @@
       "manager_username": "",
       "name": "Ричард",
       "source": "Заявки хост",
-      "status": "PENDING",
-      "violations": []
+      "status": "LATE_CRM",
+      "violations": [
+        "LATE_CRM"
+      ]
     },
     {
       "created_at": "2026-12-14T12:54:05+03:00",
-      "crm_entity_id": null,
-      "crm_entity_type": null,
-      "crm_found": false,
+      "crm_entity_id": 51080551,
+      "crm_entity_type": "lead",
+      "crm_found": true,
       "event_date": "",
-      "event_type": "",
+      "event_type": "Юбилей",
       "guests_count": 20,
       "identifier": "7********23",
       "identifier_type": "phone",
@@ -112,16 +116,18 @@
       "manager_username": "",
       "name": "Елизавета",
       "source": "Заявки хост",
-      "status": "PENDING",
-      "violations": []
+      "status": "LATE_CRM",
+      "violations": [
+        "LATE_CRM"
+      ]
     },
     {
       "created_at": "2026-12-14T11:07:29+03:00",
-      "crm_entity_id": null,
-      "crm_entity_type": null,
-      "crm_found": false,
+      "crm_entity_id": 51080553,
+      "crm_entity_type": "lead",
+      "crm_found": true,
       "event_date": "2026-12-25",
-      "event_type": "",
+      "event_type": "Корпоратив",
       "guests_count": 25,
       "identifier": "7********35",
       "identifier_type": "phone",
@@ -130,14 +136,16 @@
       "manager_username": "",
       "name": "",
       "source": "Заявки хост",
-      "status": "PENDING",
-      "violations": []
+      "status": "LATE_CRM",
+      "violations": [
+        "LATE_CRM"
+      ]
     },
     {
       "created_at": "2026-12-14T00:09:30+03:00",
-      "crm_entity_id": null,
-      "crm_entity_type": null,
-      "crm_found": false,
+      "crm_entity_id": 51080783,
+      "crm_entity_type": "lead",
+      "crm_found": true,
       "event_date": "2027-09-18",
       "event_type": "Свадьба",
       "guests_count": 45,
@@ -148,8 +156,10 @@
       "manager_username": "Olesyagozhina",
       "name": "Елена",
       "source": "САЙТ ТИЛЬДА",
-      "status": "PENDING",
-      "violations": []
+      "status": "LATE_CRM",
+      "violations": [
+        "LATE_CRM"
+      ]
     },
     {
       "created_at": "2026-12-13T16:24:38+03:00",
@@ -404,9 +414,9 @@
       "violations": []
     }
   ],
-  "needs_review": 147,
+  "needs_review": 150,
   "no_reaction": 0,
-  "ok": 1008,
+  "ok": 1009,
   "total_leads": 1284,
-  "updated_at": "2026-12-14T20:59:21+03:00"
+  "updated_at": "2026-12-15T01:14:56+03:00"
 }
