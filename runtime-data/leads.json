@@ -134755,6 +134755,76 @@
       "status": "OK",
       "username": "",
       "violations": []
+    },
+    {
+      "category": "HOST",
+      "channel": "MAX",
+      "crm": {
+        "ambiguity_count": 0,
+        "created_at": null,
+        "entity_id": null,
+        "entity_type": null,
+        "event_type": null,
+        "found": false,
+        "responsible_user_id": null,
+        "responsible_user_name": null,
+        "updated_at": null
+      },
+      "crm_created_at": null,
+      "crm_found": false,
+      "crm_required": true,
+      "crm_responsible": null,
+      "deadline_msk_ts": 1797368399,
+      "event_date": "2026-01-23",
+      "fields": {
+        "category": "HOST",
+        "email": "",
+        "event_date": "2026-01-23",
+        "event_date_raw": "23.01",
+        "event_type": "",
+        "guests_count": null,
+        "guests_max": 25,
+        "guests_min": null,
+        "guests_raw": "до 25п.",
+        "name": "Владимир",
+        "phone_digits": "79262108515",
+        "phone_raw": "8-926-210-85-15",
+        "source": "Заявки хост",
+        "telegram_username": ""
+      },
+      "first_seen_at": "2026-12-15T13:45:50+03:00",
+      "first_seen_ts": 1797331550,
+      "guests": null,
+      "guests_max": 25,
+      "guests_min": null,
+      "guests_raw": "до 25п.",
+      "id": "4f05c5ca236fe577",
+      "identifier": {
+        "type": "phone",
+        "value": "79262108515"
+      },
+      "last_seen_at": "2026-12-15T13:45:50+03:00",
+      "last_seen_ts": 1797331550,
+      "manager_reaction": null,
+      "max": {
+        "chat_id": -71704692523093,
+        "message_ids": [
+          "mid.ffffbec8f345ffab01a2794f026b0029"
+        ],
+        "sender_name": "Алёна",
+        "sender_user_id": 154877013,
+        "sender_username": null
+      },
+      "message_id": "mid.ffffbec8f345ffab01a2794f026b0029",
+      "name": "Владимир",
+      "phone": "8-926-210-85-15",
+      "received_at": "2026-12-15T13:45:50+03:00",
+      "sender_name": "Алёна",
+      "sender_user_id": 154877013,
+      "source": "Заявки хост",
+      "status": "PENDING",
+      "username": "",
+      "violations": []
     }
   ],
   "pipeline_activity": {

@@ -1,7 +1,7 @@
 {
   "alarm_no_crm": 2,
   "by_manager": {
-    "no_manager_reaction": 1026,
+    "no_manager_reaction": 1027,
     "Максим": 140,
     "Олеся": 118
   },
@@ -12,7 +12,7 @@
     "ЗАЯВКА ПОЧТА": 22,
     "Заявка с ТГ": 49,
     "Заявка сайт": 3,
-    "Заявки хост": 741,
+    "Заявки хост": 742,
     "Ресторанный рейтинг": 1,
     "С улицы": 4,
     "САЙТ ТИЛЬДА": 331,
@@ -20,7 +20,7 @@
     "ТоМесто": 2
   },
   "event_types": {
-    "unknown": 147,
+    "unknown": 148,
     "Бизнес мероприятие": 68,
     "Выпускной": 20,
     "ДР": 2,
@@ -39,10 +39,28 @@
     "151+": 44,
     "21-50": 367,
     "51-100": 214,
-    "unknown": 241
+    "unknown": 242
   },
   "late_crm": 208,
   "latest_leads": [
+    {
+      "created_at": "2026-12-15T13:45:50+03:00",
+      "crm_entity_id": null,
+      "crm_entity_type": null,
+      "crm_found": false,
+      "event_date": "2026-01-23",
+      "event_type": "",
+      "guests_count": null,
+      "identifier": "7********15",
+      "identifier_type": "phone",
+      "lead_id": "4f05c5ca236fe577",
+      "manager": "",
+      "manager_username": "",
+      "name": "Владимир",
+      "source": "Заявки хост",
+      "status": "PENDING",
+      "violations": []
+    },
     {
       "created_at": "2026-12-14T20:34:31+03:00",
       "crm_entity_id": 51080527,
@@ -394,29 +412,11 @@
       "source": "Заявки хост",
       "status": "OK",
       "violations": []
-    },
-    {
-      "created_at": "2026-12-09T14:15:21+03:00",
-      "crm_entity_id": 50960845,
-      "crm_entity_type": "lead",
-      "crm_found": true,
-      "event_date": "",
-      "event_type": "Корпоратив",
-      "guests_count": 67,
-      "identifier": "7********20",
-      "identifier_type": "phone",
-      "lead_id": "5288bc4c1c5cce1d",
-      "manager": "",
-      "manager_username": "",
-      "name": "хуй",
-      "source": "САЙТ ТИЛЬДА",
-      "status": "OK",
-      "violations": []
     }
   ],
   "needs_review": 150,
   "no_reaction": 0,
   "ok": 1009,
-  "total_leads": 1284,
-  "updated_at": "2026-12-15T01:14:56+03:00"
+  "total_leads": 1285,
+  "updated_at": "2026-12-15T15:57:50+03:00"
 }
