@@ -30,14 +30,10 @@ name: Lead Control Public Runner
 # manual-refresh: restaurant-rating-20261127
 # manual-refresh: restaurant-rating-verified-20261127
 on:
-  schedule:
-    - cron: "0 5 * * *"
+  # User-initiated dashboard refresh, or the approved morning MAX digest preparation.
   workflow_dispatch:
   push:
     paths:
-      - ".github/workflows/lead-control-public.yml"
-      - "app/dashboard/pageshare/index.html"
-      # External scheduler wake-up; GitHub schedule remains a backup.
       - "automation/lead-control-refresh-wakeup.txt"
 
 permissions:
