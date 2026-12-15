@@ -1,9 +1,6 @@
 name: MAX overdue CRM digest (09:00 Moscow)
 
 on:
-  schedule:
-    # Europe/Moscow is UTC+3 all year: 06:00 UTC = 09:00 Moscow.
-    - cron: '0 6 * * *'
   workflow_dispatch:
   pull_request:
     paths:
@@ -15,11 +12,11 @@ on:
       - '.github/workflows/max-overdue-crm-digest.yml'
       - 'app/scripts/max_overdue_crm_digest.py'
       - 'app/tests/test_max_overdue_crm_digest.py'
-      # External scheduler wake-up; GitHub cron remains a backup.
+      # Wake-up from the approved 09:05 / 10:05 Moscow morning task.
       - 'automation/max-digest-wakeup.txt'
 
-# Reuse the existing concurrency lock, so 08:00 refresh and 09:00
-# verification cannot read/write the same production data simultaneously.
+# Reuse the existing concurrency lock so collection and the morning digest
+# cannot read/write the same production data simultaneously.
 concurrency:
   group: lead-control-production
   cancel-in-progress: false
@@ -43,7 +40,7 @@ jobs:
     needs: tests
     # Code pushes run tests only. A dedicated wake-up commit may invoke the digest.
     # The shared lock and per-day marker still prevent duplicate MAX messages.
-    if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch' || (github.event_name == 'push' && github.event.head_commit.message == 'Wake MAX overdue CRM digest')
+    if: github.event_name == 'workflow_dispatch' || (github.event_name == 'push' && github.event.head_commit.message == 'Wake MAX overdue CRM digest')
     runs-on: ubuntu-latest
     permissions:
       contents: write
