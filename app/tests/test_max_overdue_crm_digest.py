@@ -100,7 +100,16 @@ class DigestTests(unittest.TestCase):
         self.assertIn("automation/lead-control-refresh-wakeup.txt", collect_wf)
         self.assertIn("group: lead-control-production", digest_wf)
         self.assertIn("group: lead-control-production", collect_wf)
-        self.assertIn("0 6 * * *", digest_wf)
+        # Only the approved morning task may wake collection/digest automatically.
+        for workflow in (digest_wf, collect_wf):
+            self.assertNotRegex(workflow, r"(?m)^\s+schedule\s*:")
+            self.assertNotRegex(workflow, r"(?m)^\s*-\s*cron\s*:")
+            self.assertIn("workflow_dispatch:", workflow)
+        self.assertNotIn("github.event_name == 'schedule'", digest_wf)
+        collector_triggers = collect_wf.split("on:\n", 1)[1].split("\npermissions:", 1)[0]
+        self.assertNotIn('".github/workflows/lead-control-public.yml"', collector_triggers)
+        self.assertNotIn('"app/dashboard/pageshare/index.html"', collector_triggers)
+        self.assertIn('"automation/lead-control-refresh-wakeup.txt"', collector_triggers)
 
     def test_more_than_four_thousand_characters(self):
         rows = [lead(23, 14, phone=f"7999000{i:04d}", name="Ирина" * 20) for i in range(100)]
