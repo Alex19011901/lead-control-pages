@@ -43411,8 +43411,8 @@
         "responsible_user_id": 12982830,
         "rule_version": 6,
         "state": "CLEAR",
-        "status_id": 80182874,
-        "status_name": "ЖДЕМ НА ДЕГУСТАЦИЮ"
+        "status_id": 79927042,
+        "status_name": "Принимают решение"
       },
       "crm_found": true,
       "crm_required": true,
@@ -119829,6 +119829,22 @@
     {
       "category": "HOST",
       "channel": "MAX",
+      "closed_not_realized": {
+        "closed_at": 1797700336,
+        "crm_lead_id": 50269925,
+        "last_comment": "нл",
+        "last_comment_at": 1794651337,
+        "last_record_at": 1794651337,
+        "last_record_author": "Лаура",
+        "last_record_display": "нл",
+        "last_record_errors": [],
+        "last_record_id": "91e6584c-3dde-44d5-a0e9-ca8ea166adc9",
+        "last_record_rule_version": 5,
+        "last_record_status": "VERIFIED",
+        "last_record_type": "entity_direct_message",
+        "loss_reason_id": 21779746,
+        "loss_reason_name": "Выбрали других"
+      },
       "crm": {
         "ambiguity_count": 0,
         "created_at": 1794314086,
@@ -119842,23 +119858,30 @@
       },
       "crm_created_at": 1794314086,
       "crm_feedback": {
-        "closed_at": null,
+        "closed_at": 1797700336,
         "crm_lead_id": 50269925,
-        "deadline_at": 1794603600,
-        "excluded": false,
-        "first_activity_at": 1794651337,
+        "excluded": true,
+        "first_activity_at": null,
         "lead_created_at": 1794314086,
         "loss_reason_checked": true,
-        "loss_reason_id": null,
-        "loss_reason_name": "",
+        "loss_reason_id": 21779746,
+        "loss_reason_name": "Выбрали других",
         "pipeline_id": 10081590,
         "responsible_user_id": 12982830,
         "rule_version": 6,
-        "state": "CLEAR",
-        "status_id": 88382034,
-        "status_name": "Запрошена ос"
+        "state": "EXCLUDED",
+        "status_id": 143,
+        "status_name": "Закрыто и не реализовано"
       },
       "crm_found": true,
+      "crm_outcome": {
+        "closed_at": 1797700336,
+        "loss_reason_id": 21779746,
+        "loss_reason_name": "Выбрали других",
+        "result": "LOST",
+        "status_id": 143,
+        "status_name": "Закрыто и не реализовано"
+      },
       "crm_required": true,
       "crm_responsible": 12982830,
       "deadline_msk_ts": 1794344399,
@@ -119907,6 +119930,20 @@
       "message_id": "mid.ffffbec8f345ffab01a1c54608605c85",
       "name": "Алина",
       "phone": "84992623426",
+      "preclose_record_cache": {
+        "closed_at": 1797700336,
+        "crm_lead_id": 50269925,
+        "last_comment": "нл",
+        "last_comment_at": 1794651337,
+        "last_record_at": 1794651337,
+        "last_record_author": "Лаура",
+        "last_record_display": "нл",
+        "last_record_errors": [],
+        "last_record_id": "91e6584c-3dde-44d5-a0e9-ca8ea166adc9",
+        "last_record_rule_version": 5,
+        "last_record_status": "VERIFIED",
+        "last_record_type": "entity_direct_message"
+      },
       "received_at": "2026-11-10T14:44:23+03:00",
       "sender_name": "Алёна",
       "sender_user_id": 432412696,
@@ -137005,8 +137042,9 @@
         "88382034": 1
       },
       "2026-12-19": {
-        "143": 3,
+        "143": 4,
         "79927038": 2,
+        "79927042": 1,
         "80182874": 1
       }
     },
@@ -137090,7 +137128,7 @@
       }
     ],
     "today": "2026-12-19",
-    "total_movements": 245,
+    "total_movements": 247,
     "weeks": [
       {
         "dates": [
