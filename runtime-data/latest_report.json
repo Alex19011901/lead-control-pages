@@ -1,7 +1,7 @@
 {
   "alarm_no_crm": 2,
   "by_manager": {
-    "no_manager_reaction": 1036,
+    "no_manager_reaction": 1039,
     "Максим": 145,
     "Олеся": 120
   },
@@ -12,7 +12,7 @@
     "ЗАЯВКА ПОЧТА": 22,
     "Заявка с ТГ": 49,
     "Заявка сайт": 3,
-    "Заявки хост": 750,
+    "Заявки хост": 753,
     "Ресторанный рейтинг": 1,
     "С улицы": 4,
     "САЙТ ТИЛЬДА": 339,
@@ -27,22 +27,82 @@
     "Деловое мероприятие": 1,
     "Детский праздник": 9,
     "Конференция": 1,
-    "Корпоратив": 477,
+    "Корпоратив": 479,
     "Поминки": 2,
-    "Свадьба": 351,
+    "Свадьба": 352,
     "Съёмки": 3,
     "Юбилей": 218
   },
   "guest_ranges": {
-    "1-20": 337,
+    "1-20": 338,
     "101-150": 84,
     "151+": 44,
     "21-50": 376,
-    "51-100": 215,
-    "unknown": 245
+    "51-100": 216,
+    "unknown": 246
   },
-  "late_crm": 214,
+  "late_crm": 217,
   "latest_leads": [
+    {
+      "created_at": "2026-12-18T15:13:27+03:00",
+      "crm_entity_id": 51179077,
+      "crm_entity_type": "lead",
+      "crm_found": true,
+      "event_date": "2026-02-27",
+      "event_type": "Свадьба",
+      "guests_count": 100,
+      "identifier": "7********75",
+      "identifier_type": "phone",
+      "lead_id": "f825268c94d038e3",
+      "manager": "",
+      "manager_username": "",
+      "name": "Таисия",
+      "source": "Заявки хост",
+      "status": "LATE_CRM",
+      "violations": [
+        "LATE_CRM"
+      ]
+    },
+    {
+      "created_at": "2026-12-18T14:06:27+03:00",
+      "crm_entity_id": 51179083,
+      "crm_entity_type": "lead",
+      "crm_found": true,
+      "event_date": "",
+      "event_type": "Корпоратив",
+      "guests_count": null,
+      "identifier": "7********81",
+      "identifier_type": "phone",
+      "lead_id": "74646582613b01e4",
+      "manager": "",
+      "manager_username": "",
+      "name": "Владислав",
+      "source": "Заявки хост",
+      "status": "LATE_CRM",
+      "violations": [
+        "LATE_CRM"
+      ]
+    },
+    {
+      "created_at": "2026-12-18T13:01:10+03:00",
+      "crm_entity_id": 51179087,
+      "crm_entity_type": "lead",
+      "crm_found": true,
+      "event_date": "2026-12-25",
+      "event_type": "Корпоратив",
+      "guests_count": 17,
+      "identifier": "7********98",
+      "identifier_type": "phone",
+      "lead_id": "fd540ee88f0d2d58",
+      "manager": "",
+      "manager_username": "",
+      "name": "Анна",
+      "source": "Заявки хост",
+      "status": "LATE_CRM",
+      "violations": [
+        "LATE_CRM"
+      ]
+    },
     {
       "created_at": "2026-12-17T14:47:58+03:00",
       "crm_entity_id": 51150097,
@@ -360,69 +420,11 @@
       "violations": [
         "LATE_CRM"
       ]
-    },
-    {
-      "created_at": "2026-12-14T20:34:31+03:00",
-      "crm_entity_id": 51080527,
-      "crm_entity_type": "lead",
-      "crm_found": true,
-      "event_date": "",
-      "event_type": "Юбилей",
-      "guests_count": 25,
-      "identifier": "7********77",
-      "identifier_type": "phone",
-      "lead_id": "2dbfc1fab587e063",
-      "manager": "",
-      "manager_username": "",
-      "name": "Регина",
-      "source": "Заявки хост",
-      "status": "OK",
-      "violations": []
-    },
-    {
-      "created_at": "2026-12-14T17:24:47+03:00",
-      "crm_entity_id": 51080535,
-      "crm_entity_type": "lead",
-      "crm_found": true,
-      "event_date": "",
-      "event_type": "Свадьба",
-      "guests_count": null,
-      "identifier": "7********01",
-      "identifier_type": "phone",
-      "lead_id": "279befe435146dda",
-      "manager": "",
-      "manager_username": "",
-      "name": "Вадим",
-      "source": "Заявки хост",
-      "status": "LATE_CRM",
-      "violations": [
-        "LATE_CRM"
-      ]
-    },
-    {
-      "created_at": "2026-12-14T16:18:39+03:00",
-      "crm_entity_id": 51080543,
-      "crm_entity_type": "lead",
-      "crm_found": true,
-      "event_date": "2026-12-20",
-      "event_type": "Юбилей",
-      "guests_count": 25,
-      "identifier": "7********64",
-      "identifier_type": "phone",
-      "lead_id": "fea984eb773e2d0e",
-      "manager": "",
-      "manager_username": "",
-      "name": "Ричард",
-      "source": "Заявки хост",
-      "status": "LATE_CRM",
-      "violations": [
-        "LATE_CRM"
-      ]
     }
   ],
   "needs_review": 150,
   "no_reaction": 0,
   "ok": 1020,
-  "total_leads": 1301,
-  "updated_at": "2026-12-18T09:07:20+03:00"
+  "total_leads": 1304,
+  "updated_at": "2026-12-19T09:13:09+03:00"
 }
