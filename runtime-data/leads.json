@@ -42989,7 +42989,7 @@
         "pipeline_id": 10081590,
         "responsible_user_id": 13009530,
         "rule_version": 6,
-        "state": "WAITING",
+        "state": "NO_FEEDBACK",
         "status_id": 79927038,
         "status_name": "Выслано предложение"
       },
@@ -43087,7 +43087,7 @@
         "pipeline_id": 10081590,
         "responsible_user_id": 12982830,
         "rule_version": 6,
-        "state": "WAITING",
+        "state": "NO_FEEDBACK",
         "status_id": 79927038,
         "status_name": "Выслано предложение"
       },
@@ -43183,7 +43183,7 @@
         "pipeline_id": 10081590,
         "responsible_user_id": 12982830,
         "rule_version": 6,
-        "state": "WAITING",
+        "state": "NO_FEEDBACK",
         "status_id": 79927034,
         "status_name": "Первичный контакт"
       },
@@ -43757,6 +43757,68 @@
         ],
         "update_ids": [
           185609499
+        ]
+      },
+      "violations": []
+    },
+    {
+      "category": "САЙТ ТИЛЬДА",
+      "channel": "TELEGRAM",
+      "crm": {
+        "ambiguity_count": 0,
+        "created_at": null,
+        "entity_id": null,
+        "entity_type": null,
+        "event_type": null,
+        "found": false,
+        "responsible_user_id": null,
+        "responsible_user_name": null,
+        "updated_at": null
+      },
+      "crm_created_at": null,
+      "crm_found": false,
+      "crm_required": true,
+      "crm_responsible": null,
+      "deadline_msk_ts": 1797800399,
+      "fields": {
+        "category": "САЙТ ТИЛЬДА",
+        "description": "Содержание заявки:\nName: Марианна\nPhone: +79224094422\nДата: 31-07-2027\nКол-во_гостей: 55\nCheckbox: yes\npage_url: https://moscowbanket.ru/osnovnoizal#dati\nform_submit_timestamp: 1797715795\nmetrika_client_id: 1797715704635805186\nym_client_id: 1797715704635805186\nym_clientid: 1797715704635805186\nym_uid: 1797715704635805186\n_ym_uid: 1797715704635805186\nclient_id: 1797715704635805186\nclientid: 1797715704635805186\nyandex_client_id: 1797715704635805186\nya_client_id: 1797715704635805186\n\nДополнительная информация:\nКод заявки: 2925975:8897792043\nКод блока: rec1193957381\nhttps://moscowbanket.ru/osnovnoizal#dati\n-----",
+        "event_date": "2027-07-31",
+        "event_date_raw": "31-07-2027",
+        "event_type": "",
+        "form_submit_timestamp": 1797715795,
+        "guests_count": 55,
+        "metrika_client_id": "1797715704635805186",
+        "name": "Марианна",
+        "phone_digits": "79224094422",
+        "phone_raw": "+79224094422",
+        "source": "САЙТ ТИЛЬДА",
+        "telegram_username": "",
+        "yclid": ""
+      },
+      "first_seen_at": "2026-12-20T00:29:55+03:00",
+      "first_seen_ts": 1797715795,
+      "id": "f66d0f67cb09d47f",
+      "identifier": {
+        "type": "phone",
+        "value": "79224094422"
+      },
+      "last_seen_at": "2026-12-20T00:29:55+03:00",
+      "last_seen_ts": 1797715795,
+      "manager_reaction": null,
+      "received_at": "2026-12-20T00:29:55+03:00",
+      "sender_name": "TildaForms",
+      "sender_user_id": 265299531,
+      "sender_username": "TildaFormsBot",
+      "source": "САЙТ ТИЛЬДА",
+      "status": "PENDING",
+      "telegram": {
+        "chat_id": -1001645768111,
+        "message_ids": [
+          6576
+        ],
+        "update_ids": [
+          185609501
         ]
       },
       "violations": []
@@ -134825,22 +134887,6 @@
     {
       "category": "HOST",
       "channel": "MAX",
-      "closed_not_realized": {
-        "closed_at": 1797283172,
-        "crm_lead_id": 51080553,
-        "last_comment": "",
-        "last_comment_at": null,
-        "last_record_at": null,
-        "last_record_author": "",
-        "last_record_display": "",
-        "last_record_errors": [],
-        "last_record_id": "",
-        "last_record_rule_version": 5,
-        "last_record_status": "EMPTY",
-        "last_record_type": "",
-        "loss_reason_id": 21780202,
-        "loss_reason_name": "Дата занята"
-      },
       "crm": {
         "ambiguity_count": 0,
         "created_at": 1797283163,
@@ -135740,7 +135786,7 @@
         "pipeline_id": 10081590,
         "responsible_user_id": 13009530,
         "rule_version": 6,
-        "state": "WAITING",
+        "state": "NO_FEEDBACK",
         "status_id": 79927038,
         "status_name": "Выслано предложение"
       },
@@ -136185,7 +136231,7 @@
         "pipeline_id": 10081590,
         "responsible_user_id": 12982830,
         "rule_version": 6,
-        "state": "WAITING",
+        "state": "NO_FEEDBACK",
         "status_id": 79927038,
         "status_name": "Выслано предложение"
       },
@@ -137127,7 +137173,7 @@
         "sort": 11000
       }
     ],
-    "today": "2026-12-19",
+    "today": "2026-12-20",
     "total_movements": 247,
     "weeks": [
       {
