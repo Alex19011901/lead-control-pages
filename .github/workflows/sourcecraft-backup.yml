@@ -1,0 +1,151 @@
+name: SourceCraft backup
+on:
+  push:
+  create:
+  delete:
+  workflow_dispatch:
+  issues:
+  issue_comment:
+  pull_request:
+    types: [opened, reopened, closed, edited]
+  release:
+    types: [published, edited, deleted]
+  schedule:
+    - cron: '14 */3 * * *'
+  workflow_run:
+    workflows: ["Metrika Client Attribution Export"]
+    types: [completed]
+
+permissions:
+  contents: read
+  issues: read
+  pull-requests: read
+concurrency:
+  group: sourcecraft-backup
+  cancel-in-progress: false
+jobs:
+  backup:
+    if: github.repository == 'Alex19011901/lead-control-pages' && (github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository)
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Check backup credentials
+        id: auth
+        env:
+          TOKEN: ${{ secrets.SOURCECRAFT_SYNC_ALEX1901 }}
+        run: |
+          if [[ -z "$TOKEN" ]]; then
+            echo "::warning::Backup pending. SOURCECRAFT_SYNC_ALEX1901 is missing."
+            if [[ "$GITHUB_EVENT_NAME" == workflow_dispatch ]]; then exit 1; fi
+          else
+            echo "ready=true" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Read repository and archive GitHub metadata without checking out project code
+        if: steps.auth.outputs.ready == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          gh auth setup-git --hostname github.com
+          git init -q --bare --initial-branch=main backup.git
+          git -C backup.git remote add origin "https://github.com/$GITHUB_REPOSITORY.git"
+          git -C backup.git fetch --quiet --no-tags origin '+refs/heads/*:refs/heads/*' '+refs/tags/*:refs/tags/*' '+refs/pull/*/head:refs/pull/*/head'
+          git -C backup.git lfs ls-files --all > lfs
+          if [[ -s lfs ]]; then git -C backup.git lfs fetch --all origin; fi
+          python3 - <<'PYTHON'
+          import os, json, pathlib, subprocess, time
+          repo = os.environ["GITHUB_REPOSITORY"]
+          folder = pathlib.Path("metadata")
+          folder.mkdir(exist_ok=True)
+          def get(path="", args=""):
+              url = "repos/" + repo + ("/" + path + "?per_page=100" + args if path else "")
+              for attempt in range(3):
+                  try:
+                      raw = subprocess.check_output(["gh", "api", "--paginate", url]).decode().strip()
+                      break
+                  except subprocess.CalledProcessError:
+                      if attempt == 2:
+                          raise
+                      time.sleep(3)
+              result, end = json.JSONDecoder().raw_decode(raw)
+              while raw[end:].strip():
+                  raw = raw[end:].strip()
+                  page, end = json.JSONDecoder().raw_decode(raw)
+                  result.extend(page)
+              filename = (path or "repository").replace("/", "-") + ".json"
+              (folder / filename).write_text(json.dumps(result, ensure_ascii=False, indent=1, sort_keys=True) + "\n")
+              return result
+          get()
+          for path in ("issues", "pulls", "issues/comments", "pulls/comments", "comments", "labels", "milestones", "releases"):
+              rows = get(path, "&state=all" if path in ("issues", "pulls", "milestones") else "")
+              if path == "pulls":
+                  for row in rows:
+                      if row["state"] == "open" or row["merged_at"] or row["closed_at"]:
+                          get("pulls/%d/reviews" % row["number"])
+              if path == "releases":
+                  for release in rows:
+                      for asset in release["assets"]:
+                          with (folder / ("asset-%d" % asset["id"])).open("wb") as stream:
+                              subprocess.run(["gh","api","-H","Accept: application/octet-stream","repos/"+repo+"/releases/assets/"+str(asset["id"])], stdout=stream, check=True)
+                              if stream.tell() != asset["size"]:
+                                  raise RuntimeError("Incomplete release asset")
+          PYTHON
+      - name: Verify private destination, push and compare all branches and tags
+        if: steps.auth.outputs.ready == 'true'
+        env:
+          SC_TOKEN: ${{ secrets.SOURCECRAFT_SYNC_ALEX1901 }}
+          GIT_TERMINAL_PROMPT: '0'
+        run: |
+          for attempt in 1 2 3; do
+            if bash -euo pipefail <<'SYNC'
+          set -euo pipefail
+          name="${GITHUB_REPOSITORY#*/}"
+          dest="alex1901/$name"
+          curl -fsS --retry 3 -H "Authorization: Bearer $SC_TOKEN" "https://api.sourcecraft.tech/repos/$dest" |
+            jq -e --arg n "$name" '.visibility=="private" and .organization.slug=="alex1901" and .slug==$n' >/dev/null
+          cd backup.git
+          git config remote.sc.url "https://git.sourcecraft.dev/$dest.git"
+          git config http.followRedirects false
+          git config credential.https://git.sourcecraft.dev.helper '!f() { if test "$1" = get; then printf "username=git\npassword=%s\n" "$SC_TOKEN"; fi; }; f'
+          git config user.name "GitHub Backup"
+          git config user.email "backup@localhost"
+          git show-ref --verify --quiet refs/heads/main
+          git show-ref --heads --tags | LC_ALL=C sort >../metadata/refs.txt
+          git for-each-ref --format='%(objectname) %(refname)' refs/pull >../metadata/pull-refs.txt
+          archive=refs/notes/github-archive
+          remote_refs() {
+            git ls-remote --refs sc 'refs/heads/*' 'refs/tags/*' | tr '\t' ' ' | LC_ALL=C sort
+          }
+          remote_refs >../before
+          if [[ -s ../lfs ]]; then git lfs push --all sc; fi
+          # Ordinary updates work even if an archival operation needs a retry.
+          git push sc 'refs/heads/*:refs/heads/*' 'refs/tags/*:refs/tags/*' || echo 'Checking for divergence'
+          previous=$(git ls-remote sc "$archive" | cut -f1)
+          parents=()
+          if [[ -n "$previous" ]]; then
+            git fetch --no-tags sc "$archive"
+            test "$(git rev-parse FETCH_HEAD)" = "$previous"
+            parents+=(-p "$previous")
+          fi
+          while read -r sha ref; do
+            if git rev-parse -q --verify "$sha^{commit}" >/dev/null; then
+              parents+=(-p "$(git rev-parse "$sha^{commit}")")
+            fi
+          done < <(cat ../metadata/refs.txt ../metadata/pull-refs.txt | LC_ALL=C sort -u -k1,1)
+          tree=$(cd ../metadata && export GIT_DIR="$PWD/../backup.git" GIT_WORK_TREE="$PWD" && git read-tree --empty && git add -f -- . && git write-tree)
+          if [[ -z "$previous" || "$(git rev-parse "$previous^{tree}")" != "$tree" ]]; then
+            snapshot=$(git commit-tree "$tree" "${parents[@]}" -m 'GitHub metadata and recovery points')
+            git push sc "$snapshot:$archive"
+            test "$(git ls-remote sc "$archive" | cut -f1)" = "$snapshot"
+          fi
+          remote_refs >../after
+          cmp -s ../after ../metadata/refs.txt || {
+            echo '::error::Divergent or deleted refs preserved. Verify history before overwriting or pruning.'
+            exit 1
+          }
+          echo 'Verified all GitHub branch and tag IDs plus metadata.'
+          SYNC
+            then exit 0; fi
+            sleep $((attempt * 10))
+          done
+          exit 1
