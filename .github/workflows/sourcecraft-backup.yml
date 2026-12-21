@@ -11,7 +11,7 @@ on:
   release:
     types: [published, edited, deleted]
   schedule:
-    - cron: '14 */3 * * *'
+    - cron: '14 0 * * 0'
   workflow_run:
     workflows: ["Metrika Client Attribution Export"]
     types: [completed]
@@ -25,7 +25,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   backup:
-    if: github.repository == 'Alex19011901/lead-control-pages' && (github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository)
+    if: github.repository == 'Alex19011901/lead-control-pages' && (github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository) && (github.event_name != 'workflow_run' || github.event.workflow_run.head_sha != github.sha)
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
