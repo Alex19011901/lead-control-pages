@@ -33682,22 +33682,6 @@
     {
       "category": "САЙТ ТИЛЬДА",
       "channel": "TELEGRAM",
-      "closed_not_realized": {
-        "closed_at": 1797427725,
-        "crm_lead_id": 50113329,
-        "last_comment": "НЛ",
-        "last_comment_at": 1794150198,
-        "last_record_at": 1794150198,
-        "last_record_author": "Лаура",
-        "last_record_display": "НЛ",
-        "last_record_errors": [],
-        "last_record_id": "778c8043-92c2-4be6-ac16-a368eb4c86a3",
-        "last_record_rule_version": 5,
-        "last_record_status": "VERIFIED",
-        "last_record_type": "entity_direct_message",
-        "loss_reason_id": 24466294,
-        "loss_reason_name": "Нет обратной связи"
-      },
       "crm": {
         "ambiguity_count": 1,
         "created_at": 1793727513,
@@ -34610,22 +34594,6 @@
     {
       "category": "САЙТ ТИЛЬДА",
       "channel": "TELEGRAM",
-      "closed_not_realized": {
-        "closed_at": 1797427824,
-        "crm_lead_id": 50206279,
-        "last_comment": "нл",
-        "last_comment_at": 1794378523,
-        "last_record_at": 1794378523,
-        "last_record_author": "Лаура",
-        "last_record_display": "нл",
-        "last_record_errors": [],
-        "last_record_id": "dca49430-d681-4ab8-814c-72a57bd0fb32",
-        "last_record_rule_version": 5,
-        "last_record_status": "VERIFIED",
-        "last_record_type": "entity_direct_message",
-        "loss_reason_id": 24466294,
-        "loss_reason_name": "Нет обратной связи"
-      },
       "crm": {
         "ambiguity_count": 0,
         "created_at": 1794050537,
@@ -42827,22 +42795,6 @@
     {
       "category": "САЙТ ТИЛЬДА",
       "channel": "TELEGRAM",
-      "closed_not_realized": {
-        "closed_at": 1797389394,
-        "crm_lead_id": 51108483,
-        "last_comment": "Хотят лофт",
-        "last_comment_at": 1797389399,
-        "last_record_at": 1797389399,
-        "last_record_author": "Олеся",
-        "last_record_display": "Хотят лофт",
-        "last_record_errors": [],
-        "last_record_id": "b7f3068f-d683-4eab-9bac-f73e45e684c7",
-        "last_record_rule_version": 5,
-        "last_record_status": "VERIFIED",
-        "last_record_type": "entity_direct_message",
-        "loss_reason_id": 21779738,
-        "loss_reason_name": "Пропала потребность"
-      },
       "crm": {
         "ambiguity_count": 0,
         "created_at": 1797389385,
@@ -43251,22 +43203,6 @@
     {
       "category": "САЙТ ТИЛЬДА",
       "channel": "TELEGRAM",
-      "closed_not_realized": {
-        "closed_at": 1797426588,
-        "crm_lead_id": 51120717,
-        "last_comment": "не дел заявку",
-        "last_comment_at": 1797426637,
-        "last_record_at": 1797426637,
-        "last_record_author": "Лаура",
-        "last_record_display": "не дел заявку",
-        "last_record_errors": [],
-        "last_record_id": "4c1647ca-a1c7-4fdb-a427-a20c65123c24",
-        "last_record_rule_version": 5,
-        "last_record_status": "VERIFIED",
-        "last_record_type": "entity_direct_message",
-        "loss_reason_id": 24466290,
-        "loss_reason_name": "Спам"
-      },
       "crm": {
         "ambiguity_count": 1,
         "created_at": 1797426588,
@@ -43506,7 +43442,7 @@
         "pipeline_id": 10081590,
         "responsible_user_id": 12982830,
         "rule_version": 6,
-        "state": "WAITING",
+        "state": "NO_FEEDBACK",
         "status_id": 79927038,
         "status_name": "Выслано предложение"
       },
@@ -43766,26 +43702,47 @@
       "channel": "TELEGRAM",
       "crm": {
         "ambiguity_count": 0,
-        "created_at": null,
-        "entity_id": null,
-        "entity_type": null,
-        "event_type": null,
-        "found": false,
-        "responsible_user_id": null,
-        "responsible_user_name": null,
-        "updated_at": null
+        "created_at": 1797757558,
+        "entity_id": 51202140,
+        "entity_type": "lead",
+        "event_type": "Свадьба",
+        "found": true,
+        "guests": "55",
+        "guests_source": "CRM",
+        "responsible_user_id": 12982830,
+        "responsible_user_name": "Максим",
+        "updated_at": 1797820749
       },
-      "crm_created_at": null,
-      "crm_found": false,
+      "crm_created_at": 1797757558,
+      "crm_feedback": {
+        "closed_at": null,
+        "crm_lead_id": 51202140,
+        "deadline_at": 1798059600,
+        "excluded": false,
+        "first_activity_at": null,
+        "lead_created_at": 1797757558,
+        "loss_reason_checked": true,
+        "loss_reason_id": null,
+        "loss_reason_name": "",
+        "pipeline_id": 10081590,
+        "responsible_user_id": 12982830,
+        "rule_version": 6,
+        "state": "WAITING",
+        "status_id": 79927038,
+        "status_name": "Выслано предложение"
+      },
+      "crm_found": true,
       "crm_required": true,
-      "crm_responsible": null,
+      "crm_responsible": 12982830,
       "deadline_msk_ts": 1797800399,
+      "event_type": "Свадьба",
+      "event_type_source": "CRM",
       "fields": {
         "category": "САЙТ ТИЛЬДА",
         "description": "Содержание заявки:\nName: Марианна\nPhone: +79224094422\nДата: 31-07-2027\nКол-во_гостей: 55\nCheckbox: yes\npage_url: https://moscowbanket.ru/osnovnoizal#dati\nform_submit_timestamp: 1797715795\nmetrika_client_id: 1797715704635805186\nym_client_id: 1797715704635805186\nym_clientid: 1797715704635805186\nym_uid: 1797715704635805186\n_ym_uid: 1797715704635805186\nclient_id: 1797715704635805186\nclientid: 1797715704635805186\nyandex_client_id: 1797715704635805186\nya_client_id: 1797715704635805186\n\nДополнительная информация:\nКод заявки: 2925975:8897792043\nКод блока: rec1193957381\nhttps://moscowbanket.ru/osnovnoizal#dati\n-----",
         "event_date": "2027-07-31",
         "event_date_raw": "31-07-2027",
-        "event_type": "",
+        "event_type": "Свадьба",
         "form_submit_timestamp": 1797715795,
         "guests_count": 55,
         "metrika_client_id": "1797715704635805186",
@@ -43805,13 +43762,26 @@
       },
       "last_seen_at": "2026-12-20T00:29:55+03:00",
       "last_seen_ts": 1797715795,
-      "manager_reaction": null,
+      "manager_reaction": {
+        "name": "Максим",
+        "reacted_at": "2026-12-20T11:45:21+03:00",
+        "reacted_ts": 1797756321,
+        "reaction": [
+          {
+            "emoji": "👍",
+            "type": "emoji"
+          }
+        ],
+        "update_id": 185609502,
+        "user_id": 392177002,
+        "username": "empairbey"
+      },
       "received_at": "2026-12-20T00:29:55+03:00",
       "sender_name": "TildaForms",
       "sender_user_id": 265299531,
       "sender_username": "TildaFormsBot",
       "source": "САЙТ ТИЛЬДА",
-      "status": "PENDING",
+      "status": "OK",
       "telegram": {
         "chat_id": -1001645768111,
         "message_ids": [
@@ -75261,22 +75231,6 @@
     {
       "category": "TG_LEAD",
       "channel": "MAX",
-      "closed_not_realized": {
-        "closed_at": 1797428130,
-        "crm_lead_id": 48255919,
-        "last_comment": "Олеся",
-        "last_comment_at": 1788874992,
-        "last_record_at": 1788874992,
-        "last_record_author": "Лаура",
-        "last_record_display": "Олеся",
-        "last_record_errors": [],
-        "last_record_id": "93ff23c3-371d-4b2b-ad6e-a0aae8a515f8",
-        "last_record_rule_version": 5,
-        "last_record_status": "VERIFIED",
-        "last_record_type": "entity_direct_message",
-        "loss_reason_id": 21779746,
-        "loss_reason_name": "Выбрали других"
-      },
       "crm": {
         "ambiguity_count": 0,
         "created_at": 1788531414,
@@ -115846,22 +115800,6 @@
     {
       "category": "HOST",
       "channel": "MAX",
-      "closed_not_realized": {
-        "closed_at": 1797427456,
-        "crm_lead_id": 50111675,
-        "last_comment": "НЛ",
-        "last_comment_at": 1794150376,
-        "last_record_at": 1794150376,
-        "last_record_author": "Лаура",
-        "last_record_display": "НЛ",
-        "last_record_errors": [],
-        "last_record_id": "d20198bd-e370-4f2f-8c56-3de4c48c5241",
-        "last_record_rule_version": 5,
-        "last_record_status": "VERIFIED",
-        "last_record_type": "entity_direct_message",
-        "loss_reason_id": 21779746,
-        "loss_reason_name": "Выбрали других"
-      },
       "crm": {
         "ambiguity_count": 0,
         "created_at": 1793721730,
@@ -115974,22 +115912,6 @@
     {
       "category": "HOST",
       "channel": "MAX",
-      "closed_not_realized": {
-        "closed_at": 1797427502,
-        "crm_lead_id": 50111739,
-        "last_comment": "нл",
-        "last_comment_at": 1794150307,
-        "last_record_at": 1794150307,
-        "last_record_author": "Лаура",
-        "last_record_display": "нл",
-        "last_record_errors": [],
-        "last_record_id": "63ca7c9d-06a1-4367-9fb5-f3032cc4fb40",
-        "last_record_rule_version": 5,
-        "last_record_status": "VERIFIED",
-        "last_record_type": "entity_direct_message",
-        "loss_reason_id": 21779746,
-        "loss_reason_name": "Выбрали других"
-      },
       "crm": {
         "ambiguity_count": 0,
         "created_at": 1793721940,
@@ -119651,22 +119573,6 @@
     {
       "category": "HOST",
       "channel": "MAX",
-      "closed_not_realized": {
-        "closed_at": 1797427961,
-        "crm_lead_id": 50265445,
-        "last_comment": "нл",
-        "last_comment_at": 1794651453,
-        "last_record_at": 1794651453,
-        "last_record_author": "Лаура",
-        "last_record_display": "нл",
-        "last_record_errors": [],
-        "last_record_id": "2a1988d5-550e-468c-badc-3db1430899f4",
-        "last_record_rule_version": 5,
-        "last_record_status": "VERIFIED",
-        "last_record_type": "entity_direct_message",
-        "loss_reason_id": 21779738,
-        "loss_reason_name": "Пропала потребность"
-      },
       "crm": {
         "ambiguity_count": 0,
         "created_at": 1794305666,
@@ -135371,22 +135277,6 @@
     {
       "category": "HOST",
       "channel": "MAX",
-      "closed_not_realized": {
-        "closed_at": 1797373379,
-        "crm_lead_id": 51107693,
-        "last_comment": "",
-        "last_comment_at": null,
-        "last_record_at": null,
-        "last_record_author": "",
-        "last_record_display": "",
-        "last_record_errors": [],
-        "last_record_id": "",
-        "last_record_rule_version": 5,
-        "last_record_status": "EMPTY",
-        "last_record_type": "",
-        "loss_reason_id": 21780202,
-        "loss_reason_name": "Дата занята"
-      },
       "crm": {
         "ambiguity_count": 0,
         "created_at": 1797373369,
@@ -135501,22 +135391,6 @@
     {
       "category": "HOST",
       "channel": "MAX",
-      "closed_not_realized": {
-        "closed_at": 1797413393,
-        "crm_lead_id": 51115135,
-        "last_comment": "Др не рассм",
-        "last_comment_at": 1797413407,
-        "last_record_at": 1797413407,
-        "last_record_author": "Лаура",
-        "last_record_display": "Др не рассм",
-        "last_record_errors": [],
-        "last_record_id": "31dd284d-dd32-4537-bf75-54bddeb64eef",
-        "last_record_rule_version": 5,
-        "last_record_status": "VERIFIED",
-        "last_record_type": "entity_direct_message",
-        "loss_reason_id": 21780202,
-        "loss_reason_name": "Дата занята"
-      },
       "crm": {
         "ambiguity_count": 1,
         "created_at": 1797413393,
@@ -135630,22 +135504,6 @@
     {
       "category": "HOST",
       "channel": "MAX",
-      "closed_not_realized": {
-        "closed_at": 1797373319,
-        "crm_lead_id": 51107687,
-        "last_comment": "",
-        "last_comment_at": null,
-        "last_record_at": null,
-        "last_record_author": "",
-        "last_record_display": "",
-        "last_record_errors": [],
-        "last_record_id": "",
-        "last_record_rule_version": 5,
-        "last_record_status": "EMPTY",
-        "last_record_type": "",
-        "loss_reason_id": 21780202,
-        "loss_reason_name": "Дата занята"
-      },
       "crm": {
         "ambiguity_count": 1,
         "created_at": 1797373312,
@@ -135852,22 +135710,6 @@
     {
       "category": "HOST",
       "channel": "MAX",
-      "closed_not_realized": {
-        "closed_at": 1797373202,
-        "crm_lead_id": 51107673,
-        "last_comment": "",
-        "last_comment_at": null,
-        "last_record_at": null,
-        "last_record_author": "",
-        "last_record_display": "",
-        "last_record_errors": [],
-        "last_record_id": "",
-        "last_record_rule_version": 5,
-        "last_record_status": "EMPTY",
-        "last_record_type": "",
-        "loss_reason_id": 21780202,
-        "loss_reason_name": "Дата занята"
-      },
       "crm": {
         "ambiguity_count": 0,
         "created_at": 1797373179,
@@ -136076,22 +135918,6 @@
     {
       "category": "HOST",
       "channel": "MAX",
-      "closed_not_realized": {
-        "closed_at": 1797418103,
-        "crm_lead_id": 51117383,
-        "last_comment": "Др не рассм",
-        "last_comment_at": 1797418114,
-        "last_record_at": 1797418114,
-        "last_record_author": "Лаура",
-        "last_record_display": "Др не рассм",
-        "last_record_errors": [],
-        "last_record_id": "24838293-56ae-48f7-8ba8-55d950d6606e",
-        "last_record_rule_version": 5,
-        "last_record_status": "VERIFIED",
-        "last_record_type": "entity_direct_message",
-        "loss_reason_id": 21780202,
-        "loss_reason_name": "Дата занята"
-      },
       "crm": {
         "ambiguity_count": 0,
         "created_at": 1797418103,
@@ -136953,49 +136779,101 @@
       "username": "",
       "violations": [],
       "wedwed_url": "https://wedwed.ru/l/2pgkg50"
+    },
+    {
+      "category": "TG_LEAD",
+      "channel": "MAX",
+      "crm": {
+        "ambiguity_count": 0,
+        "created_at": 1797767219,
+        "entity_id": 51205548,
+        "entity_type": "lead",
+        "event_type": "Свадьба",
+        "found": true,
+        "guests": "23",
+        "guests_source": "CRM",
+        "responsible_user_id": 12982830,
+        "responsible_user_name": "Максим",
+        "updated_at": 1797775089
+      },
+      "crm_created_at": 1797767219,
+      "crm_feedback": {
+        "closed_at": null,
+        "crm_lead_id": 51205548,
+        "deadline_at": 1798059600,
+        "excluded": false,
+        "first_activity_at": null,
+        "lead_created_at": 1797767219,
+        "loss_reason_checked": true,
+        "loss_reason_id": null,
+        "loss_reason_name": "",
+        "pipeline_id": 10081590,
+        "responsible_user_id": 12982830,
+        "rule_version": 6,
+        "state": "WAITING",
+        "status_id": 79927034,
+        "status_name": "Первичный контакт"
+      },
+      "crm_found": true,
+      "crm_required": true,
+      "crm_responsible": 12982830,
+      "deadline_msk_ts": 1797800399,
+      "event_date": "",
+      "event_type": "Свадьба",
+      "event_type_source": "CRM",
+      "fields": {
+        "category": "TG_LEAD",
+        "email": "",
+        "event_date": "",
+        "event_date_raw": "23.01.27",
+        "event_type": "Свадьба",
+        "guests_count": null,
+        "guests_max": null,
+        "guests_min": null,
+        "guests_raw": "",
+        "name": "Яна",
+        "phone_digits": "79160858556",
+        "phone_raw": "+79160858556",
+        "source": "Заявка с ТГ",
+        "telegram_username": ""
+      },
+      "first_seen_at": "2026-12-20T14:34:14+03:00",
+      "first_seen_ts": 1797766454,
+      "guests": null,
+      "guests_max": null,
+      "guests_min": null,
+      "guests_raw": "",
+      "id": "9431a120a77dbf74",
+      "identifier": {
+        "type": "phone",
+        "value": "79160858556"
+      },
+      "last_seen_at": "2026-12-20T14:34:14+03:00",
+      "last_seen_ts": 1797766454,
+      "manager_reaction": null,
+      "max": {
+        "chat_id": -71704692523093,
+        "message_ids": [
+          "mid.ffffbec8f345ffab01a2933b1b1435a5"
+        ],
+        "sender_name": "Олеся",
+        "sender_user_id": 48906491,
+        "sender_username": null
+      },
+      "message_id": "mid.ffffbec8f345ffab01a2933b1b1435a5",
+      "name": "Яна",
+      "phone": "+79160858556",
+      "received_at": "2026-12-20T14:34:14+03:00",
+      "sender_name": "Олеся",
+      "sender_user_id": 48906491,
+      "source": "Заявка с ТГ",
+      "status": "OK",
+      "username": "",
+      "violations": []
     }
   ],
   "pipeline_activity": {
     "days": {
-      "2026-11-23": {
-        "143": 5,
-        "79927042": 1,
-        "88382034": 3
-      },
-      "2026-11-24": {
-        "143": 6,
-        "79927038": 2,
-        "79927042": 1,
-        "79927046": 1,
-        "88382034": 3
-      },
-      "2026-11-25": {
-        "79927038": 1
-      },
-      "2026-11-26": {
-        "143": 4,
-        "79927038": 4,
-        "79927042": 1,
-        "79927914": 1,
-        "80331318": 1,
-        "84995274": 2,
-        "88382034": 2
-      },
-      "2026-11-27": {
-        "142": 1,
-        "143": 4,
-        "79927038": 1
-      },
-      "2026-11-28": {
-        "143": 1,
-        "79927038": 2,
-        "80331318": 1
-      },
-      "2026-11-29": {
-        "142": 1,
-        "79927038": 1,
-        "86372998": 1
-      },
       "2026-11-30": {
         "143": 6,
         "84995274": 1,
@@ -137173,9 +137051,24 @@
         "sort": 11000
       }
     ],
-    "today": "2026-12-20",
-    "total_movements": 247,
+    "today": "2026-12-21",
+    "total_movements": 196,
     "weeks": [
+      {
+        "dates": [
+          "2026-12-21",
+          "2026-12-22",
+          "2026-12-23",
+          "2026-12-24",
+          "2026-12-25",
+          "2026-12-26",
+          "2026-12-27"
+        ],
+        "end": "2026-12-27",
+        "index": 0,
+        "label": "21.12–27.12 · Текущая",
+        "start": "2026-12-21"
+      },
       {
         "dates": [
           "2026-12-14",
@@ -137187,8 +137080,8 @@
           "2026-12-20"
         ],
         "end": "2026-12-20",
-        "index": 0,
-        "label": "14.12–20.12 · Текущая",
+        "index": 1,
+        "label": "14.12–20.12",
         "start": "2026-12-14"
       },
       {
@@ -137202,7 +137095,7 @@
           "2026-12-13"
         ],
         "end": "2026-12-13",
-        "index": 1,
+        "index": 2,
         "label": "07.12–13.12",
         "start": "2026-12-07"
       },
@@ -137217,24 +137110,9 @@
           "2026-12-06"
         ],
         "end": "2026-12-06",
-        "index": 2,
+        "index": 3,
         "label": "30.11–06.12",
         "start": "2026-11-30"
-      },
-      {
-        "dates": [
-          "2026-11-23",
-          "2026-11-24",
-          "2026-11-25",
-          "2026-11-26",
-          "2026-11-27",
-          "2026-11-28",
-          "2026-11-29"
-        ],
-        "end": "2026-11-29",
-        "index": 3,
-        "label": "23.11–29.11",
-        "start": "2026-11-23"
       }
     ]
   },
