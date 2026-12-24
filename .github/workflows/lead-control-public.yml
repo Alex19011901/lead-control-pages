@@ -85,16 +85,16 @@ jobs:
           }
           apt_options=(-o Acquire::Retries=2 -o Acquire::http::Timeout=30 -o Acquire::https::Timeout=30)
           if ! ocr_ready; then
-            if ! sudo apt-get "{apt_options[@]}" install -y tesseract-ocr tesseract-ocr-rus; then
-              sudo apt-get "{apt_options[@]}" update
-              sudo apt-get "{apt_options[@]}" install -y tesseract-ocr tesseract-ocr-rus
+            if ! sudo apt-get "${apt_options[@]}" install -y tesseract-ocr tesseract-ocr-rus; then
+              sudo apt-get "${apt_options[@]}" update
+              sudo apt-get "${apt_options[@]}" install -y tesseract-ocr tesseract-ocr-rus
             fi
           fi
           if ! ocr_ready; then
             echo "::error::Tesseract OCR with eng and rus is required; collection stopped"
             exit 1
           fi
-          tesseract --version | head -n 1
+          tesseract --version
           tesseract --list-langs
 
       - name: Collect Telegram MAX and amoCRM
