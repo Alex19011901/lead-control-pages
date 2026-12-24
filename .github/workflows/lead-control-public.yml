@@ -64,6 +64,7 @@ jobs:
         run: PYTHONPATH=. python -m unittest tests.test_tilda_parser tests.test_marquiz_parser tests.test_build_advertising_export tests.test_metrika_client_attribution_export tests.test_max_forwarded_wedwed tests.test_max_tomesto_photo_20261027 tests.test_wedwed_enrichment tests.test_phone_deduplication tests.test_daily_lead_regressions tests.test_daily_duplicate_policy tests.test_lead_enrichment tests.test_max_explicit_client_name tests.test_manual_lead_corrections tests.test_linked_contact_followup tests.test_max_linked_requests tests.test_closed_not_realized tests.test_closed_not_realized_widget tests.test_crm_pipeline_activity tests.test_crm_feedback tests.test_dashboard_snapshot tests.test_dashboard_view_calendar tests.test_preclose_snapshot_regression tests.test_preclose_record_recovery tests.test_max_history tests.test_event_date_heatmap -v
 
       - name: Install OCR
+        timeout-minutes: 12
         run: |
           # Chrome is preinstalled and its APT source is unrelated to Lead Control OCR.
           # Disable that third-party source to prevent transient index hash mismatches.
@@ -73,8 +74,28 @@ jobs:
           if [ -f /etc/apt/sources.list.d/google-chrome.sources ]; then
             sudo mv /etc/apt/sources.list.d/google-chrome.sources /etc/apt/sources.list.d/google-chrome.sources.disabled
           fi
-          sudo apt-get update -qq
-          sudo apt-get install -y -qq tesseract-ocr tesseract-ocr-rus
+          # Reuse an already working OCR installation; otherwise try the
+          # runner's existing package indexes before a full network refresh.
+          # Keep OCR mandatory and fail closed if either language is missing.
+          ocr_ready() {
+            local langs
+            command -v tesseract >/dev/null 2>&1 || return 1
+            langs="$(tesseract --list-langs 2>/dev/null)" || return 1
+            grep -Fxq eng <<< "$langs" && grep -Fxq rus <<< "$langs"
+          }
+          apt_options=(-o Acquire::Retries=2 -o Acquire::http::Timeout=30 -o Acquire::https::Timeout=30)
+          if ! ocr_ready; then
+            if ! sudo apt-get "{apt_options[@]}" install -y tesseract-ocr tesseract-ocr-rus; then
+              sudo apt-get "{apt_options[@]}" update
+              sudo apt-get "{apt_options[@]}" install -y tesseract-ocr tesseract-ocr-rus
+            fi
+          fi
+          if ! ocr_ready; then
+            echo "::error::Tesseract OCR with eng and rus is required; collection stopped"
+            exit 1
+          fi
+          tesseract --version | head -n 1
+          tesseract --list-langs
 
       - name: Collect Telegram MAX and amoCRM
         working-directory: app

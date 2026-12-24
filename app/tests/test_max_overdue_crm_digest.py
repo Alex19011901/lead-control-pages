@@ -111,6 +111,27 @@ class DigestTests(unittest.TestCase):
         self.assertNotIn('"app/dashboard/pageshare/index.html"', collector_triggers)
         self.assertIn('"automation/lead-control-refresh-wakeup.txt"', collector_triggers)
 
+    def test_queued_digest_reads_and_tests_latest_main_before_sending(self):
+        root = Path(__file__).resolve().parents[2]
+        workflow = (root / ".github/workflows/max-overdue-crm-digest.yml").read_text(encoding="utf-8")
+        send_job = workflow.split("\n  send:\n", 1)[1]
+        self.assertIn("ref: refs/heads/main", send_job)
+        self.assertIn("cancel-in-progress: false", workflow)
+        self.assertLess(send_job.index("ref: refs/heads/main"),
+                        send_job.index("python -m unittest tests.test_max_overdue_crm_digest"))
+        self.assertLess(send_job.index("python -m unittest tests.test_max_overdue_crm_digest"),
+                        send_job.index("python app/scripts/max_overdue_crm_digest.py"))
+
+    def test_ocr_install_still_requires_both_languages(self):
+        root = Path(__file__).resolve().parents[2]
+        workflow = (root / ".github/workflows/lead-control-public.yml").read_text(encoding="utf-8")
+        step = workflow.split("      - name: Install OCR\n", 1)[1].split("      - name: Collect Telegram MAX and amoCRM", 1)[0]
+        self.assertIn("tesseract-ocr tesseract-ocr-rus", step)
+        self.assertIn("grep -Fxq eng", step)
+        self.assertIn("grep -Fxq rus", step)
+        self.assertIn("exit 1", step)
+        self.assertIn("timeout-minutes: 12", step)
+
     def test_more_than_four_thousand_characters(self):
         rows = [lead(23, 14, phone=f"7999000{i:04d}", name="Ирина" * 20) for i in range(100)]
         text = digest.message_for(rows, NOW)
