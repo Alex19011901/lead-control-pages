@@ -223,7 +223,8 @@ function renderHeatmap(){
   for(var space=0;space<weekDay;space++){var blank=document.createElement('div');blank.className='hm-gap';days.appendChild(blank)}
   for(var day=1;day<=numberOfDays;day++){
    var dateKey=heatKey(year,month,day),n=Number(counts[dateKey]||0),b=document.createElement('button');
-   b.type='button';b.className='hm-day-cell hm-level-'+heatColor(n)+(dateKey<current.iso?' hm-past':'')+(dateKey===current.iso?' hm-today':'')+(dateKey===heatSelected?' hm-selected':'')+heatBorderClass(dateKey)+(recent.yesterday[dateKey]?' hm-recent-yesterday':'')+(recent.beforeYesterday[dateKey]?' hm-recent-before-yesterday':'');
+   b.type='button';b.className='hm-day-cell hm-level-'+heatColor(n)+(dateKey<current.iso?' hm-past':'')+(dateKey===current.iso?' hm-today':'')+(dateKey===heatSelected?' hm-selected':'')+heatBorderClass(dateKey);
+   b.className+=(recent.yesterday[dateKey]?' hm-recent-yesterday':'')+(recent.beforeYesterday[dateKey]?' hm-recent-before-yesterday':'');
    var label=n+' обращений; '+heatRecentText(dateKey,recent)+' (МСК)';
    b.title=dateKey+': '+label;b.setAttribute('aria-label',day+' '+heatMonthNames[month]+' '+year+': '+label);
    b.dataset.hmDate=dateKey;b.dataset.hmCount=n;
