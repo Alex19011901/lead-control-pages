@@ -45184,28 +45184,72 @@
     {
       "category": "САЙТ ТИЛЬДА",
       "channel": "TELEGRAM",
+      "closed_not_realized": {
+        "closed_at": 1798269805,
+        "crm_lead_id": 51334607,
+        "last_comment": "",
+        "last_comment_at": null,
+        "last_record_at": null,
+        "last_record_author": "",
+        "last_record_display": "",
+        "last_record_errors": [],
+        "last_record_id": "",
+        "last_record_rule_version": 5,
+        "last_record_status": "EMPTY",
+        "last_record_type": "",
+        "loss_reason_id": 21780202,
+        "loss_reason_name": "Дата занята"
+      },
       "crm": {
         "ambiguity_count": 0,
-        "created_at": null,
-        "entity_id": null,
-        "entity_type": null,
-        "event_type": null,
-        "found": false,
-        "responsible_user_id": null,
-        "responsible_user_name": null,
-        "updated_at": null
+        "created_at": 1798269784,
+        "entity_id": 51334607,
+        "entity_type": "lead",
+        "event_type": "Свадьба",
+        "found": true,
+        "guests": "15",
+        "guests_source": "CRM",
+        "responsible_user_id": 13009530,
+        "responsible_user_name": "Олеся",
+        "updated_at": 1798269805
       },
-      "crm_created_at": null,
-      "crm_found": false,
+      "crm_created_at": 1798269784,
+      "crm_feedback": {
+        "closed_at": 1798269805,
+        "crm_lead_id": 51334607,
+        "excluded": true,
+        "first_activity_at": null,
+        "lead_created_at": 1798269784,
+        "loss_reason_checked": true,
+        "loss_reason_id": 21780202,
+        "loss_reason_name": "Дата занята",
+        "pipeline_id": 10081590,
+        "responsible_user_id": 13009530,
+        "rule_version": 6,
+        "state": "EXCLUDED",
+        "status_id": 143,
+        "status_name": "Закрыто и не реализовано"
+      },
+      "crm_found": true,
+      "crm_outcome": {
+        "closed_at": 1798269805,
+        "loss_reason_id": 21780202,
+        "loss_reason_name": "Дата занята",
+        "result": "LOST",
+        "status_id": 143,
+        "status_name": "Закрыто и не реализовано"
+      },
       "crm_required": true,
-      "crm_responsible": null,
+      "crm_responsible": 13009530,
       "deadline_msk_ts": 1798117200,
+      "event_type": "Свадьба",
+      "event_type_source": "CRM",
       "fields": {
         "category": "САЙТ ТИЛЬДА",
         "description": "Содержание заявки:\nName: Мирослава\nPhone: +79646222600\nколичество_гостей: 31\nDate: 23/01/2027\nCheckbox: yes\npage_url: https://moscowbanket.ru/\npage_referrer: https://svetliy-moscow.ru/\nform_submit_timestamp: 1798058094\nmetrika_client_id: 1797603706564308567\nym_client_id: 1797603706564308567\nym_clientid: 1797603706564308567\nym_uid: 1797603706564308567\n_ym_uid: 1797603706564308567\nclient_id: 1797603706564308567\nclientid: 1797603706564308567\nyandex_client_id: 1797603706564308567\nya_client_id: 1797603706564308567\n\nДополнительная информация:\nКод заявки: 2925975:8907265203\nКод блока: rec1191803796\nhttps://moscowbanket.ru/\n-----",
         "event_date": "2027-01-23",
         "event_date_raw": "23/01/2027",
-        "event_type": "",
+        "event_type": "Свадьба",
         "form_submit_timestamp": 1798058094,
         "guests_count": 31,
         "metrika_client_id": "1797603706564308567",
@@ -45239,12 +45283,26 @@
         "user_id": 328611361,
         "username": "Olesyagozhina"
       },
+      "preclose_record_cache": {
+        "closed_at": 1798269805,
+        "crm_lead_id": 51334607,
+        "last_comment": "",
+        "last_comment_at": null,
+        "last_record_at": null,
+        "last_record_author": "",
+        "last_record_display": "",
+        "last_record_errors": [],
+        "last_record_id": "",
+        "last_record_rule_version": 5,
+        "last_record_status": "EMPTY",
+        "last_record_type": ""
+      },
       "received_at": "2026-12-23T23:34:57+03:00",
       "sender_name": "TildaForms",
       "sender_user_id": 265299531,
       "sender_username": "TildaFormsBot",
       "source": "САЙТ ТИЛЬДА",
-      "status": "ALARM_NO_CRM",
+      "status": "LATE_CRM",
       "telegram": {
         "chat_id": -1001645768111,
         "message_ids": [
@@ -45255,7 +45313,7 @@
         ]
       },
       "violations": [
-        "ALARM_NO_CRM"
+        "LATE_CRM"
       ]
     },
     {
@@ -45703,21 +45761,63 @@
     {
       "category": "САЙТ ТИЛЬДА",
       "channel": "TELEGRAM",
-      "crm": {
-        "ambiguity_count": 1,
-        "created_at": null,
-        "entity_id": null,
-        "entity_type": null,
-        "event_type": null,
-        "found": false,
-        "responsible_user_id": null,
-        "responsible_user_name": null,
-        "updated_at": null
+      "closed_not_realized": {
+        "closed_at": 1798270047,
+        "crm_lead_id": 51334677,
+        "last_comment": "",
+        "last_comment_at": null,
+        "last_record_at": null,
+        "last_record_author": "",
+        "last_record_display": "",
+        "last_record_errors": [],
+        "last_record_id": "",
+        "last_record_rule_version": 5,
+        "last_record_status": "EMPTY",
+        "last_record_type": "",
+        "loss_reason_id": 21780202,
+        "loss_reason_name": "Дата занята"
       },
-      "crm_created_at": null,
-      "crm_found": false,
+      "crm": {
+        "ambiguity_count": 2,
+        "created_at": 1798270031,
+        "entity_id": 51334677,
+        "entity_type": "lead",
+        "event_type": null,
+        "found": true,
+        "guests": "12",
+        "guests_source": "CRM",
+        "responsible_user_id": 13009530,
+        "responsible_user_name": "Олеся",
+        "updated_at": 1798270048
+      },
+      "crm_created_at": 1798270031,
+      "crm_feedback": {
+        "closed_at": 1798270047,
+        "crm_lead_id": 51334677,
+        "excluded": true,
+        "first_activity_at": null,
+        "lead_created_at": 1798270031,
+        "loss_reason_checked": true,
+        "loss_reason_id": 21780202,
+        "loss_reason_name": "Дата занята",
+        "pipeline_id": 10081590,
+        "responsible_user_id": 13009530,
+        "rule_version": 6,
+        "state": "EXCLUDED",
+        "status_id": 143,
+        "status_name": "Закрыто и не реализовано"
+      },
+      "crm_found": true,
+      "crm_outcome": {
+        "closed_at": 1798270047,
+        "loss_reason_id": 21780202,
+        "loss_reason_name": "Дата занята",
+        "result": "LOST",
+        "status_id": 143,
+        "status_name": "Закрыто и не реализовано"
+      },
       "crm_required": true,
-      "crm_responsible": null,
+      "crm_responsible": 13009530,
       "daily_repeat_phone": true,
       "deadline_msk_ts": 1798232399,
       "event_date": "2027-01-07",
@@ -45752,12 +45852,26 @@
       "manager_reaction": null,
       "name": "Сергей",
       "phone": "+79851721239",
+      "preclose_record_cache": {
+        "closed_at": 1798270047,
+        "crm_lead_id": 51334677,
+        "last_comment": "",
+        "last_comment_at": null,
+        "last_record_at": null,
+        "last_record_author": "",
+        "last_record_display": "",
+        "last_record_errors": [],
+        "last_record_id": "",
+        "last_record_rule_version": 5,
+        "last_record_status": "EMPTY",
+        "last_record_type": ""
+      },
       "received_at": "2026-12-25T14:29:03+03:00",
       "sender_name": "TildaForms",
       "sender_user_id": 265299531,
       "sender_username": "TildaFormsBot",
       "source": "САЙТ ТИЛЬДА",
-      "status": "ALARM_NO_CRM",
+      "status": "LATE_CRM",
       "telegram": {
         "chat_id": -1001645768111,
         "message_ids": [
@@ -45768,7 +45882,7 @@
         ]
       },
       "violations": [
-        "ALARM_NO_CRM"
+        "LATE_CRM"
       ]
     },
     {
@@ -45930,26 +46044,47 @@
       "channel": "TELEGRAM",
       "crm": {
         "ambiguity_count": 0,
-        "created_at": null,
-        "entity_id": null,
-        "entity_type": null,
-        "event_type": null,
-        "found": false,
-        "responsible_user_id": null,
-        "responsible_user_name": null,
-        "updated_at": null
+        "created_at": 1798271208,
+        "entity_id": 51334955,
+        "entity_type": "lead",
+        "event_type": "Свадьба",
+        "found": true,
+        "guests": "20",
+        "guests_source": "CRM",
+        "responsible_user_id": 13009530,
+        "responsible_user_name": "Олеся",
+        "updated_at": 1798273927
       },
-      "crm_created_at": null,
-      "crm_found": false,
+      "crm_created_at": 1798271208,
+      "crm_feedback": {
+        "closed_at": null,
+        "crm_lead_id": 51334955,
+        "deadline_at": 1798578000,
+        "excluded": false,
+        "first_activity_at": null,
+        "lead_created_at": 1798271208,
+        "loss_reason_checked": true,
+        "loss_reason_id": null,
+        "loss_reason_name": "",
+        "pipeline_id": 10081590,
+        "responsible_user_id": 13009530,
+        "rule_version": 6,
+        "state": "WAITING",
+        "status_id": 79927038,
+        "status_name": "Выслано предложение"
+      },
+      "crm_found": true,
       "crm_required": true,
-      "crm_responsible": null,
+      "crm_responsible": 13009530,
       "deadline_msk_ts": 1798232399,
+      "event_type": "Свадьба",
+      "event_type_source": "CRM",
       "fields": {
         "category": "САЙТ ТИЛЬДА",
         "description": "Содержание заявки:\nname: Елена\nphone: +79165212296\nDate: 17-04-2027\nInput: 20-25\nCheckbox: yes\nyclid: 13531788016567451647\nutm_source: yandex_direct\nutm_medium: cpc\nutm_campaign: Bankety_konverii_RSYA\nutm_term: банкет 110\npage_url: https://moscowbanket.ru/anniversary#rec917333527\npage_referrer: https://moscowbanket.ru/?utm_source=yandex_direct&utm_medium=cpc&utm_campaign=Bankety_konverii_RSYA&type=context&source=dzen.ru&added=no&block=none&position=0&keyword=%D0%B1%D0%B0%D0%BD%D0%BA%D0%B5%D1%82%20110&utm_term=%D0%B1%D0%B0%D0%BD%D0%BA%D0%B5%D1%82%20110&callibri=yd_c:700792063_gb:5598457174_ad:17085709725_ph:54982632663_st:context_s:dzen.ru_dt:desktop&yclid=13531788016567451647\nform_submit_timestamp: 1798193913\nmetrika_client_id: 1798193800794725255\nym_client_id: 1798193800794725255\nym_clientid: 1798193800794725255\nym_uid: 1798193800794725255\n_ym_uid: 1798193800794725255\nclient_id: 1798193800794725255\nclientid: 1798193800794725255\nyandex_client_id: 1798193800794725255\nya_client_id: 1798193800794725255\n\nДополнительная информация:\nКод заявки: 2925975:8910465373\nКод блока: rec917333527\nhttps://moscowbanket.ru/anniversary#rec917333527\nUTM source: yandex_direct\nUTM medium: cpc\nUTM campaign: bankety_konverii_rsya\nUTM term: банкет 110\n-----",
         "event_date": "2027-04-17",
         "event_date_raw": "17-04-2027",
-        "event_type": "",
+        "event_type": "Свадьба",
         "form_submit_timestamp": 1798193913,
         "guests_count": 20,
         "metrika_client_id": "1798193800794725255",
@@ -45969,13 +46104,26 @@
       },
       "last_seen_at": "2026-12-25T13:18:34+03:00",
       "last_seen_ts": 1798193914,
-      "manager_reaction": null,
+      "manager_reaction": {
+        "name": "Олеся",
+        "reacted_at": "2026-12-26T10:11:43+03:00",
+        "reacted_ts": 1798269103,
+        "reaction": [
+          {
+            "emoji": "❤",
+            "type": "emoji"
+          }
+        ],
+        "update_id": 185609576,
+        "user_id": 328611361,
+        "username": "Olesyagozhina"
+      },
       "received_at": "2026-12-25T13:18:34+03:00",
       "sender_name": "TildaForms",
       "sender_user_id": 265299531,
       "sender_username": "TildaFormsBot",
       "source": "САЙТ ТИЛЬДА",
-      "status": "ALARM_NO_CRM",
+      "status": "LATE_CRM",
       "telegram": {
         "chat_id": -1001645768111,
         "message_ids": [
@@ -45986,27 +46134,69 @@
         ]
       },
       "violations": [
-        "ALARM_NO_CRM"
+        "LATE_CRM"
       ]
     },
     {
       "category": "САЙТ ТИЛЬДА",
       "channel": "TELEGRAM",
+      "closed_not_realized": {
+        "closed_at": 1798270296,
+        "crm_lead_id": 51334743,
+        "last_comment": "",
+        "last_comment_at": null,
+        "last_record_at": null,
+        "last_record_author": "",
+        "last_record_display": "",
+        "last_record_errors": [],
+        "last_record_id": "",
+        "last_record_rule_version": 5,
+        "last_record_status": "EMPTY",
+        "last_record_type": "",
+        "loss_reason_id": 21780202,
+        "loss_reason_name": "Дата занята"
+      },
       "crm": {
         "ambiguity_count": 0,
-        "created_at": null,
-        "entity_id": null,
-        "entity_type": null,
+        "created_at": 1798270291,
+        "entity_id": 51334743,
+        "entity_type": "lead",
         "event_type": null,
-        "found": false,
-        "responsible_user_id": null,
-        "responsible_user_name": null,
-        "updated_at": null
+        "found": true,
+        "guests": "8",
+        "guests_source": "CRM",
+        "responsible_user_id": 13009530,
+        "responsible_user_name": "Олеся",
+        "updated_at": 1798270304
       },
-      "crm_created_at": null,
-      "crm_found": false,
+      "crm_created_at": 1798270291,
+      "crm_feedback": {
+        "closed_at": 1798270296,
+        "crm_lead_id": 51334743,
+        "excluded": true,
+        "first_activity_at": null,
+        "lead_created_at": 1798270291,
+        "loss_reason_checked": true,
+        "loss_reason_id": 21780202,
+        "loss_reason_name": "Дата занята",
+        "pipeline_id": 10081590,
+        "responsible_user_id": 13009530,
+        "rule_version": 6,
+        "state": "EXCLUDED",
+        "status_id": 143,
+        "status_name": "Закрыто и не реализовано"
+      },
+      "crm_found": true,
+      "crm_outcome": {
+        "closed_at": 1798270296,
+        "loss_reason_id": 21780202,
+        "loss_reason_name": "Дата занята",
+        "result": "LOST",
+        "status_id": 143,
+        "status_name": "Закрыто и не реализовано"
+      },
       "crm_required": true,
-      "crm_responsible": null,
+      "crm_responsible": 13009530,
       "deadline_msk_ts": 1798232399,
       "fields": {
         "category": "САЙТ ТИЛЬДА",
@@ -46033,13 +46223,40 @@
       },
       "last_seen_at": "2026-12-25T14:19:45+03:00",
       "last_seen_ts": 1798197585,
-      "manager_reaction": null,
+      "manager_reaction": {
+        "name": "Олеся",
+        "reacted_at": "2026-12-26T10:11:43+03:00",
+        "reacted_ts": 1798269103,
+        "reaction": [
+          {
+            "emoji": "❤",
+            "type": "emoji"
+          }
+        ],
+        "update_id": 185609575,
+        "user_id": 328611361,
+        "username": "Olesyagozhina"
+      },
+      "preclose_record_cache": {
+        "closed_at": 1798270296,
+        "crm_lead_id": 51334743,
+        "last_comment": "",
+        "last_comment_at": null,
+        "last_record_at": null,
+        "last_record_author": "",
+        "last_record_display": "",
+        "last_record_errors": [],
+        "last_record_id": "",
+        "last_record_rule_version": 5,
+        "last_record_status": "EMPTY",
+        "last_record_type": ""
+      },
       "received_at": "2026-12-25T14:19:45+03:00",
       "sender_name": "TildaForms",
       "sender_user_id": 265299531,
       "sender_username": "TildaFormsBot",
       "source": "САЙТ ТИЛЬДА",
-      "status": "ALARM_NO_CRM",
+      "status": "LATE_CRM",
       "telegram": {
         "chat_id": -1001645768111,
         "message_ids": [
@@ -46050,7 +46267,7 @@
         ]
       },
       "violations": [
-        "ALARM_NO_CRM"
+        "LATE_CRM"
       ]
     },
     {
@@ -140386,27 +140603,48 @@
       "channel": "MAX",
       "crm": {
         "ambiguity_count": 0,
-        "created_at": null,
-        "entity_id": null,
-        "entity_type": null,
-        "event_type": null,
-        "found": false,
-        "responsible_user_id": null,
-        "responsible_user_name": null,
-        "updated_at": null
+        "created_at": 1798271634,
+        "entity_id": 51335097,
+        "entity_type": "lead",
+        "event_type": "Свадьба",
+        "found": true,
+        "guests": "40",
+        "guests_source": "CRM",
+        "responsible_user_id": 13009530,
+        "responsible_user_name": "Олеся",
+        "updated_at": 1798274353
       },
-      "crm_created_at": null,
-      "crm_found": false,
+      "crm_created_at": 1798271634,
+      "crm_feedback": {
+        "closed_at": null,
+        "crm_lead_id": 51335097,
+        "deadline_at": 1798578000,
+        "excluded": false,
+        "first_activity_at": null,
+        "lead_created_at": 1798271634,
+        "loss_reason_checked": true,
+        "loss_reason_id": null,
+        "loss_reason_name": "",
+        "pipeline_id": 10081590,
+        "responsible_user_id": 13009530,
+        "rule_version": 6,
+        "state": "WAITING",
+        "status_id": 79927038,
+        "status_name": "Выслано предложение"
+      },
+      "crm_found": true,
       "crm_required": true,
-      "crm_responsible": null,
+      "crm_responsible": 13009530,
       "deadline_msk_ts": 1798232399,
       "event_date": "",
+      "event_type": "Свадьба",
+      "event_type_source": "CRM",
       "fields": {
         "category": "HOST",
         "email": "",
         "event_date": "",
         "event_date_raw": "6.06.27",
-        "event_type": "",
+        "event_type": "Свадьба",
         "guests_count": 40,
         "guests_max": null,
         "guests_min": null,
@@ -140447,10 +140685,10 @@
       "sender_name": "Елена",
       "sender_user_id": 121513620,
       "source": "Заявки хост",
-      "status": "ALARM_NO_CRM",
+      "status": "LATE_CRM",
       "username": "",
       "violations": [
-        "ALARM_NO_CRM"
+        "LATE_CRM"
       ]
     },
     {
@@ -140634,6 +140872,11 @@
       "2026-12-24": {
         "143": 2,
         "79927038": 2
+      },
+      "2026-12-26": {
+        "142": 1,
+        "143": 3,
+        "79927038": 2
       }
     },
     "pipeline_id": 10081590,
@@ -140716,7 +140959,7 @@
       }
     ],
     "today": "2026-12-26",
-    "total_movements": 241,
+    "total_movements": 247,
     "weeks": [
       {
         "dates": [
