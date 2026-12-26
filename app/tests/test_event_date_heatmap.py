@@ -5,10 +5,16 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from scripts.build_event_date_heatmap import build, parse_dates
+from scripts.build_event_date_heatmap import build, parse_dates, received_date_msk
 
 
 class EventDateHeatmapTests(unittest.TestCase):
+    def test_receipt_date_uses_moscow_midnight_and_fallback(self):
+        self.assertEqual(received_date_msk({"received_at": "2026-12-31T21:05:00Z"}), "2027-01-01")
+        self.assertEqual(received_date_msk({"received_at": "2027-01-01T00:05:00+05:00"}), "2026-12-31")
+        self.assertEqual(received_date_msk({"first_seen_at": "2026-12-25T10:00:00+03:00"}), "2026-12-25")
+        self.assertEqual(received_date_msk({"received_at": "invalid"}), "")
+
     def test_several_dates_and_same_day_repeated(self):
         self.assertEqual(
             parse_dates("ЗАЯВКА 18,25,18.12. 150п.", "2026-10-06T12:00:00+03:00"),
@@ -65,10 +71,10 @@ class EventDateHeatmapTests(unittest.TestCase):
             ]
             leads = [
                 {"id": "a", "status": "OK", "message_id": "mid1",
-                 "received_at": "2026-10-20T12:00:00+03:00",
+                 "received_at": "2026-10-19T23:30:00Z",
                  "fields": {"event_date": "2026-12-25", "event_date_raw": "25.12"}},
                 {"id": "b", "status": "ALARM_NO_CRM",
-                 "received_at": "2026-10-20T12:00:00+03:00",
+                 "received_at": "2026-10-19T12:00:00+03:00",
                  "fields": {"event_date": "2026-12-18", "event_date_raw": "18.12"}},
                 {"id": "duplicate", "status": "DUPLICATE", "is_duplicate": True,
                  "message_id": "mid3",
@@ -78,6 +84,7 @@ class EventDateHeatmapTests(unittest.TestCase):
                  "received_at": "2026-10-20T12:00:00+03:00",
                  "fields": {"event_date_raw": "сентябрь"}},
             ]
+            leads.append(dict(leads[0]))
             leads_path.write_text(
                 json.dumps({"leads": leads}, ensure_ascii=False), encoding="utf-8"
             )
@@ -92,6 +99,10 @@ class EventDateHeatmapTests(unittest.TestCase):
             view_path.write_text(json.dumps({"ranges": {"all": {"total": 3}}}), encoding="utf-8")
             result = build(leads_path, events_path, view_path)
             self.assertEqual(result["counts"], {"2026-12-18": 2, "2026-12-25": 1})
+            self.assertEqual(result["received_date_counts"], {
+                "2026-10-19": {"2026-12-18": 1},
+                "2026-10-20": {"2026-12-18": 1, "2026-12-25": 1},
+            })
             self.assertEqual(result["unique_leads"], 3)
             self.assertEqual(result["dated_leads"], 2)
             self.assertEqual(result["multiple_date_leads"], 1)
@@ -101,3 +112,4 @@ class EventDateHeatmapTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+

@@ -8,6 +8,7 @@ import re
 from collections import Counter
 from datetime import date, datetime, timedelta
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 MONTH_NAMES = {
     "января": 1, "февраля": 2, "марта": 3, "апреля": 4,
@@ -15,6 +16,7 @@ MONTH_NAMES = {
     "сентября": 9, "октября": 10, "ноября": 11, "декабря": 12,
 }
 MONTH_WORDS = "|".join(MONTH_NAMES)
+MOSCOW = ZoneInfo("Europe/Moscow")
 DATE_RANGE = re.compile(
     r"(?<![\d./])(\d{1,2})[./](\d{1,2})(?:[./](20\d{2}|\d{2}))?"
     r"\s*[-–—]\s*(\d{1,2})[./](\d{1,2})(?:[./](20\d{2}|\d{2}))?(?!\d)"
@@ -202,11 +204,23 @@ def requested_dates(lead: dict, messages: dict[str, str]) -> set[str]:
     return dates
 
 
+def received_date_msk(lead: dict) -> str:
+    value = str(lead.get("received_at") or lead.get("first_seen_at") or "")
+    try:
+        received = datetime.fromisoformat(value.replace("Z", "+00:00"))
+    except ValueError:
+        return ""
+    if received.tzinfo is None:
+        received = received.replace(tzinfo=MOSCOW)
+    return received.astimezone(MOSCOW).date().isoformat()
+
+
 def build(leads_path: Path, events_path: Path, view_path: Path) -> dict:
     leads_payload = json.loads(leads_path.read_text(encoding="utf-8"))
     view = json.loads(view_path.read_text(encoding="utf-8"))
     messages = event_texts(events_path)
     counter: Counter[str] = Counter()
+    received_counts: dict[str, Counter[str]] = {}
     identifiers: set[str] = set()
     unique = dated = multiple = 0
 
@@ -225,9 +239,16 @@ def build(leads_path: Path, events_path: Path, view_path: Path) -> dict:
         if len(dates) > 1:
             multiple += 1
         counter.update(dates)
+        received_day = received_date_msk(lead)
+        if dates and received_day:
+            received_counts.setdefault(received_day, Counter()).update(dates)
 
     heatmap = {
         "counts": dict(sorted(counter.items())),
+        "received_date_counts": {
+            day: dict(sorted(counts.items()))
+            for day, counts in sorted(received_counts.items())
+        },
         "unique_leads": unique,
         "dated_leads": dated,
         "undated_leads": unique - dated,
@@ -263,3 +284,4 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+

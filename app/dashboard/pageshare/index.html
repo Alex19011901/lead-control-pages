@@ -73,6 +73,16 @@
  #eventHeatmapCard .hm-day-cell.hm-border-purple{box-shadow:inset 0 0 0 1px #c084fc}
 }
 
+/* Recent requests have their own frame; manual December borders stay visible. */
+.hm-recent-yesterday::after,.hm-recent-before-yesterday::after{content:'';position:absolute;inset:0;border:2px solid #c084fc;border-radius:4px;pointer-events:none}
+.hm-recent-before-yesterday::after{border-color:#facc15}
+.hm-recent-yesterday.hm-recent-before-yesterday::after{border-color:#c084fc #facc15 #facc15 #c084fc}
+.hm-today::after{inset:1px}
+.hm-day-cell[class*="hm-border-"]::after{inset:2px;border-radius:2px}
+.hm-legend .hm-legend-yesterday{border:2px solid #c084fc}
+.hm-legend .hm-legend-before-yesterday{border:2px solid #facc15}
+@media(max-width:760px){.hm-recent-yesterday::after,.hm-recent-before-yesterday::after{border-width:1px}.hm-day-cell[class*="hm-border-"]::after{inset:1px}}
+
 /* Daily leads chart: fluid columns and calendar-aligned month ticks. */
 #dyn{width:100%;min-width:0;max-width:100%;overflow:hidden}
 #dyn .dcol{flex:1 1 0;min-width:0;border-radius:2px 2px 0 0}
@@ -100,6 +110,7 @@
  <div class="hm-head"><div><div class="title">Тепловая карта обращений</div><div class="note" id="hmPeriod">10 месяцев · спрос по датам мероприятий</div></div><div class="hm-nav"><button type="button" id="hmPrev" aria-label="Предыдущие пять месяцев">‹</button><button type="button" id="hmNext" aria-label="Следующие пять месяцев">›</button></div></div>
  <div id="hmMonths" class="hm-months"></div>
  <div class="hm-legend"><div class="hm-legend-item"><span style="background:#162b21"></span>0</div><div class="hm-legend-item"><span style="background:#1c4530"></span>1–4</div><div class="hm-legend-item"><span style="background:#25633e"></span>5–9</div><div class="hm-legend-item"><span style="background:#2a7847"></span>10–19</div><div class="hm-legend-item"><span style="background:#328d50"></span>20–39</div><div class="hm-legend-item"><span style="background:#39a65b"></span>40+</div></div>
+ <div class="hm-legend"><div class="hm-legend-item"><span class="hm-legend-yesterday"></span>Заявки за вчера</div><div class="hm-legend-item"><span class="hm-legend-before-yesterday"></span>Заявки за позавчера</div><div>Оба дня — двухцветная рамка · МСК</div></div>
  <div id="hmDetail" class="hm-detail">Выберите дату, чтобы посмотреть число обращений</div>
  <div class="hm-foot" id="hmSummary">Считаем запросы клиентов, а не бронирования. Каждая указанная дата учитывается отдельно.</div>
 </div>
@@ -172,7 +183,7 @@ function renderDynamics(a){
 }
 function render(r){currentRange=r;var a=R[r],i,rows=[];if(!a)return;id('date').textContent=fd(a.s)+' — '+fd(a.e);id('total').textContent=a.t||0;id('ok').textContent=a.st.OK||0;id('late').textContent=a.st.LATE_CRM||0;id('alarm').textContent=a.st.ALARM_NO_CRM||0;id('pending').textContent=a.st.PENDING||0;id('chTotal').textContent=a.t||0;id('chMax').textContent=a.ch.MAX||0;id('chTg').textContent=a.ch.TELEGRAM||0;renderSourceDate();bars('guests',a.g||{});bars('events',a.ev||{});renderDynamics(a);for(i=0;i<L.length;i++){var ld=L[i];var ldDate=String(ld.date||ld.ts||'').slice(0,10);if(ldDate>=a.s&&ldDate<=a.e)rows.push(ld)}id('tb').innerHTML=rows.map(function(x){return rowHtml(x,true)}).join('');id('mob').innerHTML=rows.map(mobileLead).join('');var nr=N.slice();id('notTb').innerHTML=nr.map(function(x){return rowHtml(x,false)}).join('');id('notMob').innerHTML=nr.map(mobileLead).join('');id('notCount').textContent=nr.length;renderFeedback()}
 
-var heatData={},heatOffset=0,heatSelected='',heatMonthSeen='';
+var heatData={},heatOffset=0,heatSelected='',heatMonthSeen='',heatDaySeen='';
 var heatMonthNames=['Январь','Февраль','Март','Апрель','Май','Июнь','Июль','Август','Сентябрь','Октябрь','Ноябрь','Декабрь'];
 function heatMskParts(){var parts=new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Moscow',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(new Date()),v={};for(var i=0;i<parts.length;i++)if(parts[i].type==='year'||parts[i].type==='month'||parts[i].type==='day')v[parts[i].type]=parts[i].value;return {year:Number(v.year),month:Number(v.month)-1,day:Number(v.day),iso:v.year+'-'+v.month+'-'+v.day}}
 function heatKey(year,month,day){return year+'-'+String(month+1).padStart(2,'0')+'-'+String(day).padStart(2,'0')}
@@ -187,12 +198,20 @@ function heatBorderClass(dateKey){
  var color=heatDecember2026Borders[Number(dateKey.slice(8))];
  return color?' hm-border-'+color:'';
 }
+function heatRecentDays(current){
+ var dates=heatData.received_date_counts||{},yesterday=new Date(Date.UTC(current.year,current.month,current.day-1)),beforeYesterday=new Date(Date.UTC(current.year,current.month,current.day-2));
+ return {yesterday:dates[yesterday.toISOString().slice(0,10)]||{},beforeYesterday:dates[beforeYesterday.toISOString().slice(0,10)]||{}};
+}
+function heatRecentText(dateKey,recent){return 'заявки за вчера: '+Number(recent.yesterday[dateKey]||0)+'; за позавчера: '+Number(recent.beforeYesterday[dateKey]||0)}
+function renderHeatDetail(){if(heatSelected)id('hmDetail').textContent=fd(heatSelected)+' — '+Number((heatData.counts||{})[heatSelected]||0)+' обращений; '+heatRecentText(heatSelected,heatRecentDays(heatMskParts()))+' (МСК)'}
 function renderHeatmap(){
  var root=id('hmMonths'),info=id('hmPeriod'),summary=id('hmSummary'),current=heatMskParts(),counts=heatData.counts||null;
  if(!root||!info)return;
  heatMonthSeen=current.year+'-'+(current.month+1);
+ heatDaySeen=current.iso;
  root.textContent='';
  if(!counts){root.textContent='Данные тепловой карты ещё не загружены';return}
+ var recent=heatRecentDays(current);
  var first=new Date(Date.UTC(current.year,current.month+heatOffset,1)),last=new Date(Date.UTC(current.year,current.month+heatOffset+9,1));
  info.textContent=heatMonthNames[first.getUTCMonth()]+' '+first.getUTCFullYear()+' — '+heatMonthNames[last.getUTCMonth()].toLowerCase()+' '+last.getUTCFullYear();
  for(var index=0;index<10;index++){
@@ -204,8 +223,9 @@ function renderHeatmap(){
   for(var space=0;space<weekDay;space++){var blank=document.createElement('div');blank.className='hm-gap';days.appendChild(blank)}
   for(var day=1;day<=numberOfDays;day++){
    var dateKey=heatKey(year,month,day),n=Number(counts[dateKey]||0),b=document.createElement('button');
-   b.type='button';b.className='hm-day-cell hm-level-'+heatColor(n)+(dateKey<current.iso?' hm-past':'')+(dateKey===current.iso?' hm-today':'')+(dateKey===heatSelected?' hm-selected':'')+heatBorderClass(dateKey);
-   b.title=dateKey+': '+n+' обращений';b.setAttribute('aria-label',day+' '+heatMonthNames[month]+' '+year+': '+n+' обращений');
+   b.type='button';b.className='hm-day-cell hm-level-'+heatColor(n)+(dateKey<current.iso?' hm-past':'')+(dateKey===current.iso?' hm-today':'')+(dateKey===heatSelected?' hm-selected':'')+heatBorderClass(dateKey)+(recent.yesterday[dateKey]?' hm-recent-yesterday':'')+(recent.beforeYesterday[dateKey]?' hm-recent-before-yesterday':'');
+   var label=n+' обращений; '+heatRecentText(dateKey,recent)+' (МСК)';
+   b.title=dateKey+': '+label;b.setAttribute('aria-label',day+' '+heatMonthNames[month]+' '+year+': '+label);
    b.dataset.hmDate=dateKey;b.dataset.hmCount=n;
    var big=document.createElement('span'),small=document.createElement('span');
    big.className='hm-day';big.textContent=day;small.className='hm-count';small.textContent=n;
@@ -214,6 +234,7 @@ function renderHeatmap(){
   section.appendChild(days);root.appendChild(section);
  }
  summary.textContent='С точной датой: '+Number(heatData.dated_leads||0)+' из '+Number(heatData.unique_leads||0)+' лидов (без дублей). Несколько дат одного клиента учитываются на каждом числе. Это спрос, не бронирования.';
+ renderHeatDetail();
 }
 function heatShift(delta){heatOffset+=delta;renderHeatmap()}
 function stateFromView(view){if(!view||!view.ranges)return false;heatData=view.event_date_heatmap||{};var nextR={},keys=['today','yesterday','7','30','all'];for(var i=0;i<keys.length;i++){var k=keys[i],v=view.ranges[k]||{};nextR[k]={s:v.start||v.s||'',e:v.end||v.e||'',t:v.total||v.t||0,st:v.status||v.st||{},src:v.source||v.src||{},g:v.guest||v.g||{},ev:v.event||v.ev||{},ch:v.channel||v.ch||{}}}R=nextR;DY=(view.ranges.all&&view.ranges.all.days)||[];SD=view.source_days||{};if(sourceDate&&!SD.hasOwnProperty(sourceDate))sourceDate='';L=view.latest||[];N=view.not_entered||[];F=view.feedback||[];FS=view.feedback_summary||{};W=view.waiting_stage||[];return {snapshot:view.snapshot_generated_at||view.snapshot_at||'',note:view.snapshot_generated_at||view.snapshot_at||view.generated_at||''}}
@@ -236,5 +257,5 @@ async function refreshDashboard(){if(refreshInProgress)return;refreshInProgress=
 async function initialLoad(){try{setRefreshState('Загрузка данных…',false);applyDashboard(await loadDashboardPayload());setRefreshState('',false)}catch(e){setRefreshState('Ошибка загрузки данных',true)}}
 function applyManagerView(){var personal=currentManager!=='all';id('generalDashboard').style.display=personal?'none':'';var ranges=document.querySelectorAll('[data-r]');for(var i=0;i<ranges.length;i++)ranges[i].style.display=personal?'none':'';renderFeedback();renderWaitingStage()}
 var ms=document.querySelectorAll('[data-manager]');for(var mi=0;mi<ms.length;mi++)ms[mi].onclick=function(){var q=document.querySelectorAll('[data-manager]');for(var j=0;j<q.length;j++)q[j].classList.remove('active');this.classList.add('active');currentManager=this.getAttribute('data-manager');applyManagerView()};
-var bs=document.querySelectorAll('[data-r]');for(var i=0;i<bs.length;i++)bs[i].onclick=function(){var q=document.querySelectorAll('[data-r]'),j;for(j=0;j<q.length;j++)q[j].classList.remove('active');this.classList.add('active');render(this.getAttribute('data-r'))};var heatRoot=id('hmMonths');heatRoot.onclick=function(event){var button=event.target.closest('button[data-hm-date]');if(!button)return;heatSelected=button.dataset.hmDate;id('hmDetail').textContent=fd(heatSelected)+' — '+button.dataset.hmCount+' обращений';heatRoot.querySelectorAll('.hm-selected').forEach(function(e){e.classList.remove('hm-selected')});button.classList.add('hm-selected')};id('hmPrev').onclick=function(){heatShift(-5)};id('hmNext').onclick=function(){heatShift(5)};setInterval(function(){var now=heatMskParts(),newMonth=now.year+'-'+(now.month+1);if(heatMonthSeen&&newMonth!==heatMonthSeen){heatOffset=0;renderHeatmap()}},600000);id('refreshBtn').onclick=refreshDashboard;initialLoad();
+var bs=document.querySelectorAll('[data-r]');for(var i=0;i<bs.length;i++)bs[i].onclick=function(){var q=document.querySelectorAll('[data-r]'),j;for(j=0;j<q.length;j++)q[j].classList.remove('active');this.classList.add('active');render(this.getAttribute('data-r'))};var heatRoot=id('hmMonths');heatRoot.onclick=function(event){var button=event.target.closest('button[data-hm-date]');if(!button)return;heatSelected=button.dataset.hmDate;renderHeatDetail();heatRoot.querySelectorAll('.hm-selected').forEach(function(e){e.classList.remove('hm-selected')});button.classList.add('hm-selected')};id('hmPrev').onclick=function(){heatShift(-5)};id('hmNext').onclick=function(){heatShift(5)};setInterval(function(){var now=heatMskParts(),newMonth=now.year+'-'+(now.month+1);if(heatDaySeen&&now.iso!==heatDaySeen){if(newMonth!==heatMonthSeen)heatOffset=0;renderHeatmap()}},60000);id('refreshBtn').onclick=refreshDashboard;initialLoad();
 </script></body></html>
