@@ -1,8 +1,8 @@
 {
-  "alarm_no_crm": 4,
+  "alarm_no_crm": 8,
   "by_manager": {
-    "no_manager_reaction": 1055,
-    "Максим": 152,
+    "no_manager_reaction": 1060,
+    "Максим": 151,
     "Олеся": 127
   },
   "by_source": {
@@ -12,15 +12,15 @@
     "ЗАЯВКА ПОЧТА": 23,
     "Заявка с ТГ": 51,
     "Заявка сайт": 3,
-    "Заявки хост": 760,
+    "Заявки хост": 761,
     "Ресторанный рейтинг": 1,
     "С улицы": 4,
-    "САЙТ ТИЛЬДА": 357,
-    "Тильда Веранда": 60,
+    "САЙТ ТИЛЬДА": 359,
+    "Тильда Веранда": 61,
     "ТоМесто": 2
   },
   "event_types": {
-    "unknown": 159,
+    "unknown": 163,
     "Бизнес мероприятие": 68,
     "Выпускной": 20,
     "ДР": 2,
@@ -34,15 +34,93 @@
     "Юбилей": 220
   },
   "guest_ranges": {
-    "1-20": 347,
+    "1-20": 350,
     "101-150": 85,
     "151+": 45,
-    "21-50": 386,
+    "21-50": 387,
     "51-100": 221,
     "unknown": 250
   },
   "late_crm": 220,
   "latest_leads": [
+    {
+      "created_at": "2026-12-25T22:29:03+03:00",
+      "crm_entity_id": null,
+      "crm_entity_type": null,
+      "crm_found": false,
+      "event_date": "2026-12-26",
+      "event_type": "",
+      "guests_count": 6,
+      "identifier": "7********61",
+      "identifier_type": "phone",
+      "lead_id": "d409fb4036f96967",
+      "manager": "",
+      "manager_username": "",
+      "name": "Ирина",
+      "source": "Тильда Веранда",
+      "status": "-",
+      "violations": []
+    },
+    {
+      "created_at": "2026-12-25T14:32:59+03:00",
+      "crm_entity_id": null,
+      "crm_entity_type": null,
+      "crm_found": false,
+      "event_date": "",
+      "event_type": "",
+      "guests_count": 40,
+      "identifier": "7********30",
+      "identifier_type": "phone",
+      "lead_id": "d2c5bb73815129aa",
+      "manager": "",
+      "manager_username": "",
+      "name": "Анна",
+      "source": "Заявки хост",
+      "status": "ALARM_NO_CRM",
+      "violations": [
+        "ALARM_NO_CRM"
+      ]
+    },
+    {
+      "created_at": "2026-12-25T14:29:03+03:00",
+      "crm_entity_id": null,
+      "crm_entity_type": null,
+      "crm_found": false,
+      "event_date": "2027-01-07",
+      "event_type": "",
+      "guests_count": 12,
+      "identifier": "7********39",
+      "identifier_type": "phone",
+      "lead_id": "1d78fa012346dfe6",
+      "manager": "",
+      "manager_username": "",
+      "name": "Сергей",
+      "source": "САЙТ ТИЛЬДА",
+      "status": "ALARM_NO_CRM",
+      "violations": [
+        "ALARM_NO_CRM"
+      ]
+    },
+    {
+      "created_at": "2026-12-25T14:19:45+03:00",
+      "crm_entity_id": null,
+      "crm_entity_type": null,
+      "crm_found": false,
+      "event_date": "2026-12-31",
+      "event_type": "",
+      "guests_count": 8,
+      "identifier": "7********88",
+      "identifier_type": "phone",
+      "lead_id": "8e3a8438bf5d75f5",
+      "manager": "",
+      "manager_username": "",
+      "name": "Олег Орлов",
+      "source": "САЙТ ТИЛЬДА",
+      "status": "ALARM_NO_CRM",
+      "violations": [
+        "ALARM_NO_CRM"
+      ]
+    },
     {
       "created_at": "2026-12-25T13:18:34+03:00",
       "crm_entity_id": null,
@@ -58,8 +136,10 @@
       "manager_username": "",
       "name": "Елена",
       "source": "САЙТ ТИЛЬДА",
-      "status": "PENDING",
-      "violations": []
+      "status": "ALARM_NO_CRM",
+      "violations": [
+        "ALARM_NO_CRM"
+      ]
     },
     {
       "created_at": "2026-12-24T20:32:55+03:00",
@@ -90,8 +170,8 @@
       "identifier": "7********39",
       "identifier_type": "phone",
       "lead_id": "356639473ab8db68",
-      "manager": "Максим",
-      "manager_username": "empairbey",
+      "manager": "",
+      "manager_username": "",
       "name": "Сергей",
       "source": "САЙТ ТИЛЬДА",
       "status": "OK",
@@ -336,87 +416,11 @@
       "violations": [
         "LATE_CRM"
       ]
-    },
-    {
-      "created_at": "2026-12-22T21:25:43+03:00",
-      "crm_entity_id": 51292635,
-      "crm_entity_type": "lead",
-      "crm_found": true,
-      "event_date": "2027-08-27",
-      "event_type": "Свадьба",
-      "guests_count": null,
-      "identifier": "7********32",
-      "identifier_type": "phone",
-      "lead_id": "681e3d514dd8067d",
-      "manager": "Олеся",
-      "manager_username": "Olesyagozhina",
-      "name": "Мария",
-      "source": "САЙТ ТИЛЬДА",
-      "status": "LATE_CRM",
-      "violations": [
-        "LATE_CRM"
-      ]
-    },
-    {
-      "created_at": "2026-12-22T11:24:11+03:00",
-      "crm_entity_id": 51266717,
-      "crm_entity_type": "lead",
-      "crm_found": true,
-      "event_date": "",
-      "event_type": "Свадьба",
-      "guests_count": 50,
-      "identifier": "7********03",
-      "identifier_type": "phone",
-      "lead_id": "ce99d7d7f6b2be95",
-      "manager": "",
-      "manager_username": "",
-      "name": "Сергей",
-      "source": "Заявки хост",
-      "status": "LATE_CRM",
-      "violations": [
-        "LATE_CRM"
-      ]
-    },
-    {
-      "created_at": "2026-12-21T17:47:29+03:00",
-      "crm_entity_id": 51236231,
-      "crm_entity_type": "lead",
-      "crm_found": true,
-      "event_date": "2027-08-27",
-      "event_type": "Свадьба",
-      "guests_count": 42,
-      "identifier": "7********84",
-      "identifier_type": "phone",
-      "lead_id": "a72ef9f22b48187b",
-      "manager": "Максим",
-      "manager_username": "empairbey",
-      "name": "Валерия",
-      "source": "САЙТ ТИЛЬДА",
-      "status": "OK",
-      "violations": []
-    },
-    {
-      "created_at": "2026-12-21T17:31:14+03:00",
-      "crm_entity_id": 51236093,
-      "crm_entity_type": "lead",
-      "crm_found": true,
-      "event_date": "",
-      "event_type": "",
-      "guests_count": null,
-      "identifier": "7********63",
-      "identifier_type": "phone",
-      "lead_id": "299cc8bf27f934fd",
-      "manager": "",
-      "manager_username": "",
-      "name": "Вильям",
-      "source": "Заявки хост",
-      "status": "OK",
-      "violations": []
     }
   ],
   "needs_review": 153,
   "no_reaction": 0,
   "ok": 1043,
-  "total_leads": 1334,
-  "updated_at": "2026-12-25T13:32:15+03:00"
+  "total_leads": 1338,
+  "updated_at": "2026-12-26T09:11:45+03:00"
 }
