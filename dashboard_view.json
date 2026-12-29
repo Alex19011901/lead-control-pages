@@ -1,95 +1,79 @@
 {
   "ranges": {
     "today": {
+      "start": "2026-12-29",
+      "end": "2026-12-29",
+      "total": 0,
+      "status": {},
+      "source": {},
+      "channel": {},
+      "guest": {},
+      "event": {},
+      "days": []
+    },
+    "yesterday": {
       "start": "2026-12-28",
       "end": "2026-12-28",
-      "total": 1,
+      "total": 2,
       "status": {
-        "OK": 1
+        "OK": 2
       },
       "source": {
-        "САЙТ ТИЛЬДА": 1
+        "САЙТ ТИЛЬДА": 1,
+        "Заявки хост": 1
       },
       "channel": {
-        "TELEGRAM": 1
+        "TELEGRAM": 1,
+        "MAX": 1
       },
       "guest": {
-        "1-20": 1
+        "1-20": 2
       },
       "event": {
+        "Бизнес мероприятие": 1,
         "Не определено": 1
       },
       "days": [
         [
           "2026-12-28",
-          1
-        ]
-      ]
-    },
-    "yesterday": {
-      "start": "2026-12-27",
-      "end": "2026-12-27",
-      "total": 1,
-      "status": {
-        "PENDING": 1
-      },
-      "source": {
-        "САЙТ ТИЛЬДА": 1
-      },
-      "channel": {
-        "TELEGRAM": 1
-      },
-      "guest": {
-        "1-20": 1
-      },
-      "event": {
-        "Не определено": 1
-      },
-      "days": [
-        [
-          "2026-12-27",
-          1
+          2
         ]
       ]
     },
     "7": {
-      "start": "2026-12-22",
-      "end": "2026-12-28",
-      "total": 25,
+      "start": "2026-12-23",
+      "end": "2026-12-29",
+      "total": 23,
       "status": {
-        "LATE_CRM": 9,
-        "OK": 13,
-        "-": 2,
-        "PENDING": 1
+        "OK": 14,
+        "LATE_CRM": 7,
+        "-": 2
       },
       "source": {
-        "САЙТ ТИЛЬДА": 17,
+        "САЙТ ТИЛЬДА": 15,
         "Заявки хост": 5,
         "Тильда Веранда": 2,
         "ЗАЯВКА ПОЧТА": 1
       },
       "channel": {
-        "TELEGRAM": 17,
+        "TELEGRAM": 15,
         "MAX": 8
       },
       "guest": {
-        "21-50": 7,
+        "21-50": 6,
         "1-20": 14,
-        "51-100": 3,
+        "51-100": 2,
         "101-150": 1,
         "151+": 1
       },
       "event": {
-        "Свадьба": 9,
+        "Свадьба": 7,
         "Корпоратив": 4,
-        "Не определено": 8,
-        "Юбилей": 2
+        "Не определено": 7,
+        "Юбилей": 2,
+        "Бизнес мероприятие": 1
       },
       "days": [
-        [
-          "2026-12-22",
-          3
-        ],
         [
           "2026-12-23",
           9
@@ -112,55 +96,50 @@
         ],
         [
           "2026-12-28",
-          1
+          2
         ]
       ]
     },
     "30": {
-      "start": "2026-11-29",
-      "end": "2026-12-28",
-      "total": 139,
+      "start": "2026-11-30",
+      "end": "2026-12-29",
+      "total": 137,
       "status": {
-        "OK": 110,
-        "-": 5,
-        "LATE_CRM": 23,
-        "PENDING": 1
+        "OK": 109,
+        "-": 4,
+        "LATE_CRM": 24
       },
       "source": {
-        "Заявки хост": 68,
-        "Тильда Веранда": 6,
         "САЙТ ТИЛЬДА": 54,
+        "Тильда Веранда": 5,
+        "Заявки хост": 67,
         "Заявка с ТГ": 8,
         "С улицы": 1,
         "WedWed": 1,
         "ЗАЯВКА ПОЧТА": 1
       },
       "channel": {
-        "MAX": 85,
-        "TELEGRAM": 54
+        "TELEGRAM": 54,
+        "MAX": 83
       },
       "guest": {
-        "1-20": 51,
-        "51-100": 25,
+        "1-20": 50,
+        "51-100": 24,
         "21-50": 64,
         "101-150": 7,
         "Не указано": 2,
         "151+": 1
       },
       "event": {
-        "Свадьба": 46,
         "Корпоратив": 42,
+        "Свадьба": 45,
         "Юбилей": 20,
-        "Не определено": 19,
+        "Не определено": 18,
         "Выпускной": 2,
-        "Бизнес мероприятие": 4,
+        "Бизнес мероприятие": 5,
         "Детский праздник": 1
       },
       "days": [
-        [
-          "2026-11-29",
-          3
-        ],
         [
           "2026-11-30",
           7
@@ -275,25 +254,24 @@
         ],
         [
           "2026-12-28",
-          1
+          2
         ]
       ]
     },
     "all": {
       "start": "2026-07-01",
       "end": "2026-12-28",
-      "total": 1341,
+      "total": 1342,
       "status": {
-        "LATE_CRM": 226,
+        "LATE_CRM": 227,
         "ALARM_NO_CRM": 2,
         "-": 67,
-        "OK": 1045,
-        "PENDING": 1
+        "OK": 1046
       },
       "source": {
         "САЙТ ТИЛЬДА": 360,
         "Тильда Веранда": 62,
-        "Заявки хост": 762,
+        "Заявки хост": 763,
         "Заявка с ТГ": 51,
         "WedWed": 18,
         "С улицы": 4,
@@ -306,12 +284,12 @@
       },
       "channel": {
         "TELEGRAM": 415,
-        "MAX": 926
+        "MAX": 927
       },
       "guest": {
         "51-100": 289,
         "21-50": 497,
-        "1-20": 445,
+        "1-20": 446,
         "101-150": 112,
         "151+": 57,
         "Не указано": 16
@@ -319,9 +297,9 @@
       "event": {
         "Юбилей": 223,
         "Корпоратив": 485,
-        "Свадьба": 367,
-        "Не определено": 101,
-        "Бизнес мероприятие": 68,
+        "Свадьба": 368,
+        "Не определено": 100,
+        "Бизнес мероприятие": 69,
         "Детский праздник": 9,
         "Съёмки": 3,
         "Поминки": 2,
@@ -1040,16 +1018,12 @@
         ],
         [
           "2026-12-28",
-          1
+          2
         ]
       ]
     }
   },
   "source_days": {
-    "2026-11-29": {
-      "Заявки хост": 2,
-      "Тильда Веранда": 1
-    },
     "2026-11-30": {
       "САЙТ ТИЛЬДА": 1,
       "Тильда Веранда": 1,
@@ -1167,12 +1141,29 @@
       "САЙТ ТИЛЬДА": 1
     },
     "2026-12-28": {
-      "САЙТ ТИЛЬДА": 1
-    }
+      "САЙТ ТИЛЬДА": 1,
+      "Заявки хост": 1
+    },
+    "2026-12-29": {}
   },
-  "source_date_start": "2026-11-29",
-  "source_date_end": "2026-12-28",
+  "source_date_start": "2026-11-30",
+  "source_date_end": "2026-12-29",
   "latest": [
+    {
+      "date": "2026-12-28",
+      "ts": "2026-12-28T17:48:06+03:00",
+      "source": "Заявки хост",
+      "status": "OK",
+      "channel": "MAX",
+      "guest_range": "10",
+      "guests": "10",
+      "event_type": "Бизнес мероприятие",
+      "name": "Мастер",
+      "identifier": "79168727170",
+      "manager": "Максим",
+      "crm_status": "Первичный контакт",
+      "crm_loss_reason": ""
+    },
     {
       "date": "2026-12-28",
       "ts": "2026-12-28T14:50:50+03:00",
@@ -1192,15 +1183,15 @@
       "date": "2026-12-27",
       "ts": "2026-12-27T23:16:05+03:00",
       "source": "САЙТ ТИЛЬДА",
-      "status": "PENDING",
+      "status": "LATE_CRM",
       "channel": "TELEGRAM",
       "guest_range": "20",
       "guests": "20",
-      "event_type": "unknown",
+      "event_type": "Свадьба",
       "name": "Наталья",
       "identifier": "79150962341",
-      "manager": "",
-      "crm_status": "",
+      "manager": "Олеся",
+      "crm_status": "Выслано предложение",
       "crm_loss_reason": ""
     },
     {
@@ -1215,7 +1206,7 @@
       "name": "Ольга",
       "identifier": "79150243445",
       "manager": "Олеся",
-      "crm_status": "Выслано предложение",
+      "crm_status": "Принимают решение",
       "crm_loss_reason": ""
     },
     {
@@ -1245,7 +1236,7 @@
       "name": "Анна",
       "identifier": "79262579530",
       "manager": "Олеся",
-      "crm_status": "Выслано предложение",
+      "crm_status": "Запрошена ос",
       "crm_loss_reason": ""
     },
     {
@@ -1290,7 +1281,7 @@
       "name": "Елена",
       "identifier": "79165212296",
       "manager": "Олеся",
-      "crm_status": "Выслано предложение",
+      "crm_status": "Запрошена ос",
       "crm_loss_reason": ""
     },
     {
@@ -1410,7 +1401,7 @@
       "name": "Тг",
       "identifier": "79153824315",
       "manager": "Олеся",
-      "crm_status": "Выслано предложение",
+      "crm_status": "Запрошена ос",
       "crm_loss_reason": ""
     },
     {
@@ -1485,7 +1476,7 @@
       "name": "",
       "identifier": "andreyborovoy_fc",
       "manager": "Олеся",
-      "crm_status": "Выслано предложение",
+      "crm_status": "Запрошена ос",
       "crm_loss_reason": ""
     },
     {
@@ -1515,7 +1506,7 @@
       "name": "Ирина Лукьянова",
       "identifier": "79175563904",
       "manager": "Олеся",
-      "crm_status": "Выслано предложение",
+      "crm_status": "Принимают решение",
       "crm_loss_reason": ""
     },
     {
@@ -1530,7 +1521,7 @@
       "name": "Егор",
       "identifier": "79504399497",
       "manager": "Олеся",
-      "crm_status": "Выслано предложение",
+      "crm_status": "Запрошена ос",
       "crm_loss_reason": ""
     },
     {
@@ -1545,7 +1536,7 @@
       "name": "Мария",
       "identifier": "79255111932",
       "manager": "Олеся",
-      "crm_status": "Выслано предложение",
+      "crm_status": "Запрошена ос",
       "crm_loss_reason": ""
     },
     {
@@ -1560,8 +1551,8 @@
       "name": "Сергей",
       "identifier": "79035987503",
       "manager": "Олеся",
-      "crm_status": "Выслано предложение",
-      "crm_loss_reason": ""
+      "crm_status": "Закрыто и не реализовано",
+      "crm_loss_reason": "Слишком дорого"
     },
     {
       "date": "2026-12-21",
@@ -1785,8 +1776,8 @@
       "name": "Таисия",
       "identifier": "79772623975",
       "manager": "Олеся",
-      "crm_status": "Выслано предложение",
-      "crm_loss_reason": ""
+      "crm_status": "Закрыто и не реализовано",
+      "crm_loss_reason": "Выбрали других"
     },
     {
       "date": "2026-12-18",
@@ -1800,7 +1791,7 @@
       "name": "Владислав",
       "identifier": "79369366681",
       "manager": "Олеся",
-      "crm_status": "Выслано предложение",
+      "crm_status": "Запрошена ос",
       "crm_loss_reason": ""
     },
     {
@@ -2025,8 +2016,8 @@
       "name": "Анастасия",
       "identifier": "79256353521",
       "manager": "Олеся",
-      "crm_status": "Запрошена ос",
-      "crm_loss_reason": ""
+      "crm_status": "Закрыто и не реализовано",
+      "crm_loss_reason": "Нет обратной связи"
     },
     {
       "date": "2026-12-15",
@@ -2057,26 +2048,11 @@
       "manager": "Олеся",
       "crm_status": "Закрыто и не реализовано",
       "crm_loss_reason": "Дата занята"
-    },
-    {
-      "date": "2026-12-15",
-      "ts": "2026-12-15T13:26:48+03:00",
-      "source": "САЙТ ТИЛЬДА",
-      "status": "LATE_CRM",
-      "channel": "TELEGRAM",
-      "guest_range": "50",
-      "guests": "50",
-      "event_type": "Юбилей",
-      "name": "Ирина",
-      "identifier": "79163717314",
-      "manager": "Олеся",
-      "crm_status": "Выслано предложение",
-      "crm_loss_reason": ""
     }
   ],
   "not_entered": [],
-  "snapshot_generated_at": "2026-12-28T12:25:41Z",
-  "snapshot_at": "2026-12-28T14:50:50+03:00",
+  "snapshot_generated_at": "2026-12-29T06:14:44Z",
+  "snapshot_at": "2026-12-28T17:48:06+03:00",
   "min_date": "2026-07-01",
   "max_date": "2026-12-28",
   "event_date_heatmap": {
@@ -4018,85 +3994,21 @@
         "2026-12-29": 1
       }
     },
-    "unique_leads": 1341,
+    "unique_leads": 1342,
     "dated_leads": 1181,
-    "undated_leads": 160,
+    "undated_leads": 161,
     "multiple_date_leads": 107,
     "total_date_requests": 1396
   },
   "feedback_summary": {
-    "total": 10,
-    "no_feedback": 8,
-    "waiting": 3,
+    "total": 1,
+    "no_feedback": 1,
+    "waiting": 2,
     "waiting_blue": 0,
-    "waiting_yellow": 2,
-    "clear": 148
+    "waiting_yellow": 0,
+    "clear": 116
   },
   "feedback": [
-    {
-      "crm_lead_id": 51292905,
-      "created_at": "2026-12-24T09:41:09+03:00",
-      "created_ts": 1798094469,
-      "source": "САЙТ ТИЛЬДА",
-      "name": "Егор",
-      "identifier": "79504399497",
-      "guests": "19",
-      "event_type": "Свадьба",
-      "manager": "Олеся",
-      "crm_status": "Выслано предложение",
-      "first_activity_at": "",
-      "first_activity_ts": null,
-      "age_seconds": 366273,
-      "feedback_state": "NO_FEEDBACK"
-    },
-    {
-      "crm_lead_id": 51292635,
-      "created_at": "2026-12-24T09:25:57+03:00",
-      "created_ts": 1798093557,
-      "source": "САЙТ ТИЛЬДА",
-      "name": "Мария",
-      "identifier": "79255111932",
-      "guests": "25",
-      "event_type": "Свадьба",
-      "manager": "Олеся",
-      "crm_status": "Выслано предложение",
-      "first_activity_at": "",
-      "first_activity_ts": null,
-      "age_seconds": 367185,
-      "feedback_state": "NO_FEEDBACK"
-    },
-    {
-      "crm_lead_id": 51288969,
-      "created_at": "2026-12-23T23:28:18+03:00",
-      "created_ts": 1798057698,
-      "source": "Заявка почта",
-      "name": "",
-      "identifier": "andreyborovoy_fc",
-      "guests": "80",
-      "event_type": "Корпоратив",
-      "manager": "Олеся",
-      "crm_status": "Выслано предложение",
-      "first_activity_at": "",
-      "first_activity_ts": null,
-      "age_seconds": 403044,
-      "feedback_state": "NO_FEEDBACK"
-    },
-    {
-      "crm_lead_id": 51288955,
-      "created_at": "2026-12-23T23:26:34+03:00",
-      "created_ts": 1798057594,
-      "source": "САЙТ ТИЛЬДА",
-      "name": "Ирина Лукьянова",
-      "identifier": "79175563904",
-      "guests": "45",
-      "event_type": "Свадьба",
-      "manager": "Олеся",
-      "crm_status": "Выслано предложение",
-      "first_activity_at": "",
-      "first_activity_ts": null,
-      "age_seconds": 403148,
-      "feedback_state": "NO_FEEDBACK"
-    },
     {
       "crm_lead_id": 51288873,
       "created_at": "2026-12-23T23:17:40+03:00",
@@ -4107,154 +4019,14 @@
       "guests": "230",
       "event_type": "Корпоратив",
       "manager": "Олеся",
-      "crm_status": "Выслано предложение",
+      "crm_status": "Запрошена ос",
       "first_activity_at": "",
       "first_activity_ts": null,
-      "age_seconds": 403682,
+      "age_seconds": 467824,
       "feedback_state": "NO_FEEDBACK"
-    },
-    {
-      "crm_lead_id": 51266717,
-      "created_at": "2026-12-23T00:41:24+03:00",
-      "created_ts": 1797975684,
-      "source": "Заявки хост",
-      "name": "Сергей",
-      "identifier": "79035987503",
-      "guests": "60",
-      "event_type": "Свадьба",
-      "manager": "Олеся",
-      "crm_status": "Выслано предложение",
-      "first_activity_at": "",
-      "first_activity_ts": null,
-      "age_seconds": 485058,
-      "feedback_state": "NO_FEEDBACK"
-    },
-    {
-      "crm_lead_id": 51179083,
-      "created_at": "2026-12-19T02:11:48+03:00",
-      "created_ts": 1797635508,
-      "source": "Заявки хост",
-      "name": "Владислав",
-      "identifier": "79369366681",
-      "guests": "120",
-      "event_type": "Корпоратив",
-      "manager": "Олеся",
-      "crm_status": "Выслано предложение",
-      "first_activity_at": "",
-      "first_activity_ts": null,
-      "age_seconds": 825234,
-      "feedback_state": "NO_FEEDBACK"
-    },
-    {
-      "crm_lead_id": 51179077,
-      "created_at": "2026-12-19T02:10:33+03:00",
-      "created_ts": 1797635433,
-      "source": "Заявки хост",
-      "name": "Таисия",
-      "identifier": "79772623975",
-      "guests": "100",
-      "event_type": "Свадьба",
-      "manager": "Олеся",
-      "crm_status": "Выслано предложение",
-      "first_activity_at": "",
-      "first_activity_ts": null,
-      "age_seconds": 825309,
-      "feedback_state": "NO_FEEDBACK"
-    },
-    {
-      "crm_lead_id": 51335097,
-      "created_at": "2026-12-26T10:53:54+03:00",
-      "created_ts": 1798271634,
-      "source": "Заявки хост",
-      "name": "Анна",
-      "identifier": "79262579530",
-      "guests": "40",
-      "event_type": "Свадьба",
-      "manager": "Олеся",
-      "crm_status": "Выслано предложение",
-      "first_activity_at": "",
-      "first_activity_ts": null,
-      "age_seconds": 189108,
-      "feedback_state": "WAITING_YELLOW"
-    },
-    {
-      "crm_lead_id": 51334955,
-      "created_at": "2026-12-26T10:46:48+03:00",
-      "created_ts": 1798271208,
-      "source": "САЙТ ТИЛЬДА",
-      "name": "Елена",
-      "identifier": "79165212296",
-      "guests": "20",
-      "event_type": "Свадьба",
-      "manager": "Олеся",
-      "crm_status": "Выслано предложение",
-      "first_activity_at": "",
-      "first_activity_ts": null,
-      "age_seconds": 189534,
-      "feedback_state": "WAITING_YELLOW"
     }
   ],
   "waiting_stage": [
-    {
-      "crm_lead_id": 50894597,
-      "created_at": "2026-12-06T23:07:30+03:00",
-      "created_ts": 1796587650,
-      "source": "Заявки хост",
-      "name": "17:00. Ресторан.кафе. Юлия",
-      "identifier": "79263854778",
-      "guests": "5",
-      "event_type": "unknown",
-      "manager": "Олеся",
-      "crm_status": "ЖДУНЫ"
-    },
-    {
-      "crm_lead_id": 50805624,
-      "created_at": "2026-12-02T21:09:11+03:00",
-      "created_ts": 1796234951,
-      "source": "Заявки хост",
-      "name": "",
-      "identifier": "79265372754",
-      "guests": "25",
-      "event_type": "Корпоратив",
-      "manager": "Олеся",
-      "crm_status": "ЖДУНЫ"
-    },
-    {
-      "crm_lead_id": 50734725,
-      "created_at": "2026-11-29T21:47:35+03:00",
-      "created_ts": 1795978055,
-      "source": "Заявки хост",
-      "name": "Елена",
-      "identifier": "79856952485",
-      "guests": "7",
-      "event_type": "Свадьба",
-      "manager": "Олеся",
-      "crm_status": "ЖДУНЫ"
-    },
-    {
-      "crm_lead_id": 50342805,
-      "created_at": "2026-11-12T21:09:41+03:00",
-      "created_ts": 1794506981,
-      "source": "Заявки хост",
-      "name": "Ольга",
-      "identifier": "79260287416",
-      "guests": "12",
-      "event_type": "Юбилей",
-      "manager": "Олеся",
-      "crm_status": "ЖДУНЫ"
-    },
-    {
-      "crm_lead_id": 50342805,
-      "created_at": "2026-11-12T21:09:41+03:00",
-      "created_ts": 1794506981,
-      "source": "Заявки хост",
-      "name": "Ольга",
-      "identifier": "79260287416",
-      "guests": "12",
-      "event_type": "Юбилей",
-      "manager": "Олеся",
-      "crm_status": "ЖДУНЫ"
-    },
     {
       "crm_lead_id": 49939771,
       "created_at": "2026-10-28T19:44:07+03:00",
@@ -4266,141 +4038,893 @@
       "event_type": "Свадьба",
       "manager": "Максим",
       "crm_status": "ЖДУНЫ"
+    }
+  ],
+  "closed_not_realized": [
+    {
+      "crm_lead_id": 50665953,
+      "closed_at": "2026-12-28T23:18:03+03:00",
+      "closed_ts": 1798489083,
+      "source": "Заявка с ТГ",
+      "name": "",
+      "identifier": "ashelginskaya",
+      "guests": "30",
+      "event_type": "Корпоратив",
+      "manager": "Максим",
+      "reason": "Нет обратной связи",
+      "last_comment": "нл",
+      "last_record": "нл",
+      "last_record_at": "2026-11-30T10:00:24+03:00",
+      "last_record_type": "entity_direct_message",
+      "last_record_status": "VERIFIED"
     },
     {
-      "crm_lead_id": 49725989,
-      "created_at": "2026-10-20T20:23:50+03:00",
-      "created_ts": 1792517030,
+      "crm_lead_id": 50777347,
+      "closed_at": "2026-12-28T23:15:39+03:00",
+      "closed_ts": 1798488939,
+      "source": "Заявки хост",
+      "name": "Виктория",
+      "identifier": "79064562600",
+      "guests": "40",
+      "event_type": "Корпоратив",
+      "manager": "Максим",
+      "reason": "Нет обратной связи",
+      "last_comment": "тг 2 зала",
+      "last_record": "тг 2 зала",
+      "last_record_at": "2026-12-02T11:36:21+03:00",
+      "last_record_type": "entity_direct_message",
+      "last_record_status": "VERIFIED"
+    },
+    {
+      "crm_lead_id": 48722493,
+      "closed_at": "2026-12-28T22:15:41+03:00",
+      "closed_ts": 1798485341,
       "source": "САЙТ ТИЛЬДА",
-      "name": "Джамила",
-      "identifier": "79262258901",
-      "guests": "25",
+      "name": "Елена",
+      "identifier": "79260139949",
+      "guests": "20",
+      "event_type": "Свадьба",
+      "manager": "Олеся",
+      "reason": "Нет обратной связи",
+      "last_comment": "нет ответа",
+      "last_record": "нет ответа",
+      "last_record_at": "2026-12-28T22:12:53+03:00",
+      "last_record_type": "entity_direct_message",
+      "last_record_status": "VERIFIED"
+    },
+    {
+      "crm_lead_id": 48713073,
+      "closed_at": "2026-12-28T22:10:02+03:00",
+      "closed_ts": 1798485002,
+      "source": "Заявки хост",
+      "name": "Александр",
+      "identifier": "79100840060",
+      "guests": "50",
+      "event_type": "Юбилей",
+      "manager": "Олеся",
+      "reason": "Пропала потребность",
+      "last_comment": "приезжали на просмотр, пошли думать",
+      "last_record": "приезжали на просмотр, пошли думать",
+      "last_record_at": "2026-09-21T11:51:37+03:00",
+      "last_record_type": "entity_direct_message",
+      "last_record_status": "VERIFIED"
+    },
+    {
+      "crm_lead_id": 49813469,
+      "closed_at": "2026-12-28T22:08:15+03:00",
+      "closed_ts": 1798484895,
+      "source": "Заявки хост",
+      "name": "Лилия",
+      "identifier": "79104554247",
+      "guests": "100",
       "event_type": "Корпоратив",
       "manager": "Олеся",
-      "crm_status": "ЖДУНЫ"
+      "reason": "Пропала потребность",
+      "last_comment": "принимают решение",
+      "last_record": "принимают решение",
+      "last_record_at": "2026-10-31T11:13:00+03:00",
+      "last_record_type": "entity_direct_message",
+      "last_record_status": "VERIFIED"
+    },
+    {
+      "crm_lead_id": 49813609,
+      "closed_at": "2026-12-28T22:07:21+03:00",
+      "closed_ts": 1798484841,
+      "source": "Заявки хост",
+      "name": "Юлия",
+      "identifier": "79959644758",
+      "guests": "170",
+      "event_type": "Выпускной",
+      "manager": "Олеся",
+      "reason": "Выбрали других",
+      "last_comment": "принимают решение",
+      "last_record": "принимают решение",
+      "last_record_at": "2026-10-31T11:16:11+03:00",
+      "last_record_type": "entity_direct_message",
+      "last_record_status": "VERIFIED"
+    },
+    {
+      "crm_lead_id": 48677299,
+      "closed_at": "2026-12-28T20:40:28+03:00",
+      "closed_ts": 1798479628,
+      "source": "Заявки хост",
+      "name": "Инфо",
+      "identifier": "79859912278",
+      "guests": "40",
+      "event_type": "Свадьба",
+      "manager": "Олеся",
+      "reason": "Дата занята",
+      "last_comment": "принимает решение",
+      "last_record": "принимает решение",
+      "last_record_at": "2026-09-21T10:51:03+03:00",
+      "last_record_type": "entity_direct_message",
+      "last_record_status": "VERIFIED"
+    },
+    {
+      "crm_lead_id": 48997075,
+      "closed_at": "2026-12-28T20:37:06+03:00",
+      "closed_ts": 1798479426,
+      "source": "САЙТ ТИЛЬДА",
+      "name": "Татьяна Владимировна Шлыкова",
+      "identifier": "79152223358",
+      "guests": "15",
+      "event_type": "Свадьба",
+      "manager": "Олеся",
+      "reason": "Выбрали других",
+      "last_comment": "дубль",
+      "last_record": "дубль",
+      "last_record_at": "2026-10-02T10:14:21+03:00",
+      "last_record_type": "entity_direct_message",
+      "last_record_status": "VERIFIED"
+    },
+    {
+      "crm_lead_id": 48997075,
+      "closed_at": "2026-12-28T20:37:06+03:00",
+      "closed_ts": 1798479426,
+      "source": "САЙТ ТИЛЬДА",
+      "name": "Татьяна",
+      "identifier": "79152223358",
+      "guests": "15",
+      "event_type": "Свадьба",
+      "manager": "Олеся",
+      "reason": "Выбрали других",
+      "last_comment": "дубль",
+      "last_record": "дубль",
+      "last_record_at": "2026-10-02T10:14:21+03:00",
+      "last_record_type": "entity_direct_message",
+      "last_record_status": "VERIFIED"
+    },
+    {
+      "crm_lead_id": 50532999,
+      "closed_at": "2026-12-28T20:36:19+03:00",
+      "closed_ts": 1798479379,
+      "source": "Заявки хост",
+      "name": "Татьяна",
+      "identifier": "79175881151",
+      "guests": "35",
+      "event_type": "Свадьба",
+      "manager": "Олеся",
+      "reason": "Нет обратной связи",
+      "last_comment": "нет ответа",
+      "last_record": "нет ответа",
+      "last_record_at": "2026-12-28T20:36:13+03:00",
+      "last_record_type": "entity_direct_message",
+      "last_record_status": "VERIFIED"
+    },
+    {
+      "crm_lead_id": 48586505,
+      "closed_at": "2026-12-28T20:31:01+03:00",
+      "closed_ts": 1798479061,
+      "source": "Заявки хост",
+      "name": "Анна",
+      "identifier": "79854108881",
+      "guests": "50",
+      "event_type": "Свадьба",
+      "manager": "Олеся",
+      "reason": "Выбрали других",
+      "last_comment": "выбрали других",
+      "last_record": "выбрали других",
+      "last_record_at": "2026-12-28T20:30:53+03:00",
+      "last_record_type": "entity_direct_message",
+      "last_record_status": "VERIFIED"
+    },
+    {
+      "crm_lead_id": 49815093,
+      "closed_at": "2026-12-28T20:29:23+03:00",
+      "closed_ts": 1798478963,
+      "source": "САЙТ ТИЛЬДА",
+      "name": "Ольга",
+      "identifier": "79104221101",
+      "guests": "30",
+      "event_type": "Корпоратив",
+      "manager": "Олеся",
+      "reason": "Не устроили условия",
+      "last_comment": "она не решает, выбирает сын, обещала перезвонить в течение недели",
+      "last_record": "она не решает, выбирает сын, обещала перезвонить в течение недели",
+      "last_record_at": "2026-10-31T21:12:21+03:00",
+      "last_record_type": "entity_direct_message",
+      "last_record_status": "VERIFIED"
+    },
+    {
+      "crm_lead_id": 49913447,
+      "closed_at": "2026-12-28T20:29:00+03:00",
+      "closed_ts": 1798478940,
+      "source": "Заявки хост",
+      "name": "Андрей",
+      "identifier": "79186001484",
+      "guests": "20",
+      "event_type": "Свадьба",
+      "manager": "Олеся",
+      "reason": "Выбрали других",
+      "last_comment": "выбирают, но скорее всего нет. предложила скидку",
+      "last_record": "выбирают, но скорее всего нет. предложила скидку",
+      "last_record_at": "2026-10-31T21:16:22+03:00",
+      "last_record_type": "entity_direct_message",
+      "last_record_status": "VERIFIED"
+    },
+    {
+      "crm_lead_id": 50252075,
+      "closed_at": "2026-12-28T20:28:38+03:00",
+      "closed_ts": 1798478918,
+      "source": "Заявки хост",
+      "name": "Максим",
+      "identifier": "79165893336",
+      "guests": "30",
+      "event_type": "Свадьба",
+      "manager": "Олеся",
+      "reason": "Выбрали других",
+      "last_comment": "хочет скидку, считает, что 200 тыс- много на 30 персон. Думаю, не договоримся по меню.",
+      "last_record": "хочет скидку, считает, что 200 тыс- много на 30 персон. Думаю, не договоримся по меню.",
+      "last_record_at": "2026-11-13T10:52:40+03:00",
+      "last_record_type": "entity_direct_message",
+      "last_record_status": "VERIFIED"
+    },
+    {
+      "crm_lead_id": 50341427,
+      "closed_at": "2026-12-28T20:28:13+03:00",
+      "closed_ts": 1798478893,
+      "source": "Заявки хост",
+      "name": "Нино",
+      "identifier": "79251559444",
+      "guests": "50",
+      "event_type": "Детский праздник",
+      "manager": "Олеся",
+      "reason": "Пропала потребность",
+      "last_comment": "заказчик определяется",
+      "last_record": "заказчик определяется",
+      "last_record_at": "2026-11-16T15:43:03+03:00",
+      "last_record_type": "entity_direct_message",
+      "last_record_status": "VERIFIED"
+    },
+    {
+      "crm_lead_id": 50141939,
+      "closed_at": "2026-12-28T20:27:43+03:00",
+      "closed_ts": 1798478863,
+      "source": "Заявки хост",
+      "name": "Лариса",
+      "identifier": "79099998138",
+      "guests": "30",
+      "event_type": "Свадьба",
+      "manager": "Олеся",
+      "reason": "Слишком дорого",
+      "last_comment": "не устроили условия",
+      "last_record": "не устроили условия",
+      "last_record_at": "2026-12-28T20:27:37+03:00",
+      "last_record_type": "entity_direct_message",
+      "last_record_status": "VERIFIED"
+    },
+    {
+      "crm_lead_id": 48434751,
+      "closed_at": "2026-12-28T20:24:02+03:00",
+      "closed_ts": 1798478642,
+      "source": "MARQUIZ",
+      "name": "Виктория",
+      "identifier": "79777121584",
+      "guests": "180",
+      "event_type": "Корпоратив",
+      "manager": "Олеся",
+      "reason": "Нет обратной связи",
+      "last_comment": "нет ответа",
+      "last_record": "нет ответа",
+      "last_record_at": "2026-12-28T20:23:54+03:00",
+      "last_record_type": "entity_direct_message",
+      "last_record_status": "VERIFIED"
+    },
+    {
+      "crm_lead_id": 48677979,
+      "closed_at": "2026-12-28T19:31:57+03:00",
+      "closed_ts": 1798475517,
+      "source": "Заявки хост",
+      "name": "Артур",
+      "identifier": "79054025777",
+      "guests": "200",
+      "event_type": "Корпоратив",
+      "manager": "Олеся",
+      "reason": "Пропала потребность",
+      "last_comment": "принимают решение",
+      "last_record": "принимают решение",
+      "last_record_at": "2026-09-21T10:47:05+03:00",
+      "last_record_type": "entity_direct_message",
+      "last_record_status": "VERIFIED"
+    },
+    {
+      "crm_lead_id": 48149619,
+      "closed_at": "2026-12-28T19:31:18+03:00",
+      "closed_ts": 1798475478,
+      "source": "САЙТ ТИЛЬДА",
+      "name": "Анастасия",
+      "identifier": "79678586440",
+      "guests": "20",
+      "event_type": "Свадьба",
+      "manager": "Олеся",
+      "reason": "Выбрали других",
+      "last_comment": "В воскресенье в 12.00",
+      "last_record": "В воскресенье в 12.00",
+      "last_record_at": "2026-09-02T09:40:09+03:00",
+      "last_record_type": "entity_direct_message",
+      "last_record_status": "VERIFIED"
+    },
+    {
+      "crm_lead_id": 48393971,
+      "closed_at": "2026-12-28T19:29:17+03:00",
+      "closed_ts": 1798475357,
+      "source": "Заявки хост",
+      "name": "Виктория",
+      "identifier": "79854525639",
+      "guests": "20",
+      "event_type": "Корпоратив",
+      "manager": "Олеся",
+      "reason": "Пропала потребность",
+      "last_comment": "перенос на 30.10. Обсуждаем",
+      "last_record": "перенос на 30.10. Обсуждаем",
+      "last_record_at": "2026-09-14T16:39:23+03:00",
+      "last_record_type": "entity_direct_message",
+      "last_record_status": "VERIFIED"
+    },
+    {
+      "crm_lead_id": 48196589,
+      "closed_at": "2026-12-28T19:28:05+03:00",
+      "closed_ts": 1798475285,
+      "source": "САЙТ ТИЛЬДА",
+      "name": "Елена",
+      "identifier": "79105555250",
+      "guests": "30",
+      "event_type": "Свадьба",
+      "manager": "Олеся",
+      "reason": "Нет обратной связи",
+      "last_comment": "нет ответа",
+      "last_record": "нет ответа",
+      "last_record_at": "2026-12-28T19:27:57+03:00",
+      "last_record_type": "entity_direct_message",
+      "last_record_status": "VERIFIED"
+    },
+    {
+      "crm_lead_id": 51108419,
+      "closed_at": "2026-12-28T19:24:00+03:00",
+      "closed_ts": 1798475040,
+      "source": "САЙТ ТИЛЬДА",
+      "name": "Ирина",
+      "identifier": "79163717314",
+      "guests": "50",
+      "event_type": "Юбилей",
+      "manager": "Олеся",
+      "reason": "Нет обратной связи",
+      "last_comment": "запрос на ос",
+      "last_record": "запрос на ос",
+      "last_record_at": "2026-12-22T18:28:07+03:00",
+      "last_record_type": "entity_direct_message",
+      "last_record_status": "VERIFIED"
+    },
+    {
+      "crm_lead_id": 50995801,
+      "closed_at": "2026-12-28T19:23:22+03:00",
+      "closed_ts": 1798475002,
+      "source": "САЙТ ТИЛЬДА",
+      "name": "Надежда",
+      "identifier": "79053811422",
+      "guests": "40",
+      "event_type": "Свадьба",
+      "manager": "Олеся",
+      "reason": "Выбрали других",
+      "last_comment": "запрос на ос",
+      "last_record": "запрос на ос",
+      "last_record_at": "2026-12-22T20:42:00+03:00",
+      "last_record_type": "entity_direct_message",
+      "last_record_status": "VERIFIED"
+    },
+    {
+      "crm_lead_id": 50374981,
+      "closed_at": "2026-12-28T19:21:13+03:00",
+      "closed_ts": 1798474873,
+      "source": "Заявки хост",
+      "name": "Елена",
+      "identifier": "79152065010",
+      "guests": "30",
+      "event_type": "Корпоратив",
+      "manager": "Олеся",
+      "reason": "Выбрали других",
+      "last_comment": "запрошена ос",
+      "last_record": "запрошена ос",
+      "last_record_at": "2026-11-20T11:53:44+03:00",
+      "last_record_type": "entity_direct_message",
+      "last_record_status": "VERIFIED"
+    },
+    {
+      "crm_lead_id": 49362003,
+      "closed_at": "2026-12-28T19:20:03+03:00",
+      "closed_ts": 1798474803,
+      "source": "Заявки хост",
+      "name": "Инфо",
+      "identifier": "79969422155",
+      "guests": "150",
+      "event_type": "Корпоратив",
+      "manager": "Олеся",
+      "reason": "Выбрали других",
+      "last_comment": "запрос об ос",
+      "last_record": "запрос об ос",
+      "last_record_at": "2026-10-15T11:22:21+03:00",
+      "last_record_type": "entity_direct_message",
+      "last_record_status": "VERIFIED"
+    },
+    {
+      "crm_lead_id": 50086461,
+      "closed_at": "2026-12-28T19:14:10+03:00",
+      "closed_ts": 1798474450,
+      "source": "САЙТ ТИЛЬДА",
+      "name": "Андрей",
+      "identifier": "79969275695",
+      "guests": "81",
+      "event_type": "Свадьба",
+      "manager": "Олеся",
+      "reason": "Спам",
+      "last_comment": "запрошена ос",
+      "last_record": "запрошена ос",
+      "last_record_at": "2026-11-09T18:25:34+03:00",
+      "last_record_type": "entity_direct_message",
+      "last_record_status": "VERIFIED"
+    },
+    {
+      "crm_lead_id": 50086545,
+      "closed_at": "2026-12-28T19:11:59+03:00",
+      "closed_ts": 1798474319,
+      "source": "САЙТ ТИЛЬДА",
+      "name": "Анастасия Макарова",
+      "identifier": "79376791444",
+      "guests": "13",
+      "event_type": "Свадьба",
+      "manager": "Олеся",
+      "reason": "Выбрали других",
+      "last_comment": "предварительная бронь",
+      "last_record": "предварительная бронь",
+      "last_record_at": "2026-11-09T10:31:58+03:00",
+      "last_record_type": "entity_direct_message",
+      "last_record_status": "VERIFIED"
+    },
+    {
+      "crm_lead_id": 50086545,
+      "closed_at": "2026-12-28T19:11:59+03:00",
+      "closed_ts": 1798474319,
+      "source": "Заявки хост",
+      "name": "роспись. Анастасия",
+      "identifier": "79376791444",
+      "guests": "13",
+      "event_type": "Свадьба",
+      "manager": "Олеся",
+      "reason": "Выбрали других",
+      "last_comment": "предварительная бронь",
+      "last_record": "предварительная бронь",
+      "last_record_at": "2026-11-09T10:31:58+03:00",
+      "last_record_type": "entity_direct_message",
+      "last_record_status": "VERIFIED"
+    },
+    {
+      "crm_lead_id": 51179077,
+      "closed_at": "2026-12-28T19:00:46+03:00",
+      "closed_ts": 1798473646,
+      "source": "Заявки хост",
+      "name": "Таисия",
+      "identifier": "79772623975",
+      "guests": "100",
+      "event_type": "Свадьба",
+      "manager": "Олеся",
+      "reason": "Выбрали других",
+      "last_comment": "предбронь. Запрошена ос",
+      "last_record": "предбронь. Запрошена ос",
+      "last_record_at": "2026-12-28T18:28:28+03:00",
+      "last_record_type": "entity_direct_message",
+      "last_record_status": "VERIFIED"
+    },
+    {
+      "crm_lead_id": 51080535,
+      "closed_at": "2026-12-28T18:59:56+03:00",
+      "closed_ts": 1798473596,
+      "source": "Заявки хост",
+      "name": "Вадим",
+      "identifier": "79771462201",
+      "guests": "25",
+      "event_type": "Свадьба",
+      "manager": "Олеся",
+      "reason": "Нет обратной связи",
+      "last_comment": "нет ответа",
+      "last_record": "нет ответа",
+      "last_record_at": "2026-12-28T18:59:50+03:00",
+      "last_record_type": "entity_direct_message",
+      "last_record_status": "VERIFIED"
+    },
+    {
+      "crm_lead_id": 51107677,
+      "closed_at": "2026-12-28T18:58:17+03:00",
+      "closed_ts": 1798473497,
+      "source": "Заявки хост",
+      "name": "Анастасия",
+      "identifier": "79256353521",
+      "guests": "100",
+      "event_type": "Корпоратив",
+      "manager": "Олеся",
+      "reason": "Нет обратной связи",
+      "last_comment": "не отвечает",
+      "last_record": "не отвечает",
+      "last_record_at": "2026-12-28T18:58:10+03:00",
+      "last_record_type": "entity_direct_message",
+      "last_record_status": "VERIFIED"
+    },
+    {
+      "crm_lead_id": 51266717,
+      "closed_at": "2026-12-28T18:56:31+03:00",
+      "closed_ts": 1798473391,
+      "source": "Заявки хост",
+      "name": "Сергей",
+      "identifier": "79035987503",
+      "guests": "60",
+      "event_type": "Свадьба",
+      "manager": "Олеся",
+      "reason": "Слишком дорого",
+      "last_comment": "не подходит бюджет",
+      "last_record": "не подходит бюджет",
+      "last_record_at": "2026-12-28T18:56:22+03:00",
+      "last_record_type": "entity_direct_message",
+      "last_record_status": "VERIFIED"
+    },
+    {
+      "crm_lead_id": 49072799,
+      "closed_at": "2026-12-28T18:50:15+03:00",
+      "closed_ts": 1798473015,
+      "source": "Заявки хост",
+      "name": "Ирина",
+      "identifier": "79197417537",
+      "guests": "35",
+      "event_type": "Свадьба",
+      "manager": "Олеся",
+      "reason": "Нет обратной связи",
+      "last_comment": "нет ответа",
+      "last_record": "нет ответа",
+      "last_record_at": "2026-12-28T18:50:09+03:00",
+      "last_record_type": "entity_direct_message",
+      "last_record_status": "VERIFIED"
     },
     {
       "crm_lead_id": 49694973,
-      "created_at": "2026-10-19T17:39:07+03:00",
-      "created_ts": 1792420747,
+      "closed_at": "2026-12-28T18:48:59+03:00",
+      "closed_ts": 1798472939,
       "source": "САЙТ ТИЛЬДА",
       "name": "Екатерина",
       "identifier": "79057944500",
       "guests": "25",
       "event_type": "Корпоратив",
       "manager": "Олеся",
-      "crm_status": "ЖДУНЫ"
+      "reason": "Дата занята",
+      "last_comment": "Ожидаем решения по основному залу на эту дату",
+      "last_record": "Ожидаем решения по основному залу на эту дату",
+      "last_record_at": "2026-10-19T17:39:30+03:00",
+      "last_record_type": "entity_direct_message",
+      "last_record_status": "VERIFIED"
     },
     {
       "crm_lead_id": 49232619,
-      "created_at": "2026-10-04T22:49:09+03:00",
-      "created_ts": 1791143349,
+      "closed_at": "2026-12-28T18:48:29+03:00",
+      "closed_ts": 1798472909,
       "source": "Заявки хост",
       "name": "юбилей. Ольга",
       "identifier": "79654470128",
       "guests": "16",
       "event_type": "Юбилей",
       "manager": "Олеся",
-      "crm_status": "ЖДУНЫ"
+      "reason": "Пропала потребность",
+      "last_comment": "",
+      "last_record": "",
+      "last_record_at": "",
+      "last_record_type": "",
+      "last_record_status": "EMPTY"
     },
     {
       "crm_lead_id": 48988465,
-      "created_at": "2026-09-26T22:51:45+03:00",
-      "created_ts": 1790452305,
+      "closed_at": "2026-12-28T18:48:04+03:00",
+      "closed_ts": 1798472884,
       "source": "Заявки хост",
       "name": "Антон",
       "identifier": "78166816939",
       "guests": "15",
       "event_type": "Свадьба",
       "manager": "Олеся",
-      "crm_status": "ЖДУНЫ"
+      "reason": "Не указана",
+      "last_comment": "",
+      "last_record": "",
+      "last_record_at": "",
+      "last_record_type": "",
+      "last_record_status": "EMPTY"
+    },
+    {
+      "crm_lead_id": 49725989,
+      "closed_at": "2026-12-28T18:46:15+03:00",
+      "closed_ts": 1798472775,
+      "source": "САЙТ ТИЛЬДА",
+      "name": "Джамила",
+      "identifier": "79262258901",
+      "guests": "25",
+      "event_type": "Корпоратив",
+      "manager": "Олеся",
+      "reason": "Пропала потребность",
+      "last_comment": "",
+      "last_record": "",
+      "last_record_at": "",
+      "last_record_type": "",
+      "last_record_status": "EMPTY"
     },
     {
       "crm_lead_id": 48673405,
-      "created_at": "2026-09-17T13:14:56+03:00",
-      "created_ts": 1789640096,
+      "closed_at": "2026-12-28T18:45:34+03:00",
+      "closed_ts": 1798472734,
       "source": "Заявки хост",
       "name": "Евгений",
       "identifier": "79775537745",
       "guests": "30",
       "event_type": "Корпоратив",
       "manager": "Олеся",
-      "crm_status": "ЖДУНЫ"
+      "reason": "Пропала потребность",
+      "last_comment": "",
+      "last_record": "",
+      "last_record_at": "",
+      "last_record_type": "",
+      "last_record_status": "EMPTY"
     },
     {
       "crm_lead_id": 48672637,
-      "created_at": "2026-09-17T12:57:21+03:00",
-      "created_ts": 1789639041,
+      "closed_at": "2026-12-28T18:45:10+03:00",
+      "closed_ts": 1798472710,
       "source": "Заявки хост",
       "name": "Дмитрий",
       "identifier": "79852356900",
       "guests": "30",
       "event_type": "Корпоратив",
       "manager": "Олеся",
-      "crm_status": "ЖДУНЫ"
+      "reason": "Пропала потребность",
+      "last_comment": "Не бронируем декабрь",
+      "last_record": "Не бронируем декабрь",
+      "last_record_at": "2026-09-17T12:57:36+03:00",
+      "last_record_type": "entity_direct_message",
+      "last_record_status": "VERIFIED"
     },
     {
       "crm_lead_id": 48423691,
-      "created_at": "2026-09-10T11:46:04+03:00",
-      "created_ts": 1789029964,
+      "closed_at": "2026-12-28T18:44:37+03:00",
+      "closed_ts": 1798472677,
       "source": "MARQUIZ",
       "name": "Анастасия Соколовская",
       "identifier": "79779369625",
       "guests": "25",
       "event_type": "Корпоратив",
       "manager": "Олеся",
-      "crm_status": "ЖДУНЫ"
+      "reason": "Дата занята",
+      "last_comment": "Не бронируем на декабрь",
+      "last_record": "Не бронируем на декабрь",
+      "last_record_at": "2026-09-10T11:46:24+03:00",
+      "last_record_type": "entity_direct_message",
+      "last_record_status": "VERIFIED"
+    },
+    {
+      "crm_lead_id": 50342805,
+      "closed_at": "2026-12-28T18:42:55+03:00",
+      "closed_ts": 1798472575,
+      "source": "Заявки хост",
+      "name": "Ольга",
+      "identifier": "79260287416",
+      "guests": "12",
+      "event_type": "Юбилей",
+      "manager": "Олеся",
+      "reason": "Пропала потребность",
+      "last_comment": "ожидает 21.11",
+      "last_record": "ожидает 21.11",
+      "last_record_at": "2026-11-16T10:16:58+03:00",
+      "last_record_type": "entity_direct_message",
+      "last_record_status": "VERIFIED"
+    },
+    {
+      "crm_lead_id": 50342805,
+      "closed_at": "2026-12-28T18:42:55+03:00",
+      "closed_ts": 1798472575,
+      "source": "Заявки хост",
+      "name": "Ольга",
+      "identifier": "79260287416",
+      "guests": "12",
+      "event_type": "Юбилей",
+      "manager": "Олеся",
+      "reason": "Пропала потребность",
+      "last_comment": "ожидает 21.11",
+      "last_record": "ожидает 21.11",
+      "last_record_at": "2026-11-16T10:16:58+03:00",
+      "last_record_type": "entity_direct_message",
+      "last_record_status": "VERIFIED"
+    },
+    {
+      "crm_lead_id": 50734725,
+      "closed_at": "2026-12-28T18:42:20+03:00",
+      "closed_ts": 1798472540,
+      "source": "Заявки хост",
+      "name": "Елена",
+      "identifier": "79856952485",
+      "guests": "7",
+      "event_type": "Свадьба",
+      "manager": "Олеся",
+      "reason": "Пропала потребность",
+      "last_comment": "",
+      "last_record": "",
+      "last_record_at": "",
+      "last_record_type": "",
+      "last_record_status": "EMPTY"
     },
     {
       "crm_lead_id": 48390611,
-      "created_at": "2026-09-09T12:30:30+03:00",
-      "created_ts": 1788946230,
+      "closed_at": "2026-12-28T18:41:58+03:00",
+      "closed_ts": 1798472518,
       "source": "Заявки хост",
       "name": "Наталья",
       "identifier": "79055411818",
       "guests": "30",
       "event_type": "Юбилей",
       "manager": "Олеся",
-      "crm_status": "ЖДУНЫ"
+      "reason": "Пропала потребность",
+      "last_comment": "Пока не бронируем декабрь",
+      "last_record": "Пока не бронируем декабрь",
+      "last_record_at": "2026-09-09T12:30:46+03:00",
+      "last_record_type": "entity_direct_message",
+      "last_record_status": "VERIFIED"
     },
     {
       "crm_lead_id": 48146791,
-      "created_at": "2026-09-01T16:26:04+03:00",
-      "created_ts": 1788269164,
+      "closed_at": "2026-12-28T18:41:13+03:00",
+      "closed_ts": 1798472473,
       "source": "Заявки хост",
       "name": "Елена",
       "identifier": "79162284727",
       "guests": "23",
       "event_type": "Корпоратив",
       "manager": "Олеся",
-      "crm_status": "ЖДУНЫ"
+      "reason": "Дата занята",
+      "last_comment": "Не бронируем малый зал дл ноября",
+      "last_record": "Не бронируем малый зал дл ноября",
+      "last_record_at": "2026-09-01T16:26:26+03:00",
+      "last_record_type": "entity_direct_message",
+      "last_record_status": "VERIFIED"
     },
     {
       "crm_lead_id": 48145737,
-      "created_at": "2026-09-01T15:58:21+03:00",
-      "created_ts": 1788267501,
+      "closed_at": "2026-12-28T18:40:53+03:00",
+      "closed_ts": 1798472453,
       "source": "Заявки хост",
       "name": "Татьяна",
       "identifier": "79269091677",
       "guests": "30",
       "event_type": "Корпоратив",
       "manager": "Олеся",
-      "crm_status": "ЖДУНЫ"
+      "reason": "Дата занята",
+      "last_comment": "Не бронируем зал до ноября",
+      "last_record": "Не бронируем зал до ноября",
+      "last_record_at": "2026-09-01T15:58:52+03:00",
+      "last_record_type": "entity_direct_message",
+      "last_record_status": "VERIFIED"
+    },
+    {
+      "crm_lead_id": 50805624,
+      "closed_at": "2026-12-28T18:40:26+03:00",
+      "closed_ts": 1798472426,
+      "source": "Заявки хост",
+      "name": "",
+      "identifier": "79265372754",
+      "guests": "25",
+      "event_type": "Корпоратив",
+      "manager": "Олеся",
+      "reason": "Дата занята",
+      "last_comment": "Без депозита хотят прийти и посидеть. Договорились созвониться ближе к дате",
+      "last_record": "Без депозита хотят прийти и посидеть. Договорились созвониться ближе к дате",
+      "last_record_at": "2026-12-02T21:09:41+03:00",
+      "last_record_type": "entity_direct_message",
+      "last_record_status": "VERIFIED"
+    },
+    {
+      "crm_lead_id": 50894597,
+      "closed_at": "2026-12-28T18:39:50+03:00",
+      "closed_ts": 1798472390,
+      "source": "Заявки хост",
+      "name": "17:00. Ресторан.кафе. Юлия",
+      "identifier": "79263854778",
+      "guests": "5",
+      "event_type": "unknown",
+      "manager": "Олеся",
+      "reason": "Пропала потребность",
+      "last_comment": "Будет звонить за два дня",
+      "last_record": "Будет звонить за два дня",
+      "last_record_at": "2026-12-06T23:07:46+03:00",
+      "last_record_type": "entity_direct_message",
+      "last_record_status": "VERIFIED"
     },
     {
       "crm_lead_id": 47351833,
-      "created_at": "2026-08-10T10:50:30+03:00",
-      "created_ts": 1786348230,
+      "closed_at": "2026-12-28T18:39:26+03:00",
+      "closed_ts": 1798472366,
       "source": "САЙТ ТИЛЬДА",
       "name": "Евгений",
       "identifier": "79175140318",
       "guests": "20",
       "event_type": "Свадьба",
       "manager": "Олеся",
-      "crm_status": "ЖДУНЫ"
-    }
-  ],
-  "closed_not_realized": [
+      "reason": "Пропала потребность",
+      "last_comment": "связь повторно в ноябре, когда откроем продажу малого зала на декабрь",
+      "last_record": "связь повторно в ноябре, когда откроем продажу малого зала на декабрь",
+      "last_record_at": "2026-08-28T09:39:57+03:00",
+      "last_record_type": "entity_direct_message",
+      "last_record_status": "VERIFIED"
+    },
+    {
+      "crm_lead_id": 48646031,
+      "closed_at": "2026-12-28T17:10:18+03:00",
+      "closed_ts": 1798467018,
+      "source": "САЙТ ТИЛЬДА",
+      "name": "Александрина",
+      "identifier": "79683672005",
+      "guests": "22",
+      "event_type": "Свадьба",
+      "manager": "Максим",
+      "reason": "Нет обратной связи",
+      "last_comment": "нл",
+      "last_record": "нл",
+      "last_record_at": "2026-09-21T14:59:52+03:00",
+      "last_record_type": "entity_direct_message",
+      "last_record_status": "VERIFIED"
+    },
+    {
+      "crm_lead_id": 48596545,
+      "closed_at": "2026-12-28T17:09:57+03:00",
+      "closed_ts": 1798466997,
+      "source": "Заявки хост",
+      "name": "Герман",
+      "identifier": "79263304401",
+      "guests": "30",
+      "event_type": "Юбилей",
+      "manager": "Максим",
+      "reason": "Выбрали других",
+      "last_comment": "еще взял сумму ОЗ",
+      "last_record": "еще взял сумму ОЗ",
+      "last_record_at": "2026-09-16T13:59:19+03:00",
+      "last_record_type": "entity_direct_message",
+      "last_record_status": "VERIFIED"
+    },
+    {
+      "crm_lead_id": 50879389,
+      "closed_at": "2026-12-28T17:08:37+03:00",
+      "closed_ts": 1798466917,
+      "source": "Заявки хост",
+      "name": "",
+      "identifier": "79255186343",
+      "guests": "100",
+      "event_type": "Выпускной",
+      "manager": "Максим",
+      "reason": "Выбрали других",
+      "last_comment": "Max",
+      "last_record": "Max",
+      "last_record_at": "2026-12-07T09:24:19+03:00",
+      "last_record_type": "entity_direct_message",
+      "last_record_status": "VERIFIED"
+    },
     {
       "crm_lead_id": 51308037,
       "closed_at": "2026-12-28T15:21:10+03:00",
@@ -4502,44 +5026,10 @@
       "last_record_at": "",
       "last_record_type": "",
       "last_record_status": "EMPTY"
-    },
-    {
-      "crm_lead_id": 51307479,
-      "closed_at": "2026-12-24T20:14:20+03:00",
-      "closed_ts": 1798132460,
-      "source": "САЙТ ТИЛЬДА",
-      "name": "Сергей",
-      "identifier": "79851721239",
-      "guests": "12",
-      "event_type": "unknown",
-      "manager": "Максим",
-      "reason": "Не указана",
-      "last_comment": "",
-      "last_record": "",
-      "last_record_at": "",
-      "last_record_type": "",
-      "last_record_status": "EMPTY"
-    },
-    {
-      "crm_lead_id": 51306003,
-      "closed_at": "2026-12-24T18:45:32+03:00",
-      "closed_ts": 1798127132,
-      "source": "САЙТ ТИЛЬДА",
-      "name": "алекс",
-      "identifier": "79193282676",
-      "guests": "100",
-      "event_type": "Корпоратив",
-      "manager": "Максим",
-      "reason": "Спам",
-      "last_comment": "Номер в сети не зарегистрирован",
-      "last_record": "Номер в сети не зарегистрирован",
-      "last_record_at": "2026-12-24T18:45:45+03:00",
-      "last_record_type": "entity_direct_message",
-      "last_record_status": "VERIFIED"
     }
   ],
   "closed_not_realized_summary": {
-    "total": 8,
+    "total": 58,
     "days": 5
   },
   "outcomes": [
@@ -4621,6 +5111,13 @@
       "reason": "Спам"
     },
     {
+      "date": "2026-12-22",
+      "ts": "2026-12-22T11:24:11+03:00",
+      "manager": "Олеся",
+      "result": "LOST",
+      "reason": "Слишком дорого"
+    },
+    {
       "date": "2026-12-21",
       "ts": "2026-12-21T17:31:14+03:00",
       "manager": "Максим",
@@ -4673,6 +5170,13 @@
       "date": "2026-12-19",
       "ts": "2026-12-19T11:38:38+03:00",
       "manager": "Максим",
+      "result": "LOST",
+      "reason": "Выбрали других"
+    },
+    {
+      "date": "2026-12-18",
+      "ts": "2026-12-18T15:13:27+03:00",
+      "manager": "Олеся",
       "result": "LOST",
       "reason": "Выбрали других"
     },
@@ -4741,6 +5245,13 @@
     },
     {
       "date": "2026-12-15",
+      "ts": "2026-12-15T17:17:41+03:00",
+      "manager": "Олеся",
+      "result": "LOST",
+      "reason": "Нет обратной связи"
+    },
+    {
+      "date": "2026-12-15",
       "ts": "2026-12-15T16:38:26+03:00",
       "manager": "Олеся",
       "result": "LOST",
@@ -4755,10 +5266,24 @@
     },
     {
       "date": "2026-12-15",
+      "ts": "2026-12-15T13:26:48+03:00",
+      "manager": "Олеся",
+      "result": "LOST",
+      "reason": "Нет обратной связи"
+    },
+    {
+      "date": "2026-12-15",
       "ts": "2026-12-15T12:31:02+03:00",
       "manager": "Олеся",
       "result": "LOST",
       "reason": "Пропала потребность"
+    },
+    {
+      "date": "2026-12-14",
+      "ts": "2026-12-14T17:24:47+03:00",
+      "manager": "Олеся",
+      "result": "LOST",
+      "reason": "Нет обратной связи"
     },
     {
       "date": "2026-12-14",
@@ -4836,6 +5361,13 @@
       "manager": "Олеся",
       "result": "LOST",
       "reason": "Дата занята"
+    },
+    {
+      "date": "2026-12-10",
+      "ts": "2026-12-10T10:52:54+03:00",
+      "manager": "Олеся",
+      "result": "LOST",
+      "reason": "Выбрали других"
     },
     {
       "date": "2026-12-09",
@@ -4922,6 +5454,20 @@
       "reason": "Дата занята"
     },
     {
+      "date": "2026-12-06",
+      "ts": "2026-12-06T12:44:09+03:00",
+      "manager": "Олеся",
+      "result": "LOST",
+      "reason": "Пропала потребность"
+    },
+    {
+      "date": "2026-12-05",
+      "ts": "2026-12-05T20:43:03+03:00",
+      "manager": "Максим",
+      "result": "LOST",
+      "reason": "Выбрали других"
+    },
+    {
       "date": "2026-12-05",
       "ts": "2026-12-05T14:59:58+03:00",
       "manager": "Максим",
@@ -4993,10 +5539,31 @@
     },
     {
       "date": "2026-12-02",
+      "ts": "2026-12-02T13:12:53+03:00",
+      "manager": "Олеся",
+      "result": "LOST",
+      "reason": "Дата занята"
+    },
+    {
+      "date": "2026-12-02",
+      "ts": "2026-12-02T12:05:32+03:00",
+      "manager": "Олеся",
+      "result": "SUCCESS",
+      "reason": ""
+    },
+    {
+      "date": "2026-12-02",
       "ts": "2026-12-02T11:48:48+03:00",
       "manager": "Олеся",
       "result": "LOST",
       "reason": "Не устроили условия"
+    },
+    {
+      "date": "2026-12-01",
+      "ts": "2026-12-01T20:16:15+03:00",
+      "manager": "Максим",
+      "result": "LOST",
+      "reason": "Нет обратной связи"
     },
     {
       "date": "2026-12-01",
@@ -5046,6 +5613,13 @@
       "manager": "Максим",
       "result": "LOST",
       "reason": "Дата занята"
+    },
+    {
+      "date": "2026-11-29",
+      "ts": "2026-11-29T14:34:40+03:00",
+      "manager": "Олеся",
+      "result": "LOST",
+      "reason": "Пропала потребность"
     },
     {
       "date": "2026-11-28",
@@ -5137,6 +5711,13 @@
       "manager": "Максим",
       "result": "LOST",
       "reason": "Дата занята"
+    },
+    {
+      "date": "2026-11-26",
+      "ts": "2026-11-26T14:37:14+03:00",
+      "manager": "Максим",
+      "result": "LOST",
+      "reason": "Нет обратной связи"
     },
     {
       "date": "2026-11-26",
@@ -5294,10 +5875,24 @@
     },
     {
       "date": "2026-11-20",
+      "ts": "2026-11-20T13:12:03+03:00",
+      "manager": "Олеся",
+      "result": "LOST",
+      "reason": "Нет обратной связи"
+    },
+    {
+      "date": "2026-11-20",
       "ts": "2026-11-20T12:29:08+03:00",
       "manager": "Олеся",
       "result": "LOST",
       "reason": "Не указана"
+    },
+    {
+      "date": "2026-11-20",
+      "ts": "2026-11-20T12:07:21+03:00",
+      "manager": "Олеся",
+      "result": "SUCCESS",
+      "reason": ""
     },
     {
       "date": "2026-11-19",
@@ -5413,6 +6008,13 @@
     },
     {
       "date": "2026-11-17",
+      "ts": "2026-11-17T14:23:11+03:00",
+      "manager": "Олеся",
+      "result": "SUCCESS",
+      "reason": ""
+    },
+    {
+      "date": "2026-11-17",
       "ts": "2026-11-17T13:57:17+03:00",
       "manager": "Олеся",
       "result": "LOST",
@@ -5445,6 +6047,13 @@
       "manager": "Олеся",
       "result": "LOST",
       "reason": "Пропала потребность"
+    },
+    {
+      "date": "2026-11-17",
+      "ts": "2026-11-17T11:45:32+03:00",
+      "manager": "Олеся",
+      "result": "SUCCESS",
+      "reason": ""
     },
     {
       "date": "2026-11-16",
@@ -5525,10 +6134,24 @@
     },
     {
       "date": "2026-11-13",
+      "ts": "2026-11-13T16:07:27+03:00",
+      "manager": "Олеся",
+      "result": "LOST",
+      "reason": "Выбрали других"
+    },
+    {
+      "date": "2026-11-13",
       "ts": "2026-11-13T15:49:39+03:00",
       "manager": "Олеся",
       "result": "LOST",
       "reason": "Дата занята"
+    },
+    {
+      "date": "2026-11-13",
+      "ts": "2026-11-13T15:47:57+03:00",
+      "manager": "Олеся",
+      "result": "LOST",
+      "reason": "Пропала потребность"
     },
     {
       "date": "2026-11-13",
@@ -5539,10 +6162,38 @@
     },
     {
       "date": "2026-11-12",
+      "ts": "2026-11-12T19:36:30+03:00",
+      "manager": "Олеся",
+      "result": "SUCCESS",
+      "reason": ""
+    },
+    {
+      "date": "2026-11-12",
+      "ts": "2026-11-12T17:29:43+03:00",
+      "manager": "Олеся",
+      "result": "LOST",
+      "reason": "Пропала потребность"
+    },
+    {
+      "date": "2026-11-12",
+      "ts": "2026-11-12T16:04:28+03:00",
+      "manager": "Олеся",
+      "result": "SUCCESS",
+      "reason": ""
+    },
+    {
+      "date": "2026-11-12",
       "ts": "2026-11-12T15:43:24+03:00",
       "manager": "Олеся",
       "result": "LOST",
       "reason": "Выбрали других"
+    },
+    {
+      "date": "2026-11-12",
+      "ts": "2026-11-12T13:41:21+03:00",
+      "manager": "Олеся",
+      "result": "LOST",
+      "reason": "Пропала потребность"
     },
     {
       "date": "2026-11-12",
@@ -5728,6 +6379,13 @@
     },
     {
       "date": "2026-11-09",
+      "ts": "2026-11-09T18:12:46+03:00",
+      "manager": "Олеся",
+      "result": "LOST",
+      "reason": "Выбрали других"
+    },
+    {
+      "date": "2026-11-09",
       "ts": "2026-11-09T15:22:45+03:00",
       "manager": "Олеся",
       "result": "LOST",
@@ -5847,6 +6505,13 @@
     },
     {
       "date": "2026-11-05",
+      "ts": "2026-11-05T14:12:09+03:00",
+      "manager": "Олеся",
+      "result": "SUCCESS",
+      "reason": ""
+    },
+    {
+      "date": "2026-11-05",
       "ts": "2026-11-05T13:32:32+03:00",
       "manager": "Олеся",
       "result": "LOST",
@@ -5858,6 +6523,13 @@
       "manager": "Олеся",
       "result": "LOST",
       "reason": "Не устроили условия"
+    },
+    {
+      "date": "2026-11-05",
+      "ts": "2026-11-05T13:18:54+03:00",
+      "manager": "Олеся",
+      "result": "SUCCESS",
+      "reason": ""
     },
     {
       "date": "2026-11-05",
@@ -5896,6 +6568,13 @@
     },
     {
       "date": "2026-11-04",
+      "ts": "2026-11-04T13:38:30+03:00",
+      "manager": "Олеся",
+      "result": "LOST",
+      "reason": "Слишком дорого"
+    },
+    {
+      "date": "2026-11-04",
       "ts": "2026-11-04T11:59:27+03:00",
       "manager": "Олеся",
       "result": "LOST",
@@ -5921,6 +6600,13 @@
       "manager": "Максим",
       "result": "LOST",
       "reason": "Дата занята"
+    },
+    {
+      "date": "2026-11-03",
+      "ts": "2026-11-03T14:00:11+03:00",
+      "manager": "Олеся",
+      "result": "LOST",
+      "reason": "Выбрали других"
     },
     {
       "date": "2026-11-03",
@@ -5973,10 +6659,24 @@
     },
     {
       "date": "2026-11-02",
+      "ts": "2026-11-02T11:47:52+03:00",
+      "manager": "Олеся",
+      "result": "LOST",
+      "reason": "Спам"
+    },
+    {
+      "date": "2026-11-02",
       "ts": "2026-11-02T11:38:20+03:00",
       "manager": "Олеся",
       "result": "LOST",
       "reason": "Дата занята"
+    },
+    {
+      "date": "2026-11-02",
+      "ts": "2026-11-02T10:41:31+03:00",
+      "manager": "Олеся",
+      "result": "LOST",
+      "reason": "Выбрали других"
     },
     {
       "date": "2026-11-01",
@@ -6253,6 +6953,13 @@
     },
     {
       "date": "2026-10-27",
+      "ts": "2026-10-27T18:53:25+03:00",
+      "manager": "Олеся",
+      "result": "LOST",
+      "reason": "Выбрали других"
+    },
+    {
+      "date": "2026-10-27",
       "ts": "2026-10-27T18:26:04+03:00",
       "manager": "Олеся",
       "result": "LOST",
@@ -6320,6 +7027,13 @@
       "manager": "Олеся",
       "result": "LOST",
       "reason": "Нет обратной связи"
+    },
+    {
+      "date": "2026-10-27",
+      "ts": "2026-10-27T11:38:13+03:00",
+      "manager": "Олеся",
+      "result": "SUCCESS",
+      "reason": ""
     },
     {
       "date": "2026-10-26",
@@ -6449,7 +7163,28 @@
     },
     {
       "date": "2026-10-23",
+      "ts": "2026-10-23T12:27:03+03:00",
+      "manager": "Олеся",
+      "result": "LOST",
+      "reason": "Пропала потребность"
+    },
+    {
+      "date": "2026-10-23",
       "ts": "2026-10-23T12:05:41+03:00",
+      "manager": "Олеся",
+      "result": "LOST",
+      "reason": "Не устроили условия"
+    },
+    {
+      "date": "2026-10-23",
+      "ts": "2026-10-23T11:57:19+03:00",
+      "manager": "Олеся",
+      "result": "LOST",
+      "reason": "Выбрали других"
+    },
+    {
+      "date": "2026-10-23",
+      "ts": "2026-10-23T11:28:39+03:00",
       "manager": "Олеся",
       "result": "LOST",
       "reason": "Не устроили условия"
@@ -6701,6 +7436,13 @@
     },
     {
       "date": "2026-10-20",
+      "ts": "2026-10-20T12:27:15+03:00",
+      "manager": "Олеся",
+      "result": "LOST",
+      "reason": "Пропала потребность"
+    },
+    {
+      "date": "2026-10-20",
       "ts": "2026-10-20T12:24:35+03:00",
       "manager": "Олеся",
       "result": "LOST",
@@ -6761,6 +7503,13 @@
       "manager": "Олеся",
       "result": "LOST",
       "reason": "Не устроили условия"
+    },
+    {
+      "date": "2026-10-19",
+      "ts": "2026-10-19T12:17:14+03:00",
+      "manager": "Олеся",
+      "result": "LOST",
+      "reason": "Дата занята"
     },
     {
       "date": "2026-10-19",
@@ -7352,6 +8101,13 @@
     },
     {
       "date": "2026-10-07",
+      "ts": "2026-10-07T16:30:22+03:00",
+      "manager": "Олеся",
+      "result": "LOST",
+      "reason": "Выбрали других"
+    },
+    {
+      "date": "2026-10-07",
       "ts": "2026-10-07T16:15:54+03:00",
       "manager": "Олеся",
       "result": "LOST",
@@ -7575,6 +8331,13 @@
       "reason": "Не устроили условия"
     },
     {
+      "date": "2026-10-04",
+      "ts": "2026-10-04T13:25:08+03:00",
+      "manager": "Олеся",
+      "result": "LOST",
+      "reason": "Пропала потребность"
+    },
+    {
       "date": "2026-10-03",
       "ts": "2026-10-03T11:00:48+03:00",
       "manager": "Олеся",
@@ -7793,6 +8556,13 @@
     },
     {
       "date": "2026-09-29",
+      "ts": "2026-09-29T12:26:57+03:00",
+      "manager": "Олеся",
+      "result": "LOST",
+      "reason": "Нет обратной связи"
+    },
+    {
+      "date": "2026-09-29",
       "ts": "2026-09-29T11:20:50+03:00",
       "manager": "Олеся",
       "result": "LOST",
@@ -7918,6 +8688,13 @@
       "reason": "Нет обратной связи"
     },
     {
+      "date": "2026-09-27",
+      "ts": "2026-09-27T11:04:59+03:00",
+      "manager": "Олеся",
+      "result": "LOST",
+      "reason": "Выбрали других"
+    },
+    {
       "date": "2026-09-26",
       "ts": "2026-09-26T20:25:30+03:00",
       "manager": "Олеся",
@@ -7934,6 +8711,20 @@
     {
       "date": "2026-09-26",
       "ts": "2026-09-26T15:32:04+03:00",
+      "manager": "Олеся",
+      "result": "LOST",
+      "reason": "Выбрали других"
+    },
+    {
+      "date": "2026-09-26",
+      "ts": "2026-09-26T15:04:35+03:00",
+      "manager": "Олеся",
+      "result": "LOST",
+      "reason": "Не указана"
+    },
+    {
+      "date": "2026-09-26",
+      "ts": "2026-09-26T15:02:09+03:00",
       "manager": "Олеся",
       "result": "LOST",
       "reason": "Выбрали других"
@@ -8325,6 +9116,13 @@
     },
     {
       "date": "2026-09-18",
+      "ts": "2026-09-18T12:52:42+03:00",
+      "manager": "Олеся",
+      "result": "LOST",
+      "reason": "Пропала потребность"
+    },
+    {
+      "date": "2026-09-18",
       "ts": "2026-09-18T12:37:54+03:00",
       "manager": "Олеся",
       "result": "LOST",
@@ -8353,6 +9151,13 @@
     },
     {
       "date": "2026-09-17",
+      "ts": "2026-09-17T20:19:41+03:00",
+      "manager": "Олеся",
+      "result": "LOST",
+      "reason": "Нет обратной связи"
+    },
+    {
+      "date": "2026-09-17",
       "ts": "2026-09-17T16:30:54+03:00",
       "manager": "Олеся",
       "result": "LOST",
@@ -8374,10 +9179,24 @@
     },
     {
       "date": "2026-09-17",
+      "ts": "2026-09-17T14:11:49+03:00",
+      "manager": "Олеся",
+      "result": "LOST",
+      "reason": "Пропала потребность"
+    },
+    {
+      "date": "2026-09-17",
       "ts": "2026-09-17T12:53:48+03:00",
       "manager": "Олеся",
       "result": "LOST",
       "reason": "Не устроили условия"
+    },
+    {
+      "date": "2026-09-17",
+      "ts": "2026-09-17T12:24:55+03:00",
+      "manager": "Олеся",
+      "result": "LOST",
+      "reason": "Дата занята"
     },
     {
       "date": "2026-09-17",
@@ -8389,6 +9208,20 @@
     {
       "date": "2026-09-17",
       "ts": "2026-09-17T11:18:06+03:00",
+      "manager": "Олеся",
+      "result": "LOST",
+      "reason": "Пропала потребность"
+    },
+    {
+      "date": "2026-09-17",
+      "ts": "2026-09-17T11:14:41+03:00",
+      "manager": "Олеся",
+      "result": "LOST",
+      "reason": "Пропала потребность"
+    },
+    {
+      "date": "2026-09-17",
+      "ts": "2026-09-17T10:30:01+03:00",
       "manager": "Олеся",
       "result": "LOST",
       "reason": "Пропала потребность"
@@ -8434,6 +9267,13 @@
       "manager": "Максим",
       "result": "LOST",
       "reason": "Не указана"
+    },
+    {
+      "date": "2026-09-16",
+      "ts": "2026-09-16T14:23:09+03:00",
+      "manager": "Максим",
+      "result": "LOST",
+      "reason": "Нет обратной связи"
     },
     {
       "date": "2026-09-16",
@@ -8507,6 +9347,13 @@
     },
     {
       "date": "2026-09-15",
+      "ts": "2026-09-15T17:07:23+03:00",
+      "manager": "Максим",
+      "result": "SUCCESS",
+      "reason": ""
+    },
+    {
+      "date": "2026-09-15",
       "ts": "2026-09-15T16:51:17+03:00",
       "manager": "Максим",
       "result": "LOST",
@@ -8546,6 +9393,13 @@
       "manager": "Максим",
       "result": "LOST",
       "reason": "Не устроили условия"
+    },
+    {
+      "date": "2026-09-15",
+      "ts": "2026-09-15T14:28:30+03:00",
+      "manager": "Максим",
+      "result": "LOST",
+      "reason": "Выбрали других"
     },
     {
       "date": "2026-09-15",
@@ -8672,6 +9526,13 @@
       "manager": "Олеся",
       "result": "LOST",
       "reason": "Дата занята"
+    },
+    {
+      "date": "2026-09-14",
+      "ts": "2026-09-14T13:12:58+03:00",
+      "manager": "Олеся",
+      "result": "LOST",
+      "reason": "Выбрали других"
     },
     {
       "date": "2026-09-14",
@@ -8836,6 +9697,13 @@
     },
     {
       "date": "2026-09-10",
+      "ts": "2026-09-10T13:26:58+03:00",
+      "manager": "Олеся",
+      "result": "LOST",
+      "reason": "Нет обратной связи"
+    },
+    {
+      "date": "2026-09-10",
       "ts": "2026-09-10T13:22:31+03:00",
       "manager": "Олеся",
       "result": "LOST",
@@ -8899,6 +9767,13 @@
     },
     {
       "date": "2026-09-09",
+      "ts": "2026-09-09T14:26:42+03:00",
+      "manager": "Олеся",
+      "result": "LOST",
+      "reason": "Дата занята"
+    },
+    {
+      "date": "2026-09-09",
       "ts": "2026-09-09T13:36:57+03:00",
       "manager": "Олеся",
       "result": "LOST",
@@ -8917,6 +9792,20 @@
       "manager": "Олеся",
       "result": "LOST",
       "reason": "Не указана"
+    },
+    {
+      "date": "2026-09-09",
+      "ts": "2026-09-09T12:24:18+03:00",
+      "manager": "Олеся",
+      "result": "LOST",
+      "reason": "Пропала потребность"
+    },
+    {
+      "date": "2026-09-09",
+      "ts": "2026-09-09T12:16:01+03:00",
+      "manager": "Олеся",
+      "result": "LOST",
+      "reason": "Пропала потребность"
     },
     {
       "date": "2026-09-08",
@@ -9186,6 +10075,13 @@
     },
     {
       "date": "2026-09-02",
+      "ts": "2026-09-02T21:22:01+03:00",
+      "manager": "Олеся",
+      "result": "SUCCESS",
+      "reason": ""
+    },
+    {
+      "date": "2026-09-02",
       "ts": "2026-09-02T18:30:30+03:00",
       "manager": "Олеся",
       "result": "LOST",
@@ -9204,6 +10100,13 @@
       "manager": "Олеся",
       "result": "LOST",
       "reason": "Дата занята"
+    },
+    {
+      "date": "2026-09-02",
+      "ts": "2026-09-02T16:21:41+03:00",
+      "manager": "Олеся",
+      "result": "LOST",
+      "reason": "Нет обратной связи"
     },
     {
       "date": "2026-09-02",
@@ -9277,6 +10180,13 @@
     },
     {
       "date": "2026-09-01",
+      "ts": "2026-09-01T15:08:33+03:00",
+      "manager": "Олеся",
+      "result": "LOST",
+      "reason": "Дата занята"
+    },
+    {
+      "date": "2026-09-01",
       "ts": "2026-09-01T14:31:25+03:00",
       "manager": "Олеся",
       "result": "LOST",
@@ -9298,7 +10208,21 @@
     },
     {
       "date": "2026-09-01",
+      "ts": "2026-09-01T13:38:44+03:00",
+      "manager": "Олеся",
+      "result": "LOST",
+      "reason": "Дата занята"
+    },
+    {
+      "date": "2026-09-01",
       "ts": "2026-09-01T13:22:58+03:00",
+      "manager": "Олеся",
+      "result": "LOST",
+      "reason": "Выбрали других"
+    },
+    {
+      "date": "2026-09-01",
+      "ts": "2026-09-01T13:22:14+03:00",
       "manager": "Олеся",
       "result": "LOST",
       "reason": "Выбрали других"
@@ -10422,6 +11346,13 @@
       "manager": "Олеся",
       "result": "SUCCESS",
       "reason": ""
+    },
+    {
+      "date": "2026-08-09",
+      "ts": "2026-08-09T11:12:43+03:00",
+      "manager": "Олеся",
+      "result": "LOST",
+      "reason": "Пропала потребность"
     },
     {
       "date": "2026-08-08",
@@ -12091,8 +13022,15 @@
         "79927038": 1
       },
       "2026-12-28": {
-        "143": 3,
-        "88382034": 8
+        "142": 11,
+        "143": 52,
+        "79927042": 2,
+        "80331318": 2,
+        "84995274": 3,
+        "88382034": 16
+      },
+      "2026-12-29": {
+        "79927038": 1
       }
     },
     "pipeline_id": 10081590,
@@ -12174,8 +13112,8 @@
         "sort": 11000
       }
     ],
-    "today": "2026-12-28",
-    "total_movements": 194,
+    "today": "2026-12-29",
+    "total_movements": 270,
     "weeks": [
       {
         "dates": [

@@ -3,7 +3,7 @@
   "by_manager": {
     "no_manager_reaction": 1060,
     "Максим": 152,
-    "Олеся": 129
+    "Олеся": 130
   },
   "by_source": {
     "MARQUIZ": 52,
@@ -12,7 +12,7 @@
     "ЗАЯВКА ПОЧТА": 23,
     "Заявка с ТГ": 51,
     "Заявка сайт": 3,
-    "Заявки хост": 762,
+    "Заявки хост": 763,
     "Ресторанный рейтинг": 1,
     "С улицы": 4,
     "САЙТ ТИЛЬДА": 361,
@@ -20,8 +20,8 @@
     "ТоМесто": 2
   },
   "event_types": {
-    "unknown": 162,
-    "Бизнес мероприятие": 68,
+    "unknown": 161,
+    "Бизнес мероприятие": 69,
     "Выпускной": 20,
     "ДР": 2,
     "Деловое мероприятие": 1,
@@ -29,7 +29,7 @@
     "Конференция": 1,
     "Корпоратив": 485,
     "Поминки": 2,
-    "Свадьба": 367,
+    "Свадьба": 368,
     "Съёмки": 3,
     "Юбилей": 221
   },
@@ -39,10 +39,28 @@
     "151+": 45,
     "21-50": 387,
     "51-100": 221,
-    "unknown": 251
+    "unknown": 252
   },
-  "late_crm": 226,
+  "late_crm": 227,
   "latest_leads": [
+    {
+      "created_at": "2026-12-28T17:48:06+03:00",
+      "crm_entity_id": 51380377,
+      "crm_entity_type": "lead",
+      "crm_found": true,
+      "event_date": "",
+      "event_type": "Бизнес мероприятие",
+      "guests_count": null,
+      "identifier": "7********70",
+      "identifier_type": "phone",
+      "lead_id": "e8b6dd4f4ea1f3c3",
+      "manager": "",
+      "manager_username": "",
+      "name": "Мастер",
+      "source": "Заявки хост",
+      "status": "OK",
+      "violations": []
+    },
     {
       "created_at": "2026-12-28T14:50:50+03:00",
       "crm_entity_id": 51375943,
@@ -63,21 +81,23 @@
     },
     {
       "created_at": "2026-12-27T23:16:05+03:00",
-      "crm_entity_id": null,
-      "crm_entity_type": null,
-      "crm_found": false,
+      "crm_entity_id": 51385043,
+      "crm_entity_type": "lead",
+      "crm_found": true,
       "event_date": "2027-08-20",
-      "event_type": "",
+      "event_type": "Свадьба",
       "guests_count": 20,
       "identifier": "7********41",
       "identifier_type": "phone",
       "lead_id": "50c899d9ba0139ce",
-      "manager": "",
-      "manager_username": "",
+      "manager": "Олеся",
+      "manager_username": "Olesyagozhina",
       "name": "Наталья",
       "source": "САЙТ ТИЛЬДА",
-      "status": "PENDING",
-      "violations": []
+      "status": "LATE_CRM",
+      "violations": [
+        "LATE_CRM"
+      ]
     },
     {
       "created_at": "2026-12-26T17:07:12+03:00",
@@ -396,29 +416,11 @@
       "source": "САЙТ ТИЛЬДА",
       "status": "OK",
       "violations": []
-    },
-    {
-      "created_at": "2026-12-23T14:09:45+03:00",
-      "crm_entity_id": 51288969,
-      "crm_entity_type": "lead",
-      "crm_found": true,
-      "event_date": "",
-      "event_type": "Корпоратив",
-      "guests_count": 80,
-      "identifier": "@andreyborovoy_fc",
-      "identifier_type": "telegram_username",
-      "lead_id": "a8c1d07bfeff68e1",
-      "manager": "",
-      "manager_username": "",
-      "name": "",
-      "source": "ЗАЯВКА ПОЧТА",
-      "status": "OK",
-      "violations": []
     }
   ],
-  "needs_review": 164,
+  "needs_review": 165,
   "no_reaction": 0,
-  "ok": 1045,
-  "total_leads": 1341,
-  "updated_at": "2026-12-28T15:25:41+03:00"
+  "ok": 1046,
+  "total_leads": 1342,
+  "updated_at": "2026-12-29T09:14:43+03:00"
 }
