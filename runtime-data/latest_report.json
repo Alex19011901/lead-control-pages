@@ -1,7 +1,7 @@
 {
   "alarm_no_crm": 2,
   "by_manager": {
-    "no_manager_reaction": 1060,
+    "no_manager_reaction": 1062,
     "Максим": 152,
     "Олеся": 130
   },
@@ -12,7 +12,7 @@
     "ЗАЯВКА ПОЧТА": 23,
     "Заявка с ТГ": 51,
     "Заявка сайт": 3,
-    "Заявки хост": 763,
+    "Заявки хост": 765,
     "Ресторанный рейтинг": 1,
     "С улицы": 4,
     "САЙТ ТИЛЬДА": 361,
@@ -29,7 +29,7 @@
     "Конференция": 1,
     "Корпоратив": 485,
     "Поминки": 2,
-    "Свадьба": 368,
+    "Свадьба": 370,
     "Съёмки": 3,
     "Юбилей": 221
   },
@@ -37,12 +37,48 @@
     "1-20": 352,
     "101-150": 85,
     "151+": 45,
-    "21-50": 387,
+    "21-50": 389,
     "51-100": 221,
     "unknown": 252
   },
   "late_crm": 227,
   "latest_leads": [
+    {
+      "created_at": "2026-12-29T16:04:24+03:00",
+      "crm_entity_id": 51398843,
+      "crm_entity_type": "lead",
+      "crm_found": true,
+      "event_date": "2026-05-15",
+      "event_type": "Свадьба",
+      "guests_count": 25,
+      "identifier": "7********84",
+      "identifier_type": "phone",
+      "lead_id": "0cae3834343d19c2",
+      "manager": "",
+      "manager_username": "",
+      "name": "Варвара",
+      "source": "Заявки хост",
+      "status": "OK",
+      "violations": []
+    },
+    {
+      "created_at": "2026-12-29T12:42:41+03:00",
+      "crm_entity_id": 51393785,
+      "crm_entity_type": "lead",
+      "crm_found": true,
+      "event_date": "2026-09-04",
+      "event_type": "Свадьба",
+      "guests_count": 40,
+      "identifier": "7********50",
+      "identifier_type": "phone",
+      "lead_id": "7439b039a6814373",
+      "manager": "",
+      "manager_username": "",
+      "name": "Андрей",
+      "source": "Заявки хост",
+      "status": "OK",
+      "violations": []
+    },
     {
       "created_at": "2026-12-28T17:48:06+03:00",
       "crm_entity_id": 51380377,
@@ -380,47 +416,11 @@
       "source": "Заявки хост",
       "status": "OK",
       "violations": []
-    },
-    {
-      "created_at": "2026-12-23T15:51:38+03:00",
-      "crm_entity_id": 51288919,
-      "crm_entity_type": "lead",
-      "crm_found": true,
-      "event_date": "2026-12-27",
-      "event_type": "",
-      "guests_count": 45,
-      "identifier": "7********10",
-      "identifier_type": "phone",
-      "lead_id": "c5200a061a9f02e1",
-      "manager": "Олеся",
-      "manager_username": "Olesyagozhina",
-      "name": "Фёдоров Сергей Владимирович",
-      "source": "САЙТ ТИЛЬДА",
-      "status": "OK",
-      "violations": []
-    },
-    {
-      "created_at": "2026-12-23T15:50:46+03:00",
-      "crm_entity_id": 51288935,
-      "crm_entity_type": "lead",
-      "crm_found": true,
-      "event_date": "2026-12-29",
-      "event_type": "Корпоратив",
-      "guests_count": 30,
-      "identifier": "7********83",
-      "identifier_type": "phone",
-      "lead_id": "40e9410aa6ed505f",
-      "manager": "Олеся",
-      "manager_username": "Olesyagozhina",
-      "name": "Бугуевский Сергей Олегович",
-      "source": "САЙТ ТИЛЬДА",
-      "status": "OK",
-      "violations": []
     }
   ],
   "needs_review": 165,
   "no_reaction": 0,
-  "ok": 1046,
-  "total_leads": 1342,
-  "updated_at": "2026-12-29T09:14:43+03:00"
+  "ok": 1048,
+  "total_leads": 1344,
+  "updated_at": "2026-12-30T09:06:45+03:00"
 }
