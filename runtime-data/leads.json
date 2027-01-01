@@ -46965,19 +46965,36 @@
       "channel": "TELEGRAM",
       "crm": {
         "ambiguity_count": 0,
-        "created_at": null,
-        "entity_id": null,
-        "entity_type": null,
+        "created_at": 1798697116,
+        "entity_id": 51420473,
+        "entity_type": "lead",
         "event_type": null,
-        "found": false,
-        "responsible_user_id": null,
-        "responsible_user_name": null,
-        "updated_at": null
+        "found": true,
+        "responsible_user_id": 13009530,
+        "responsible_user_name": "Олеся",
+        "updated_at": 1798704982
       },
-      "crm_created_at": null,
-      "crm_found": false,
+      "crm_created_at": 1798697116,
+      "crm_feedback": {
+        "closed_at": null,
+        "crm_lead_id": 51420473,
+        "deadline_at": 1799010000,
+        "excluded": false,
+        "first_activity_at": null,
+        "lead_created_at": 1798697116,
+        "loss_reason_checked": true,
+        "loss_reason_id": null,
+        "loss_reason_name": "",
+        "pipeline_id": 10081590,
+        "responsible_user_id": 13009530,
+        "rule_version": 6,
+        "state": "WAITING",
+        "status_id": 79927034,
+        "status_name": "Первичный контакт"
+      },
+      "crm_found": true,
       "crm_required": true,
-      "crm_responsible": null,
+      "crm_responsible": 13009530,
       "deadline_msk_ts": 1798664399,
       "fields": {
         "category": "САЙТ ТИЛЬДА",
@@ -47023,7 +47040,7 @@
       "sender_user_id": 265299531,
       "sender_username": "TildaFormsBot",
       "source": "САЙТ ТИЛЬДА",
-      "status": "ALARM_NO_CRM",
+      "status": "LATE_CRM",
       "telegram": {
         "chat_id": -1001645768111,
         "message_ids": [
@@ -47034,7 +47051,7 @@
         ]
       },
       "violations": [
-        "ALARM_NO_CRM"
+        "LATE_CRM"
       ]
     },
     {
@@ -143511,7 +143528,7 @@
         "sort": 11000
       }
     ],
-    "today": "2026-12-31",
+    "today": "2027-01-01",
     "total_movements": 275,
     "weeks": [
       {
